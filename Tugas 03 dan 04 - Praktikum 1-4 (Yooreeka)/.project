@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<projectDescription>
+	<name>Tugas 03 dan 04 - Praktikum 1-4 (Yooreeka)</name>
+	<comment>Praktikum Modul 1, 2 (Week 7) dan Modul 3, 4 (Week 9) - Algorithms of the Intelligent Web</comment>
+	<projects>
+	</projects>
+	<buildSpec>
+		<buildCommand>
+			<name>org.eclipse.jdt.core.javabuilder</name>
+			<arguments>
+			</arguments>
+		</buildCommand>
+	</buildSpec>
+	<natures>
+		<nature>org.eclipse.jdt.core.javanature</nature>
+	</natures>
+</projectDescription>

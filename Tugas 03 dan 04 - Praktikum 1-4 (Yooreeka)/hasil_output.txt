@@ -1,0 +1,1381 @@
+﻿==========================================================================
+  PRAKTIKUM MODUL 2 (WEEK 7): FRAUD DETECTION DENGAN NEURAL NETWORK
+==========================================================================
+saved classifier in file: E:/Pengembangan-Sistem-Cerdas/TUGAS INDIVIDU/Individu_PSC/Tugas 03 dan 04 - Praktikum 1-4 (Yooreeka)\data\ch05\MyNeuralClassifier
+loaded classifier from file: MyNeuralClassifier
+Transaction:
+  >> 1:1:EXPEDIA TRAVEL:63.29:856.0:717.0:false
+
+Assessment:
+  >> This is a VALID_TXN
+Transaction:
+  >> 1:305:CANADIAN PHARMACY:3978.57:52.0:70.0:true
+
+Assessment:
+  >> This is a FRAUD_TXN
+Total test dataset txns: 1100, Number of fraud txns:100
+Classified correctly: 1100, Misclassified valid txns: 0, Misclassified fraud txns: 0
+
+--- Langkah 11: Uji Generalisasi dengan Noise ('BLACK DIAMOND COFFEE' -> 'SOME DUDE') ---
+ -  n_txnamt = 0.35626185958254264 -  n_location = 0.658153849503683 -  n_description = 0.0 -  userid = 23.0 -  txnid = 500273 -  txnamt = 47.76 -  location_x = 966.0 -  location_y = 991.0 -  description = SOME DUDE -->  VALID_TXN
+ -  n_txnamt = 0.48453914767096135 -  n_location = 0.655796929157372 -  n_description = 0.0 -  userid = 21.0 -  txnid = 500025 -  txnamt = 50.47 -  location_x = 980.0 -  location_y = 996.0 -  description = SOME DUDE -->  VALID_TXN
+ -  n_txnamt = 0.33646216373137205 -  n_location = 0.6601082057290067 -  n_description = 0.0 -  userid = 25.0 -  txnid = 500523 -  txnamt = 63.79 -  location_x = 533.0 -  location_y = 503.0 -  description = SOME DUDE -->  VALID_TXN
+ -  n_txnamt = 1.0138677641585399 -  n_location = 0.5745841533228392 -  n_description = 0.0 -  userid = 26.0 -  txnid = 500574 -  txnamt = 127.97 -  location_x = 734.0 -  location_y = 507.0 -  description = SOME DUDE -->  VALID_TXN
+Total test dataset txns: 1100, Number of fraud txns:100
+Classified correctly: 1096, Misclassified valid txns: 4, Misclassified fraud txns: 0
+
+==========================================================================
+  PRAKTIKUM MODUL 3 (WEEK 9): CREDIT WORTHINESS EVALUATION (DECISION TREE)
+==========================================================================
+ Classification completed in 0.223 seconds.
+
+ Total test dataset txns: 100000
+    Classified correctly: 64375, Misclassified: 35625
+                Accuracy: 0.64375
+___________________________________________________________
+
+                CONFUSION MATRIX
+___________________________________________________________
+
+         EX     VG     GD     BD     DN
+  EX   1960   3746   6478     35      7
+  VG    842   9758   8181    451     92
+  GD    495   3962  33411   3343    651
+  BD     87    373   2605  15777    781
+  DN      2     25    392   3077   3469
+___________________________________________________________
+
+
+==========================================================================
+  PRAKTIKUM MODUL 4 (WEEK 9): CLUSTERING (K-MEANS, ROCK, DBSCAN)
+==========================================================================
+=== BAGIAN A: K-MEANS CLUSTERING (k = 8) ===
+From file: E:/Pengembangan-Sistem-Cerdas/TUGAS INDIVIDU/Individu_PSC/Tugas 03 dan 04 - Praktikum 1-4 (Yooreeka)/data/ch04/clusteringSF.dat
+Using attribute names: [Age, IncomeRange, Education, Skills, Social, isPaid]
+Loaded 20 data points.
+Clusters:
+{Aurora,
+Alexandra}
+{Bob}
+{Athena,
+Albert,
+Babis}
+{Catherine}
+{John,
+Lukas}
+{Elena,
+Dmitry,
+Frank,
+Constantine,
+Eric}
+{George,
+Jack,
+Maria}
+{Charlie,
+Bill,
+Carl}
+=== BAGIAN B: ROCK CLUSTERING (k = 5, threshold = 0.2, level = 21) ===
+From file: E:/Pengembangan-Sistem-Cerdas/TUGAS INDIVIDU/Individu_PSC/Tugas 03 dan 04 - Praktikum 1-4 (Yooreeka)/data/ch04/ch4_digg_stories.csv
+Loaded 10 users.
+Loaded 48 stories (items).
+Description:When a patient is in need of blood that isn?t available, it becomes a life and death situation.Historically the Red Cross will make efforts to alert the public during a shortage. But there may be a better way - leverage the social networks to get the word out.
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Donnie opens his home to a new friend.
+Description:DeviantArt is the ultimate space to get illustration inspiration. There are a whole universe of artists there that will actually blow you mind with their works.
+Description:If blood isn?t available but there are patients who desperately need blood, it becomes a life and death situation. Red Cross will make enormous efforts to alert the public during a shortage. But here is another way to achieve better results: leverage the social networks to get the word out.
+Description:In late 1863, mounting casualties on both sides, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate.
+Description:DeviantArt is the ultimate space to get illustration inspiration. There are a whole universe of artists there that will actually blow you mind with their works.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Traffic jams that occur for no reason have been replicated on the test-track. Footage courtesy of Mathematical Society of Traffic Flow, Japan.
+Description:In the unfortunate case that our hospitals run short on blood supplies, they would, historically, rely on Red Cross to create public awareness of the shortfall and seek volunteers for donating blood. There is, however, a better alternative, i.e. the leverage of the Internet and the social ecosystems that live on it to spread the word! 
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:I?ll start out by telling you that I used to live in the Deep South, home of cockroaches the size of small mice. Oh yeah, did I happen to mention that they could fly? Every time I saw one of those airborne six-legged nasties, it made my skin crawl. No wonder this gigantic flying insect sets my teeth on edge.
+Description:DeviantArt is the ultimate space to get illustration inspiration. There are a whole universe of artists there that will actually blow you mind with their works.
+Description:A machine that controls a novice's drumstick to help them learn how to play could be the first of a string of robotic musical teachers. The device has also been found to cut the time it takes to pick up new rhythms, according to a study.
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:Traffic jams that occur for no reason have been replicated on the test-track. Footage courtesy of Mathematical Society of Traffic Flow, Japan.
+Description:In this instructable I will show you how I customized my Wii with a Super Mario Bros theme but mostly how to add a charger and usb port to the base and console.
+Description:Digg changed their popping algo in January, to much outrage, causing Digg's staff to respond. The question is: was the outrage justified? The short answer is a resounding yes.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Barack Obama continued to go after Hillary Clinton this evening, accusing her of using ?Republican tactics? against him.
+Description:The House Judiciary Committee has filed suit to force former White House Counsel Harriet Miers and White House chief of staff Joshua Bolten to provide information about the firing of U.S. attorneys.
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:After an acrimonious investigation that spanned four years, the Senate Intelligence Committee is preparing to release a detailed critique of the Bush administration's claims in the buildup to war with Iraq, congressional officials said.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Digg this! Failing to recycle plastic bags could find you spending eternity in Hell, the Vatican said after drawing up a list of seven deadly sins for our times.  The seven, which include polluting the environment, were announced by Monsignor Gianfranco Girotti, a close ally of the Pope and the head of the Apostolic Penitentiary...
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:How about that? Failing to recycle plastic bags could find you spending eternity in Hell, the Vatican said after drawing up a list of seven deadly sins for our times.  The seven, which include polluting the environment, were announced by Monsignor Gianfranco Girotti, a close ally of the Pope and the head of the Apostolic Penitentiary...
+Description:No matter what the cameras say, some drivers are refusing to pay dozens of $40 speeding fines. Who? Police officers.  In the last eight months of 2007, Montgomery County's new speed cameras recorded 224 cases in which police vehicles were recorded traveling more than 10 mph over the speed limit, according to department records.
+Description:Kentucky lawmaker Tim Couch has proposed a bill that would criminalize anonymous Internet posting. Case law has unambiguously established that state regulation of the Internet constitutes a violation of the Commerce Clause. Couch's proposal also likely falls afoul of the Constitutionally-guaranteed right to freedom of speech.
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:Wow! Hell approaches fast ... read this! Failing to recycle plastic bags could find you spending eternity in Hell, the Vatican said after drawing up a list of seven deadly sins for our times.  The seven, which include polluting the environment, were announced by Monsignor Gianfranco Girotti, a close ally of the Pope and the head of the Apostolic Penitentiary...
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Senator Barack Obama implored voters here today to discount the political chatter about him joining the Democratic presidential ticket with Senator Hillary Rodham Clinton, declaring: ?I don?t know how somebody who?s in second place can offer the vice presidency to someone who?s in first place.?
+Description:Defying White House demands to pass a surveillance measure to expand domestic spy powers and provide legal immunity for companies that assisted the government with warrantless eavesdropping, House Democrats are drafting a new proposal that refuses to grant immunity.
+Description:The spy agency now monitors huge volumes of records of domestic emails and Internet searches as well as bank transfers, credit-card transactions, travel and telephone records. The NSA receives this so-called "transactional" data from other agencies or private companies.
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:Predictions Revised As Prices Stay High; A Call for $200 Oil.
+Description:And yet one more .... Failing to recycle plastic bags could find you spending eternity in Hell, the Vatican said after drawing up a list of seven deadly sins for our times.  The seven, which include polluting the environment, were announced by Monsignor Gianfranco Girotti, a close ally of the Pope and the head of the Apostolic Penitentiary...
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:A machine that controls a novice's drumstick to help them learn how to play could be the first of a string of robotic musical teachers. The device has also been found to cut the time it takes to pick up new rhythms, according to a study.
+Description:The Loop: Can You Digg It?Kevin, Chris Wilson and David Ewalt discuss the lack of web democracy on sites like Digg and Wikipedia.
+Description:A sixth-century copper factory, medieval kitchens still stocked with pots and pans, and remains of Renaissance palaces are among the finds unveiled Friday by archaeologists digging up Rome in preparation for a new subway line.
+Description:This monkey amused me.
+Entering Delphi(Dataset, RecommendationType, boolean) constructor ...
+similarity matrix instance doesn't exist in cache: id: ItemContentBasedSimilarity-BaseDataset1797704165460, cache: 'E:\Pengembangan-Sistem-Cerdas\TUGAS INDIVIDU\Individu_PSC\Tugas 03 dan 04 - Praktikum 1-4 (Yooreeka)\deploy\temp\ch3\collaborative\SimilarityCache'.
+Leaving Delphi(Dataset, RecommendationType, boolean) constructor ...
+
+Items like item A Facebook Application To Find Blood Donors Fast:
+
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.800000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.111803
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+Generated 20 ratings for user id: 1, name: user01, average rating: 2.0
+
+Items like item A Facebook Application To Find Blood Donors Fast:
+
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.800000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+
+Items like item How Traffic Jams Occur : Simulation:
+
+name: How Traffic Jams Occur : Simulation , similarity: 1.000000
+Generated 19 ratings for user id: 2, name: user02, average rating: 1.736842105263158
+
+Items like item A Facebook Application To Find Blood Donors Fast:
+
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+Generated 16 ratings for user id: 3, name: user03, average rating: 1.875
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item A Facebook Application To Find Blood Donors Fast:
+
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Robotic drumstick keeps novices on the beat:
+
+name: Robotic drumstick keeps novices on the beat, similarity: 1.000000
+name: Super Mario Bros Inspired Wii with USB base [ Pics ], similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+Generated 17 ratings for user id: 4, name: user04, average rating: 2.2941176470588234
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item How Traffic Jams Occur : Simulation:
+
+name: How Traffic Jams Occur : Simulation , similarity: 1.000000
+
+Items like item Super Mario Bros Inspired Wii with USB base [ Pics ]:
+
+name: Robotic drumstick keeps novices on the beat, similarity: 0.100000
+name: Robotic drumstick keeps novices on the beat, similarity: 0.100000
+
+Items like item Digg's Algo Change Cut Promotions by 38%:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Robotic drumstick keeps novices on the beat, similarity: 0.100000
+name: Robotic drumstick keeps novices on the beat, similarity: 0.100000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+Generated 17 ratings for user id: 5, name: user05, average rating: 2.176470588235294
+
+Items like item Obama Accuses Clinton of Using ""Republican Tactics"":
+
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+
+Items like item House Files Contempt Lawsuit Against Bush Officials:
+
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: Senate panel critiques prewar claims by White House, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Senate panel critiques prewar claims by White House:
+
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.200000
+name: House Democrats Defy White House on Spying Program, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+Generated 19 ratings for user id: 6, name: user06, average rating: 2.1052631578947367
+
+Items like item Recycle or go to Hell, warns Vatican -- part I:
+
+name: Recycle or go to Hell, warns Vatican --- part IV, similarity: 1.000000
+name: Recycle or go to Hell, warns Vatican -- part III, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.900000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+
+Items like item Recycle or go to Hell, warns Vatican -- part II:
+
+name: Recycle or go to Hell, warns Vatican -- part III, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican --- part IV, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part I, similarity: 0.900000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+
+Items like item Maryland police officers refuse to pay speeding tickets:
+
+name: House Democrats Defy White House on Spying Program, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+Generated 19 ratings for user id: 7, name: user07, average rating: 2.263157894736842
+
+Items like item Lawmaker's Attempt to Criminalize Anonymous Posting Doomed:
+
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+
+Items like item Recycle or go to Hell, warns Vatican -- part III:
+
+name: Recycle or go to Hell, warns Vatican --- part IV, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part I, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.900000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+
+Items like item Obama: ""I Am NOT Running for Vice President"":
+
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+Generated 16 ratings for user id: 8, name: user08, average rating: 1.8125
+
+Items like item House Democrats Defy White House on Spying Program:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.200000
+name: Maryland police officers refuse to pay speeding tickets, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+
+Items like item NSA's Domestic Spying Grows As Agency Sweeps Up Data:
+
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: Maryland police officers refuse to pay speeding tickets, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.300000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Recycle or go to Hell, warns Vatican --- part IV:
+
+name: Recycle or go to Hell, warns Vatican -- part I, similarity: 1.000000
+name: Recycle or go to Hell, warns Vatican -- part III, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.900000
+Generated 21 ratings for user id: 9, name: user09, average rating: 2.0476190476190474
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+
+Items like item Robotic drumstick keeps novices on the beat:
+
+name: Robotic drumstick keeps novices on the beat, similarity: 1.000000
+name: Super Mario Bros Inspired Wii with USB base [ Pics ], similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.300000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Archaeologists Unveil Finds in Rome Digs:
+
+name: Contract Free on AT&T               , similarity: 0.111803
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+
+Items like item Smoking Monkey[flash]:
+
+Generated 15 ratings for user id: 10, name: user10, average rating: 1.9333333333333333
+Created Dataset with 10 users, 45 items, 179 ratings.
+
+Created MyDiggSpaceDataset dataset with 48 items:
+
+5608576:A Facebook Application To Find Blood Donors Fast([death, isn, becom, effort, blood, when, situation.histor, life, network, out, red, donor, public, shortag, mai])
+5586183:The Confederacy's Special Agent([hostil, agent, side, year, go, war, had, led, union, casualti, two, mount, both, confederaci, special])
+5585930:Microsoft, The Jekyll And Hyde Of Companies([occasion, code, focus, compani, microsoft, good, seem, mostli, white, web, get, where, talk, measur, event])
+5579109:Contract Free on AT&T([new, contract, friend, donni, free, at&t, open, home])
+5571841:Lack Of Democracy on Digg and Wikipedia?([actual, mind, ultim, deviantart, artist, work, illustr, digg, whole, univers, space, lack, get, wikipedia, inspir])
+5611687:A Facebook Application To Find Blood Donors Fast([here, death, isn, becom, effort, blood, life, network, out, red, result, donor, public, shortag, alert])
+5610584:The Confederacy's Special Agent([hostil, agent, side, year, go, war, had, led, union, casualti, mount, two, both, confederaci, special])
+5543643:Lack Of Democracy on Digg and Wikipedia?([actual, mind, ultim, deviantart, artist, work, illustr, digg, whole, univers, space, lack, get, wikipedia, inspir])
+5524441:Microsoft, The Jekyll And Hyde Of Companies([occasion, code, focus, compani, microsoft, good, seem, mostli, white, web, get, where, talk, measur, event])
+5481876:How Traffic Jams Occur : Simulation([reason, societi, test, replic, japan, occur, footag, simul, how, mathemat, jam, have, courtesi, track, traffic])
+5605887:A Facebook Application To Find Blood Donors Fast([shortfal, donat, ecosystem, hospit, reli, unfortun, run, awar, blood, our, seek, red, donor, public, find])
+5142233:The Confederacy's Special Agent([hostil, agent, side, year, go, war, had, led, union, casualti, two, mount, both, confederaci, special])
+4955184:Contract Free on AT&T([awesom, applic, new, usual, contract, about, run, complet, at&t, articl, long, phone, bundl, true, free])
+5620878:Microsoft, The Jekyll And Hyde Of Companies([occasion, code, focus, compani, microsoft, good, seem, mostli, white, web, get, where, talk, measur, event])
+5620839:The Confederacy's Special Agent([hostil, agent, side, year, go, war, had, led, union, casualti, two, mount, both, confederaci, special])
+5619818:A Facebook Application To Find Blood Donors Fast([ll, deep, south, tell, skin, yeah, my, mice, everi, airborn, out, mention, leg, crawl, fly])
+5619782:Lack Of Democracy on Digg and Wikipedia?([actual, mind, ultim, deviantart, artist, work, illustr, digg, whole, univers, space, lack, get, wikipedia, inspir])
+5619693:Robotic drumstick keeps novices on the beat([new, cut, string, novic, drumstick, robot, plai, how, music, teacher, found, pick, beat, machin, devic])
+5613383:The Confederacy's Special Agent([hostil, agent, side, year, go, war, had, led, union, casualti, two, mount, both, confederaci, special])
+5613023:How Traffic Jams Occur : Simulation([reason, societi, test, replic, japan, occur, footag, simul, how, mathemat, jam, have, courtesi, track, traffic])
+5612810:Super Mario Bros Inspired Wii with USB base [ Pics ]([add, instruct, usb, custom, show, mario, pic, my, super, how, consol, mostli, wii, bro, base])
+5610081:Digg's Algo Change Cut Promotions by 38%([cut, question, 38, januari, justifi, digg, staff, ye, pop, caus, answer, resound, chang, outrag, algo])
+5609797:Microsoft, The Jekyll And Hyde Of Companies([occasion, code, focus, compani, microsoft, good, seem, mostli, white, web, get, where, talk, measur, event])
+5625315:Obama Accuses Clinton of Using ""Republican Tactics""([against, republican, obama, go, continu, clinton, him, hillari, tactic, barack, even, accus, after, us])
+5614085:House Files Contempt Lawsuit Against Bush Officials([counsel, inform, lawsuit, against, bush, about, forc, file, white, hous, joshua, fire, judiciari, provid, us])
+5613380:The Confederacy's Special Agent([hostil, agent, side, year, go, war, had, led, union, casualti, two, mount, both, confederaci, special])
+5610213:Senate panel critiques prewar claims by White House([administr, year, bush, intellig, prepar, buildup, senat, white, releas, hous, four, claim, after, critiqu, panel])
+5609070:Microsoft, The Jekyll And Hyde Of Companies([occasion, code, focus, compani, microsoft, good, seem, mostli, white, web, get, where, talk, measur, event])
+5607788:Recycle or go to Hell, warns Vatican -- part I([deadli, pope, monsignor, alli, part, vatican, seven, bag, digg, hell, our, environ, announc, penitentiari, recycl])
+5598008:The Confederacy's Special Agent([hostil, agent, side, year, go, war, had, led, union, casualti, two, mount, both, confederaci, special])
+5594161:Contract Free on AT&T([awesom, applic, new, usual, contract, about, run, complet, at&t, articl, long, phone, bundl, true, free])
+5592940:Recycle or go to Hell, warns Vatican -- part II([deadli, pope, monsignor, alli, part, about, vatican, seven, bag, hell, our, environ, announc, penitentiari, recycl])
+5592473:Maryland police officers refuse to pay speeding tickets([some, vehicl, refus, offic, maryland, montgomeri, matter, dozen, speed, eight, 2007, record, polic, pai, camera])
+5625339:Lawmaker's Attempt to Criminalize Anonymous Posting Doomed([constitution, doom, afoul, anonym, couch, attempt, kentucki, lawmak, claus, post, violat, fall, propos, internet, crimin])
+5620493:Contract Free on AT&T([awesom, applic, new, usual, contract, about, run, complet, at&t, articl, long, phone, bundl, true, free])
+5618262:Recycle or go to Hell, warns Vatican -- part III([deadli, pope, monsignor, alli, part, iii, vatican, seven, bag, hell, approach, our, environ, announc, recycl])
+5618201:Microsoft, The Jekyll And Hyde Of Companies([occasion, code, focus, compani, microsoft, good, seem, mostli, white, web, get, where, talk, measur, event])
+5617998:Obama: ""I Am NOT Running for Vice President""([here, vice, don, chatter, obama, about, discount, run, clinton, senat, him, offer, place, presid, who])
+5622802:House Democrats Defy White House on Spying Program([refus, govern, defi, compani, program, democrat, white, hous, draft, immun, legal, measur, power, spy, provid])
+5609833:NSA's Domestic Spying Grows As Agency Sweeps Up Data([other, data, receiv, compani, transact, search, bank, agenc, record, domest, volum, huge, credit, nsa, spy])
+5608052:Contract Free on AT&T([awesom, applic, new, usual, contract, about, run, complet, at&t, articl, long, phone, bundl, true, free])
+5607863:Lack Of Democracy on Digg and Wikipedia?([call, high, 200, oil, price, predict, digg, wikipedia, revis, democraci, lack, stai])
+5595841:Recycle or go to Hell, warns Vatican --- part IV([deadli, pope, monsignor, alli, part, vatican, seven, bag, hell, our, environ, announc, penitentiari, head, recycl])
+5621623:Contract Free on AT&T([awesom, applic, new, usual, contract, about, run, complet, at&t, articl, long, phone, bundl, true, free])
+5617459:Robotic drumstick keeps novices on the beat([new, cut, string, novic, drumstick, robot, plai, how, music, teacher, found, pick, beat, machin, devic])
+5611165:Lack Of Democracy on Digg and Wikipedia?([like, digg, lack, can, ewalt, kevin, chri, site, wilson, web, loop, wikipedia, david, democraci, you])
+5604438:Archaeologists Unveil Finds in Rome Digs([rome, new, centuri, still, archaeologist, dig, subwai, palac, remain, line, unveil, fridai, prepar, sixth, find])
+5522983:Smoking Monkey[flash]([monkei, amus, smoke, me, flash])
+Number of clusters: 24
+Clusters for: level=21, Goodness=0.9869446307662544
+____________________________________________________________
+
+{5607788:Recycle or go to Hell, warns Vatican -- part I,
+5592940:Recycle or go to Hell, warns Vatican -- part II,
+5618262:Recycle or go to Hell, warns Vatican -- part III,
+5595841:Recycle or go to Hell, warns Vatican --- part IV}
+____________________________________________________________
+
+
+____________________________________________________________
+
+{5571841:Lack Of Democracy on Digg and Wikipedia?,
+5543643:Lack Of Democracy on Digg and Wikipedia?}
+____________________________________________________________
+
+
+____________________________________________________________
+
+{5609070:Microsoft, The Jekyll And Hyde Of Companies,
+5618201:Microsoft, The Jekyll And Hyde Of Companies,
+5585930:Microsoft, The Jekyll And Hyde Of Companies,
+5524441:Microsoft, The Jekyll And Hyde Of Companies,
+5620878:Microsoft, The Jekyll And Hyde Of Companies,
+5609797:Microsoft, The Jekyll And Hyde Of Companies}
+____________________________________________________________
+
+
+____________________________________________________________
+
+{5598008:The Confederacy's Special Agent,
+5586183:The Confederacy's Special Agent,
+5610584:The Confederacy's Special Agent,
+5142233:The Confederacy's Special Agent,
+5620839:The Confederacy's Special Agent,
+5613383:The Confederacy's Special Agent,
+5613380:The Confederacy's Special Agent}
+____________________________________________________________
+
+
+____________________________________________________________
+
+{5608052:Contract Free on AT&T,
+5621623:Contract Free on AT&T,
+5579109:Contract Free on AT&T,
+4955184:Contract Free on AT&T,
+5594161:Contract Free on AT&T,
+5620493:Contract Free on AT&T}
+____________________________________________________________
+
+
+=== BAGIAN C: DBSCAN CLUSTERING (eps = 0.8, minPoints = 2) ===
+From file: E:/Pengembangan-Sistem-Cerdas/TUGAS INDIVIDU/Individu_PSC/Tugas 03 dan 04 - Praktikum 1-4 (Yooreeka)/data/ch04/ch4_digg_stories.csv
+Loaded 10 users.
+Loaded 48 stories (items).
+Description:When a patient is in need of blood that isn?t available, it becomes a life and death situation.Historically the Red Cross will make efforts to alert the public during a shortage. But there may be a better way - leverage the social networks to get the word out.
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Donnie opens his home to a new friend.
+Description:DeviantArt is the ultimate space to get illustration inspiration. There are a whole universe of artists there that will actually blow you mind with their works.
+Description:If blood isn?t available but there are patients who desperately need blood, it becomes a life and death situation. Red Cross will make enormous efforts to alert the public during a shortage. But here is another way to achieve better results: leverage the social networks to get the word out.
+Description:In late 1863, mounting casualties on both sides, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate.
+Description:DeviantArt is the ultimate space to get illustration inspiration. There are a whole universe of artists there that will actually blow you mind with their works.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Traffic jams that occur for no reason have been replicated on the test-track. Footage courtesy of Mathematical Society of Traffic Flow, Japan.
+Description:In the unfortunate case that our hospitals run short on blood supplies, they would, historically, rely on Red Cross to create public awareness of the shortfall and seek volunteers for donating blood. There is, however, a better alternative, i.e. the leverage of the Internet and the social ecosystems that live on it to spread the word! 
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:I?ll start out by telling you that I used to live in the Deep South, home of cockroaches the size of small mice. Oh yeah, did I happen to mention that they could fly? Every time I saw one of those airborne six-legged nasties, it made my skin crawl. No wonder this gigantic flying insect sets my teeth on edge.
+Description:DeviantArt is the ultimate space to get illustration inspiration. There are a whole universe of artists there that will actually blow you mind with their works.
+Description:A machine that controls a novice's drumstick to help them learn how to play could be the first of a string of robotic musical teachers. The device has also been found to cut the time it takes to pick up new rhythms, according to a study.
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:Traffic jams that occur for no reason have been replicated on the test-track. Footage courtesy of Mathematical Society of Traffic Flow, Japan.
+Description:In this instructable I will show you how I customized my Wii with a Super Mario Bros theme but mostly how to add a charger and usb port to the base and console.
+Description:Digg changed their popping algo in January, to much outrage, causing Digg's staff to respond. The question is: was the outrage justified? The short answer is a resounding yes.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Barack Obama continued to go after Hillary Clinton this evening, accusing her of using ?Republican tactics? against him.
+Description:The House Judiciary Committee has filed suit to force former White House Counsel Harriet Miers and White House chief of staff Joshua Bolten to provide information about the firing of U.S. attorneys.
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:After an acrimonious investigation that spanned four years, the Senate Intelligence Committee is preparing to release a detailed critique of the Bush administration's claims in the buildup to war with Iraq, congressional officials said.
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Digg this! Failing to recycle plastic bags could find you spending eternity in Hell, the Vatican said after drawing up a list of seven deadly sins for our times.  The seven, which include polluting the environment, were announced by Monsignor Gianfranco Girotti, a close ally of the Pope and the head of the Apostolic Penitentiary...
+Description:In late 1863, the ongoing War Between the States was not going well for either the Union or the Confederacy. Two years of armed hostility had led to a stalemate, with mounting casualties on both sides.
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:How about that? Failing to recycle plastic bags could find you spending eternity in Hell, the Vatican said after drawing up a list of seven deadly sins for our times.  The seven, which include polluting the environment, were announced by Monsignor Gianfranco Girotti, a close ally of the Pope and the head of the Apostolic Penitentiary...
+Description:No matter what the cameras say, some drivers are refusing to pay dozens of $40 speeding fines. Who? Police officers.  In the last eight months of 2007, Montgomery County's new speed cameras recorded 224 cases in which police vehicles were recorded traveling more than 10 mph over the speed limit, according to department records.
+Description:Kentucky lawmaker Tim Couch has proposed a bill that would criminalize anonymous Internet posting. Case law has unambiguously established that state regulation of the Internet constitutes a violation of the Commerce Clause. Couch's proposal also likely falls afoul of the Constitutionally-guaranteed right to freedom of speech.
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:Wow! Hell approaches fast ... read this! Failing to recycle plastic bags could find you spending eternity in Hell, the Vatican said after drawing up a list of seven deadly sins for our times.  The seven, which include polluting the environment, were announced by Monsignor Gianfranco Girotti, a close ally of the Pope and the head of the Apostolic Penitentiary...
+Description:Mix Conference in Las Vegas. The event is Microsoft?s web focused get together where they talk coding and development with mostly white, geek guys (the only women seemed to be the Microsoft/ events staff), then there?s the occasional press person thrown in for good measure.
+Description:Senator Barack Obama implored voters here today to discount the political chatter about him joining the Democratic presidential ticket with Senator Hillary Rodham Clinton, declaring: ?I don?t know how somebody who?s in second place can offer the vice presidency to someone who?s in first place.?
+Description:Defying White House demands to pass a surveillance measure to expand domestic spy powers and provide legal immunity for companies that assisted the government with warrantless eavesdropping, House Democrats are drafting a new proposal that refuses to grant immunity.
+Description:The spy agency now monitors huge volumes of records of domestic emails and Internet searches as well as bank transfers, credit-card transactions, travel and telephone records. The NSA receives this so-called "transactional" data from other agencies or private companies.
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:Predictions Revised As Prices Stay High; A Call for $200 Oil.
+Description:And yet one more .... Failing to recycle plastic bags could find you spending eternity in Hell, the Vatican said after drawing up a list of seven deadly sins for our times.  The seven, which include polluting the environment, were announced by Monsignor Gianfranco Girotti, a close ally of the Pope and the head of the Apostolic Penitentiary...
+Description:Gizmodo is running an article about complete contract free bundles on AT&T. Any usual 2-year bundle is applicable, as long as you pay for the phone. If true, it's awesomely awesome news.
+Description:A machine that controls a novice's drumstick to help them learn how to play could be the first of a string of robotic musical teachers. The device has also been found to cut the time it takes to pick up new rhythms, according to a study.
+Description:The Loop: Can You Digg It?Kevin, Chris Wilson and David Ewalt discuss the lack of web democracy on sites like Digg and Wikipedia.
+Description:A sixth-century copper factory, medieval kitchens still stocked with pots and pans, and remains of Renaissance palaces are among the finds unveiled Friday by archaeologists digging up Rome in preparation for a new subway line.
+Description:This monkey amused me.
+Entering Delphi(Dataset, RecommendationType, boolean) constructor ...
+similarity matrix instance doesn't exist in cache: id: ItemContentBasedSimilarity-BaseDataset1797704165738, cache: 'E:\Pengembangan-Sistem-Cerdas\TUGAS INDIVIDU\Individu_PSC\Tugas 03 dan 04 - Praktikum 1-4 (Yooreeka)\deploy\temp\ch3\collaborative\SimilarityCache'.
+Leaving Delphi(Dataset, RecommendationType, boolean) constructor ...
+
+Items like item A Facebook Application To Find Blood Donors Fast:
+
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.800000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.111803
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+Generated 20 ratings for user id: 1, name: user01, average rating: 2.0
+
+Items like item A Facebook Application To Find Blood Donors Fast:
+
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.800000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+
+Items like item How Traffic Jams Occur : Simulation:
+
+name: How Traffic Jams Occur : Simulation , similarity: 1.000000
+Generated 18 ratings for user id: 2, name: user02, average rating: 1.8888888888888888
+
+Items like item A Facebook Application To Find Blood Donors Fast:
+
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+Generated 16 ratings for user id: 3, name: user03, average rating: 2.0625
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item A Facebook Application To Find Blood Donors Fast:
+
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 1.000000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Robotic drumstick keeps novices on the beat:
+
+name: Robotic drumstick keeps novices on the beat, similarity: 1.000000
+name: Super Mario Bros Inspired Wii with USB base [ Pics ], similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+Generated 18 ratings for user id: 4, name: user04, average rating: 2.1666666666666665
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item How Traffic Jams Occur : Simulation:
+
+name: How Traffic Jams Occur : Simulation , similarity: 1.000000
+
+Items like item Super Mario Bros Inspired Wii with USB base [ Pics ]:
+
+name: Robotic drumstick keeps novices on the beat, similarity: 0.100000
+name: Robotic drumstick keeps novices on the beat, similarity: 0.100000
+
+Items like item Digg's Algo Change Cut Promotions by 38%:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Robotic drumstick keeps novices on the beat, similarity: 0.100000
+name: Robotic drumstick keeps novices on the beat, similarity: 0.100000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+Generated 18 ratings for user id: 5, name: user05, average rating: 2.1666666666666665
+
+Items like item Obama Accuses Clinton of Using ""Republican Tactics"":
+
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+
+Items like item House Files Contempt Lawsuit Against Bush Officials:
+
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: Senate panel critiques prewar claims by White House, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Senate panel critiques prewar claims by White House:
+
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.200000
+name: House Democrats Defy White House on Spying Program, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+name: The Confederacy's Special Agent     , similarity: 0.100000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+Generated 18 ratings for user id: 6, name: user06, average rating: 2.0555555555555554
+
+Items like item Recycle or go to Hell, warns Vatican -- part I:
+
+name: Recycle or go to Hell, warns Vatican --- part IV, similarity: 1.000000
+name: Recycle or go to Hell, warns Vatican -- part III, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.900000
+
+Items like item The Confederacy's Special Agent:
+
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: The Confederacy's Special Agent     , similarity: 1.000000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+
+Items like item Recycle or go to Hell, warns Vatican -- part II:
+
+name: Recycle or go to Hell, warns Vatican -- part III, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican --- part IV, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part I, similarity: 0.900000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+
+Items like item Maryland police officers refuse to pay speeding tickets:
+
+name: House Democrats Defy White House on Spying Program, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+Generated 18 ratings for user id: 7, name: user07, average rating: 1.8333333333333333
+
+Items like item Lawmaker's Attempt to Criminalize Anonymous Posting Doomed:
+
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+
+Items like item Recycle or go to Hell, warns Vatican -- part III:
+
+name: Recycle or go to Hell, warns Vatican --- part IV, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part I, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.900000
+
+Items like item Microsoft, The Jekyll And Hyde Of Companies:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 1.000000
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.100000
+
+Items like item Obama: ""I Am NOT Running for Vice President"":
+
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Obama Accuses Clinton of Using ""Republican Tactics"", similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+Generated 18 ratings for user id: 8, name: user08, average rating: 1.8888888888888888
+
+Items like item House Democrats Defy White House on Spying Program:
+
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.200000
+name: NSA's Domestic Spying Grows As Agency Sweeps Up Data, similarity: 0.200000
+name: Maryland police officers refuse to pay speeding tickets, similarity: 0.100000
+name: Senate panel critiques prewar claims by White House, similarity: 0.100000
+
+Items like item NSA's Domestic Spying Grows As Agency Sweeps Up Data:
+
+name: House Democrats Defy White House on Spying Program, similarity: 0.200000
+name: Maryland police officers refuse to pay speeding tickets, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+name: Microsoft, The Jekyll And Hyde Of Companies, similarity: 0.100000
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.300000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Recycle or go to Hell, warns Vatican --- part IV:
+
+name: Recycle or go to Hell, warns Vatican -- part I, similarity: 1.000000
+name: Recycle or go to Hell, warns Vatican -- part III, similarity: 0.900000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.900000
+Generated 24 ratings for user id: 9, name: user09, average rating: 2.0416666666666665
+
+Items like item Contract Free on AT&T:
+
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 1.000000
+name: Contract Free on AT&T               , similarity: 0.447214
+name: Archaeologists Unveil Finds in Rome Digs, similarity: 0.100000
+name: House Files Contempt Lawsuit Against Bush Officials, similarity: 0.100000
+name: Obama: ""I Am NOT Running for Vice President"", similarity: 0.100000
+name: A Facebook Application To Find Blood Donors Fast, similarity: 0.100000
+name: Recycle or go to Hell, warns Vatican -- part II, similarity: 0.100000
+
+Items like item Robotic drumstick keeps novices on the beat:
+
+name: Robotic drumstick keeps novices on the beat, similarity: 1.000000
+name: Super Mario Bros Inspired Wii with USB base [ Pics ], similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Lack Of Democracy on Digg and Wikipedia?:
+
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.300000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Lack Of Democracy on Digg and Wikipedia?, similarity: 0.100000
+name: Digg's Algo Change Cut Promotions by 38%, similarity: 0.100000
+
+Items like item Archaeologists Unveil Finds in Rome Digs:
+
+name: Contract Free on AT&T               , similarity: 0.111803
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+name: Contract Free on AT&T               , similarity: 0.100000
+
+Items like item Smoking Monkey[flash]:
+
+Generated 15 ratings for user id: 10, name: user10, average rating: 2.1333333333333333
+Created Dataset with 10 users, 44 items, 183 ratings.
+
+Created MyDiggSpaceDataset dataset with 48 items:
+
+5608576:A Facebook Application To Find Blood Donors Fast([death, isn, blood])
+5586183:The Confederacy's Special Agent([confederaci, hostil, agent])
+5585930:Microsoft, The Jekyll And Hyde Of Companies([occasion, microsoft, event])
+5579109:Contract Free on AT&T([new, contract, friend])
+5571841:Lack Of Democracy on Digg and Wikipedia?([actual, mind, ultim])
+5611687:A Facebook Application To Find Blood Donors Fast([here, death, blood])
+5610584:The Confederacy's Special Agent([confederaci, hostil, agent])
+5543643:Lack Of Democracy on Digg and Wikipedia?([actual, mind, ultim])
+5524441:Microsoft, The Jekyll And Hyde Of Companies([occasion, microsoft, event])
+5481876:How Traffic Jams Occur : Simulation([occur, jam, traffic])
+5605887:A Facebook Application To Find Blood Donors Fast([shortfal, donat, blood])
+5142233:The Confederacy's Special Agent([confederaci, hostil, agent])
+4955184:Contract Free on AT&T([awesom, contract, at&t])
+5620878:Microsoft, The Jekyll And Hyde Of Companies([occasion, microsoft, event])
+5620839:The Confederacy's Special Agent([confederaci, hostil, agent])
+5619818:A Facebook Application To Find Blood Donors Fast([ll, fly, my])
+5619782:Lack Of Democracy on Digg and Wikipedia?([actual, mind, ultim])
+5619693:Robotic drumstick keeps novices on the beat([robot, novic, drumstick])
+5613383:The Confederacy's Special Agent([confederaci, hostil, agent])
+5613023:How Traffic Jams Occur : Simulation([occur, jam, traffic])
+5612810:Super Mario Bros Inspired Wii with USB base [ Pics ]([super, usb, mario])
+5610081:Digg's Algo Change Cut Promotions by 38%([chang, digg, outrag])
+5609797:Microsoft, The Jekyll And Hyde Of Companies([occasion, microsoft, event])
+5625315:Obama Accuses Clinton of Using ""Republican Tactics""([republican, obama, clinton])
+5614085:House Files Contempt Lawsuit Against Bush Officials([file, white, hous])
+5613380:The Confederacy's Special Agent([confederaci, hostil, agent])
+5610213:Senate panel critiques prewar claims by White House([claim, senat, critiqu])
+5609070:Microsoft, The Jekyll And Hyde Of Companies([occasion, microsoft, event])
+5607788:Recycle or go to Hell, warns Vatican -- part I([vatican, seven, hell])
+5598008:The Confederacy's Special Agent([confederaci, hostil, agent])
+5594161:Contract Free on AT&T([awesom, contract, at&t])
+5592940:Recycle or go to Hell, warns Vatican -- part II([vatican, seven, hell])
+5592473:Maryland police officers refuse to pay speeding tickets([record, polic, speed])
+5625339:Lawmaker's Attempt to Criminalize Anonymous Posting Doomed([post, couch, propos])
+5620493:Contract Free on AT&T([awesom, contract, at&t])
+5618262:Recycle or go to Hell, warns Vatican -- part III([vatican, seven, hell])
+5618201:Microsoft, The Jekyll And Hyde Of Companies([occasion, microsoft, event])
+5617998:Obama: ""I Am NOT Running for Vice President""([obama, senat, place])
+5622802:House Democrats Defy White House on Spying Program([democrat, white, hous])
+5609833:NSA's Domestic Spying Grows As Agency Sweeps Up Data([agenc, data, record])
+5608052:Contract Free on AT&T([awesom, contract, at&t])
+5607863:Lack Of Democracy on Digg and Wikipedia?([call, high, 200])
+5595841:Recycle or go to Hell, warns Vatican --- part IV([vatican, seven, hell])
+5621623:Contract Free on AT&T([awesom, contract, at&t])
+5617459:Robotic drumstick keeps novices on the beat([robot, novic, drumstick])
+5611165:Lack Of Democracy on Digg and Wikipedia?([digg, wikipedia, lack])
+5604438:Archaeologists Unveil Finds in Rome Digs([rome, archaeologist, dig])
+5522983:Smoking Monkey[flash]([monkei, amus, smoke])
+DBSCAN Clustering with NeighborThreshold=0.8 minPoints=2
+Clusters:
+____________________________________________________________
+
+1: 
+{5605887:A Facebook Application To Find Blood Donors Fast,
+5608576:A Facebook Application To Find Blood Donors Fast,
+5611687:A Facebook Application To Find Blood Donors Fast}
+____________________________________________________________
+
+
+____________________________________________________________
+
+2: 
+{5586183:The Confederacy's Special Agent,
+5613383:The Confederacy's Special Agent,
+5620839:The Confederacy's Special Agent,
+5610584:The Confederacy's Special Agent,
+5142233:The Confederacy's Special Agent,
+5613380:The Confederacy's Special Agent,
+5598008:The Confederacy's Special Agent}
+____________________________________________________________
+
+
+____________________________________________________________
+
+3: 
+{5609797:Microsoft, The Jekyll And Hyde Of Companies,
+5620878:Microsoft, The Jekyll And Hyde Of Companies,
+5618201:Microsoft, The Jekyll And Hyde Of Companies,
+5524441:Microsoft, The Jekyll And Hyde Of Companies,
+5585930:Microsoft, The Jekyll And Hyde Of Companies,
+5609070:Microsoft, The Jekyll And Hyde Of Companies}
+____________________________________________________________
+
+
+____________________________________________________________
+
+4: 
+{5594161:Contract Free on AT&T,
+5579109:Contract Free on AT&T,
+5620493:Contract Free on AT&T,
+5608052:Contract Free on AT&T,
+5621623:Contract Free on AT&T,
+4955184:Contract Free on AT&T}
+____________________________________________________________
+
+
+____________________________________________________________
+
+5: 
+{5619782:Lack Of Democracy on Digg and Wikipedia?,
+5571841:Lack Of Democracy on Digg and Wikipedia?,
+5543643:Lack Of Democracy on Digg and Wikipedia?}
+____________________________________________________________
+
+
+____________________________________________________________
+
+6: 
+{5613023:How Traffic Jams Occur : Simulation,
+5481876:How Traffic Jams Occur : Simulation}
+____________________________________________________________
+
+
+____________________________________________________________
+
+7: 
+{5617459:Robotic drumstick keeps novices on the beat,
+5619693:Robotic drumstick keeps novices on the beat}
+____________________________________________________________
+
+
+____________________________________________________________
+
+8: 
+{5610081:Digg's Algo Change Cut Promotions by 38%,
+5611165:Lack Of Democracy on Digg and Wikipedia?}
+____________________________________________________________
+
+
+____________________________________________________________
+
+9: 
+{5625315:Obama Accuses Clinton of Using ""Republican Tactics"",
+5610213:Senate panel critiques prewar claims by White House,
+5617998:Obama: ""I Am NOT Running for Vice President""}
+____________________________________________________________
+
+
+____________________________________________________________
+
+10: 
+{5622802:House Democrats Defy White House on Spying Program,
+5614085:House Files Contempt Lawsuit Against Bush Officials}
+____________________________________________________________
+
+
+____________________________________________________________
+
+11: 
+{5607788:Recycle or go to Hell, warns Vatican -- part I,
+5618262:Recycle or go to Hell, warns Vatican -- part III,
+5595841:Recycle or go to Hell, warns Vatican --- part IV,
+5592940:Recycle or go to Hell, warns Vatican -- part II}
+____________________________________________________________
+
+
+____________________________________________________________
+
+12: 
+{5609833:NSA's Domestic Spying Grows As Agency Sweeps Up Data,
+5592473:Maryland police officers refuse to pay speeding tickets}
+____________________________________________________________
+
+
+Noise Elements:
+ {5607863:Lack Of Democracy on Digg and Wikipedia?,
+5604438:Archaeologists Unveil Finds in Rome Digs,
+5619818:A Facebook Application To Find Blood Donors Fast,
+5625339:Lawmaker's Attempt to Criminalize Anonymous Posting Doomed,
+5612810:Super Mario Bros Inspired Wii with USB base [ Pics ],
+5522983:Smoking Monkey[flash]}

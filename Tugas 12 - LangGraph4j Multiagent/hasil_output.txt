@@ -1,0 +1,113 @@
+﻿##########################################################################
+  TUGAS 12 - BUILDING MULTI-AGENT WORKFLOWS WITH LANGGRAPH4J (JAVA)
+##########################################################################
+
+==========================================================================
+  EXAMPLE 1: LINEAR MULTI-AGENT WORKFLOW (Greeter -> Processor -> Responder)
+==========================================================================
+
+[Struktur Graf Mermaid LangGraph4j]:
+---
+title: LinearPipeline
+---
+flowchart TD
+	__START__((start))
+	__END__((stop))
+	greeter("greeter")
+	processor("processor")
+	responder("responder")
+	__START__:::__START__ --> greeter:::greeter
+	greeter:::greeter --> processor:::processor
+	processor:::processor --> responder:::responder
+	responder:::responder --> __END__:::__END__
+
+	classDef __START__ fill:black,stroke-width:1px,font-size:xx-small;
+	classDef __END__ fill:black,stroke-width:1px,font-size:xx-small;
+
+[Jejak Eksekusi Agen (Appender Channel)]:
+  -> [GreeterAgent] Menginisialisasi sesi untuk pengguna: Reza
+  -> [ProcessorAgent] Memperkaya konteks dengan topik: Stateful Multi-Agent Systems di JVM
+  -> [ResponderAgent] Menyusun format respons final ke pengguna.
+
+[Output]: HASIL AKHIR PIPELINE: Halo, Reza! Permintaan analisis topik 'Stateful Multi-Agent Systems di JVM' telah diproses menggunakan StateGraph & shared AgentState.
+
+==========================================================================
+  EXAMPLE 2: SUPERVISOR CONDITIONAL ROUTING (Dynamic EdgeAction)
+==========================================================================
+
+--- Uji Tiket #1: "Server API mengalami timeout saat lonjakan trafik pagi hari" ---
+  [SupervisorAgent] Mengarahkan tiket ke spesialis: TECHNICAL
+  [TechnicalAgent] Menyusun solusi optimasi infrastruktur.
+  [SynthesizerAgent] Merangkum respons resmi lintas agen.
+  ==> Respons: [Tiket #TECHNICAL] Analisis Teknis: Terdeteksi bottleneck koneksi pool database; naikkan batas HikariCP maximumPoolSize ke 30.
+
+--- Uji Tiket #2: "Terdapat selisih nominal pada invoice pembayaran bulan Desember" ---
+  [SupervisorAgent] Mengarahkan tiket ke spesialis: BILLING
+  [BillingAgent] Memverifikasi histori transaksi dan rekonsiliasi.
+  [SynthesizerAgent] Merangkum respons resmi lintas agen.
+  ==> Respons: [Tiket #BILLING] Analisis Billing: Ditemukan duplikasi penagihan prorata invoice #INV-2026; pengembalian dana otomatis dijadwalkan.
+
+--- Uji Tiket #3: "Ada percobaan akses token tidak dikenal dari IP luar negeri" ---
+  [SupervisorAgent] Mengarahkan tiket ke spesialis: SECURITY
+  [SecurityAgent] Menjalankan protokol mitigasi kredensial.
+  [SynthesizerAgent] Merangkum respons resmi lintas agen.
+  ==> Respons: [Tiket #SECURITY] Analisis Keamanan: Anomali login lintas lokasi terdeteksi; rotasi token JWT dan paksa verifikasi MFA.
+
+==========================================================================
+  EXAMPLE 3: CYCLIC MULTI-AGENT COLLABORATION (Writer <-> Critic Loop)
+==========================================================================
+
+[Struktur Graf Mermaid dengan Siklus (Writer <-> Critic)]:
+---
+title: CyclicMultiAgent
+---
+flowchart TD
+	__START__((start))
+	__END__((stop))
+	planner("planner")
+	researcher("researcher")
+	writer("writer")
+	critic("critic")
+	publisher("publisher")
+	%%	condition1{"check state"}
+	__START__:::__START__ --> planner:::planner
+	planner:::planner --> researcher:::researcher
+	researcher:::researcher --> writer:::writer
+	writer:::writer --> critic:::critic
+	%%	critic:::critic -.-> condition1:::condition1
+	%%	condition1:::condition1 -.->|approve| publisher:::publisher
+	critic:::critic -.->|approve| publisher:::publisher
+	%%	condition1:::condition1 -.->|revise| writer:::writer
+	critic:::critic -.->|revise| writer:::writer
+	publisher:::publisher --> __END__:::__END__
+
+	classDef __START__ fill:black,stroke-width:1px,font-size:xx-small;
+	classDef __END__ fill:black,stroke-width:1px,font-size:xx-small;
+
+[Streaming Eksekusi Node demi Node]:
+  * Node selesai dieksekusi: __START__
+  * Node selesai dieksekusi: planner
+  * Node selesai dieksekusi: researcher
+  * Node selesai dieksekusi: writer
+  * Node selesai dieksekusi: critic
+  * Node selesai dieksekusi: writer
+  * Node selesai dieksekusi: critic
+  * Node selesai dieksekusi: publisher
+  * Node selesai dieksekusi: __END__
+
+[Riwayat Kolaborasi Agen]:
+  -> [PlannerAgent] Menyusun kerangka kerja untuk topik: Implementasi Multi-Agent Workflow dengan LangGraph4j
+  -> [ResearcherAgent] Mengumpulkan 3 fakta teknis ke channel researchNotes.
+  -> [WriterAgent] Menghasilkan draf versi ke-1.
+  -> [CriticAgent] Skor kualitas = 68/100 (Draf belum mencantumkan bukti metrik kuantitatif (38%) serta bagian rekomendasi praktis.)
+  -> [WriterAgent] Menghasilkan draf versi ke-2.
+  -> [CriticAgent] Skor kualitas = 92/100 (Draf sudah lengkap mencakup arsitektur, bukti metrik kuantitatif, dan rekomendasi.)
+  -> [PublisherAgent] Mempublikasikan dokumen akhir yang telah lolos review.
+
+[Dokumen Hasil Kolaborasi Multi-Agent]:
+  Laporan Teknis Final (Implementasi Multi-Agent Workflow dengan LangGraph4j - Revisi #1):
+    - Arsitektur : Fakta-1: StateGraph memisahkan definisi node (NodeAction) dari transisi bersyarat (EdgeAction).
+    - Reliabilitas: Fakta-2: Penggunaan Checkpointer memungkinkan fitur pause/resume untuk Human-in-the-Loop.
+    - Bukti Metrik: Fakta-3: Pengujian benchmark internal menunjukkan penurunan kegagalan orkestrasi agen sebesar 38% berkat validasi siklik.
+    - Rekomendasi : Terapkan batas iterasi maksimum pada siklus agen untuk mencegah infinite loop.
+    [Status Publikasi: DISETUJUI | Skor Kualitas: 92/100 | Total Siklus Writer: 2]

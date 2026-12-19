@@ -1,0 +1,31 @@
+// ============================================================================
+// PRAKTIKUM MODUL 2 (WEEK 7): Fraud Detection dengan Neural Network (BeanShell)
+// ============================================================================
+
+import iweb2.ch5.usecase.fraud.*;
+import iweb2.ch5.usecase.fraud.data.*;
+
+// 5. Memuat Dataset Transaksi (~10.000 training, ~1.100 testing)
+trainDS = TransactionLoader.loadTrainingDataset();
+testDS = TransactionLoader.loadTestDataset();
+
+// 6. Menghitung Statistik Baseline Pengguna (Data Normalization)
+trainDS.calculateUserStats();
+
+// 7. Membangun dan Melatih Neural Network Classifier
+classifier = new NNFraudClassifier(trainDS);
+classifier.setName("MyNeuralClassifier");
+classifier.useDefaultAttributes();
+classifier.setNTrainingIterations(10);
+classifier.train();
+classifier.save();
+
+// 8. Memuat Ulang Classifier dan Sanity Check (ID 1 = valid, ID 305 = fraud)
+nnClone = NNFraudClassifier.load(classifier.getName());
+nnClone.classify("1");
+nnClone.classify("305");
+
+// 9. Evaluasi Akurasi pada Data Uji Asli
+import iweb2.ch5.usecase.fraud.util.*;
+auditor = new FraudErrorEstimator(testDS, nnClone);
+auditor.run();

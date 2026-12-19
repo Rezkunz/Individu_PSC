@@ -1,0 +1,23 @@
+// ============================================================================
+// PRAKTIKUM MODUL 3 (WEEK 9): Credit Worthiness Evaluation dengan Decision Tree
+// ============================================================================
+
+import iweb2.ch6.usecase.credit.*;
+import iweb2.ch6.usecase.credit.data.*;
+import iweb2.ch6.usecase.credit.util.*;
+
+// 3. Memuat Dataset Kelayakan Kredit
+ds = UserLoader.loadTrainingDataset();
+
+// 4. Membangun dan Melatih Decision Tree Classifier
+decisionTree = new DTCreditClassifier(ds);
+decisionTree.useDefaultAttributes();
+decisionTree.train();
+
+// 5. Memuat Dataset Uji dan Evaluasi Akurasi (Confusion Matrix 5x5: EX, VG, GD, BD, DN)
+testDS = UserLoader.loadTestDataset();
+dt_err = new CreditErrorEstimator(testDS, decisionTree);
+dt_err.run();
+
+// 6. Menampilkan Struktur Pohon Keputusan (aktifkan baris di bawah saat di konsol Eclipse)
+// decisionTree.printTree();

@@ -1,0 +1,67 @@
+﻿======================================================================================
+  TUGAS 13 - REINFORCEMENT LEARNING (Q-LEARNING OPTIMAL POLICY GRIDWORLD 3x4)
+======================================================================================
+
+[1] TABEL NILAI Q*(s, a) HASIL PELATIHAN (25000 EPISODE):
+    +-------------+-----------+-----------+-----------+-----------+-----------+
+    | Grid State  |   ATAS    |   BAWAH   |   KIRI    |   KANAN   |  V*(s)    |
+    +-------------+-----------+-----------+-----------+-----------+-----------+
+    | S0(0,0)     |    0.6206 |    0.5185 |    0.6206 |    0.7340 |    0.7340 |
+    | S1(0,1)     |    0.7340 |    0.7340 |    0.6206 |    0.8600 |    0.8600 |
+    | S2(0,2)     |    0.8600 |    0.7340 |    0.7340 |    1.0000 |    1.0000 |
+    | S3(0,3)     |        [GRID HIJAU - TERMINAL GOAL (R = +1.00)]       |
+    | S4(1,0)     |    0.6206 |    0.4267 |    0.5185 |    0.5185 |    0.6206 |
+    | S5(1,1)     |        [GRID HITAM - PENGHALANG / OBSTACLE]           |
+    | S6(1,2)     |    0.8600 |    0.6206 |    0.7340 |   -1.0000 |    0.8600 |
+    | S7(1,3)     |        [GRID MERAH - TERMINAL JEBAKAN (R = -1.00)]    |
+    | S8(2,0)     |    0.5185 |    0.4267 |    0.4267 |    0.5185 |    0.5185 |
+    | S9(2,1)     |    0.5185 |    0.5185 |    0.4267 |    0.6206 |    0.6206 |
+    | S10(2,2)    |    0.7340 |    0.6206 |    0.5185 |    0.5185 |    0.7340 |
+    | S11(2,3)    |   -1.0000 |    0.5185 |    0.6206 |    0.5185 |    0.6206 |
+    +-------------+-----------+-----------+-----------+-----------+-----------+
+
+[2] OPTIMAL POLICY pi*(s) (Format Transisi Slide & Peta Grid 3x4):
+    from S0(0,0)    --[> (KANAN)]--> goto S1(0,1)    (Q* = 0.7340)
+    from S1(0,1)    --[> (KANAN)]--> goto S2(0,2)    (Q* = 0.8600)
+    from S2(0,2)    --[> (KANAN)]--> goto S3(0,3)    (Q* = 1.0000)
+    from S4(1,0)    --[^ (ATAS)]--> goto S0(0,0)    (Q* = 0.6206)
+    from S6(1,2)    --[^ (ATAS)]--> goto S2(0,2)    (Q* = 0.8600)
+    from S8(2,0)    --[^ (ATAS)]--> goto S4(1,0)    (Q* = 0.5185)
+    from S9(2,1)    --[> (KANAN)]--> goto S10(2,2)   (Q* = 0.6206)
+    from S10(2,2)   --[^ (ATAS)]--> goto S6(1,2)    (Q* = 0.7340)
+    from S11(2,3)   --[< (KIRI)]--> goto S10(2,2)   (Q* = 0.6206)
+
+    Visualisasi Peta Optimal Policy Gridworld 3x4:
+    +-------------------+-------------------+-------------------+-------------------+
+    | S0(0,0)           | S1(0,1)           | S2(0,2)           | S3(0,3)           |
+    | Policy: > (KANAN) | Policy: > (KANAN) | Policy: > (KANAN) | [HIJAU: GOAL +1]  |
+    +-------------------+-------------------+-------------------+-------------------+
+    | S4(1,0)           | S5(1,1)           | S6(1,2)           | S7(1,3)           |
+    | Policy: ^ (ATAS)  | [HITAM: TEMBOK]   | Policy: ^ (ATAS)  | [MERAH: TRAP -1]  |
+    +-------------------+-------------------+-------------------+-------------------+
+    | S8(2,0)           | S9(2,1)           | S10(2,2)          | S11(2,3)          |
+    | Policy: ^ (ATAS)  | Policy: > (KANAN) | Policy: ^ (ATAS)  | Policy: < (KIRI)  |
+    +-------------------+-------------------+-------------------+-------------------+
+
+[3] SIMULASI LINTASAN OPTIMAL DARI SETIAP GRID TEMPAT AGEN DITERJUNKAN:
+    * Start S0(0,0)   (3 langkah, Total Reward =  +0.92, Akhir = GOAL (+1)):
+      S0(0,0) -[KANAN]-> S1(0,1) -[KANAN]-> S2(0,2) -[KANAN]-> S3(0,3)
+    * Start S1(0,1)   (2 langkah, Total Reward =  +0.96, Akhir = GOAL (+1)):
+      S1(0,1) -[KANAN]-> S2(0,2) -[KANAN]-> S3(0,3)
+    * Start S2(0,2)   (1 langkah, Total Reward =  +1.00, Akhir = GOAL (+1)):
+      S2(0,2) -[KANAN]-> S3(0,3)
+    * Start S4(1,0)   (4 langkah, Total Reward =  +0.88, Akhir = GOAL (+1)):
+      S4(1,0) -[ATAS]-> S0(0,0) -[KANAN]-> S1(0,1) -[KANAN]-> S2(0,2) -[KANAN]-> S3(0,3)
+    * Start S6(1,2)   (2 langkah, Total Reward =  +0.96, Akhir = GOAL (+1)):
+      S6(1,2) -[ATAS]-> S2(0,2) -[KANAN]-> S3(0,3)
+    * Start S8(2,0)   (5 langkah, Total Reward =  +0.84, Akhir = GOAL (+1)):
+      S8(2,0) -[ATAS]-> S4(1,0) -[ATAS]-> S0(0,0) -[KANAN]-> S1(0,1) -[KANAN]-> S2(0,2) -[KANAN]-> S3(0,3)
+    * Start S9(2,1)   (4 langkah, Total Reward =  +0.88, Akhir = GOAL (+1)):
+      S9(2,1) -[KANAN]-> S10(2,2) -[ATAS]-> S6(1,2) -[ATAS]-> S2(0,2) -[KANAN]-> S3(0,3)
+    * Start S10(2,2)  (3 langkah, Total Reward =  +0.92, Akhir = GOAL (+1)):
+      S10(2,2) -[ATAS]-> S6(1,2) -[ATAS]-> S2(0,2) -[KANAN]-> S3(0,3)
+    * Start S11(2,3)  (4 langkah, Total Reward =  +0.88, Akhir = GOAL (+1)):
+      S11(2,3) -[KIRI]-> S10(2,2) -[ATAS]-> S6(1,2) -[ATAS]-> S2(0,2) -[KANAN]-> S3(0,3)
+
+[Output Visual] Peta Optimal Policy & Q-Values disimpan ke: output/gridworld_optimal_policy.png
+Waktu Eksekusi: 1.173 detik.

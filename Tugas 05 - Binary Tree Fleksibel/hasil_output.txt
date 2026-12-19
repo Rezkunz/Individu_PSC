@@ -1,0 +1,68 @@
+﻿==========================================================================
+  TUGAS 5 - BINARY TREE DENGAN JUMLAH NODE FLEKSIBEL & TREE TRAVERSAL
+==========================================================================
+
+--------------------------------------------------------------------------
+  DEMO 1: Level-Order Binary Tree (Fleksibel N = 6 Node)
+--------------------------------------------------------------------------
+Jumlah Node  : 6
+Tinggi Pohon : 3
+Simpul Daun  : [40, 50, 60]
+
+[1] Struktur Pohon Vertikal (Top-Down):
+       10
+    /       \
+   20      30
+  /   \   /
+ 40  50  60
+
+[2] Struktur Pohon Horizontal ([R]=Anak Kanan, [L]=Anak Kiri):
+|   /-- [R] 30
+|   |   \-- [L] 60
+\-- [ROOT] 10
+    |   /-- [R] 50
+    \-- [L] 20
+        \-- [L] 40
+
+[3] Hasil Algoritma Tree Traversal:
+  - Pre-Order   (Root -> Left -> Right) : 10 -> 20 -> 40 -> 50 -> 30 -> 60
+  - In-Order    (Left -> Root -> Right) : 40 -> 20 -> 50 -> 10 -> 60 -> 30
+  - Post-Order  (Left -> Right -> Root) : 40 -> 50 -> 20 -> 60 -> 30 -> 10
+  - Level-Order (Per Level / BFS)       : 10 -> 20 -> 30 -> 40 -> 50 -> 60
+
+--------------------------------------------------------------------------
+  DEMO 2: Binary Search Tree Dinamis (Fleksibel N = 11 Node)
+--------------------------------------------------------------------------
+Jumlah Node  : 11
+Tinggi Pohon : 4
+Simpul Daun  : [15, 35, 70, 95]
+
+[1] Struktur Pohon Vertikal (Top-Down):
+               50
+        /               \
+       30              75
+    /       \       /       \
+   20      40      65      85
+  /       /           \       \
+ 15      35          70      95
+
+[2] Struktur Pohon Horizontal ([R]=Anak Kanan, [L]=Anak Kiri):
+|           /-- [R] 95
+|       /-- [R] 85
+|   /-- [R] 75
+|   |   |   /-- [R] 70
+|   |   \-- [L] 65
+\-- [ROOT] 50
+    |   /-- [R] 40
+    |   |   \-- [L] 35
+    \-- [L] 30
+        \-- [L] 20
+            \-- [L] 15
+
+[3] Hasil Algoritma Tree Traversal:
+  - Pre-Order   (Root -> Left -> Right) : 50 -> 30 -> 20 -> 15 -> 40 -> 35 -> 75 -> 65 -> 70 -> 85 -> 95
+  - In-Order    (Left -> Root -> Right) : 15 -> 20 -> 30 -> 35 -> 40 -> 50 -> 65 -> 70 -> 75 -> 85 -> 95
+  - Post-Order  (Left -> Right -> Root) : 15 -> 20 -> 35 -> 40 -> 30 -> 70 -> 65 -> 95 -> 85 -> 75 -> 50
+  - Level-Order (Per Level / BFS)       : 50 -> 30 -> 75 -> 20 -> 40 -> 65 -> 85 -> 15 -> 35 -> 70 -> 95
+
+[Mode --demo selesai dijalankan]

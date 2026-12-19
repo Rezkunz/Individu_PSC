@@ -1,0 +1,1001 @@
+CheckingStatus,CreditHistory,Savings,Employment,Property,Housing,Job,CreditClass
+<0,critical/other existing credit,no known savings,>=7,real estate,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,bad
+no checking,critical/other existing credit,<100,4<=X<7,real estate,own,unskilled resident,good
+<0,existing paid,<100,4<=X<7,life insurance,for free,skilled,good
+<0,delayed previously,<100,1<=X<4,no known property,for free,skilled,bad
+no checking,existing paid,no known savings,1<=X<4,no known property,for free,unskilled resident,good
+no checking,existing paid,500<=X<1000,>=7,life insurance,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,car,rent,high qualif/self emp/mgmt,good
+no checking,existing paid,>=1000,4<=X<7,real estate,own,unskilled resident,good
+0<=X<200,critical/other existing credit,<100,unemployed,car,own,high qualif/self emp/mgmt,bad
+0<=X<200,existing paid,<100,<1,car,rent,skilled,bad
+<0,existing paid,<100,<1,life insurance,rent,skilled,bad
+0<=X<200,existing paid,<100,1<=X<4,car,own,skilled,good
+<0,critical/other existing credit,<100,>=7,car,own,unskilled resident,bad
+<0,existing paid,<100,1<=X<4,car,rent,skilled,good
+<0,existing paid,100<=X<500,1<=X<4,car,own,unskilled resident,bad
+no checking,critical/other existing credit,no known savings,>=7,life insurance,own,skilled,good
+<0,no credits/all paid,no known savings,<1,car,own,skilled,good
+0<=X<200,existing paid,<100,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+no checking,existing paid,500<=X<1000,>=7,car,own,skilled,good
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+<0,existing paid,500<=X<1000,1<=X<4,real estate,rent,skilled,good
+<0,critical/other existing credit,<100,<1,real estate,rent,unskilled resident,good
+0<=X<200,critical/other existing credit,100<=X<500,<1,life insurance,own,skilled,good
+no checking,critical/other existing credit,no known savings,1<=X<4,car,own,skilled,good
+<0,existing paid,<100,1<=X<4,real estate,own,unskilled resident,good
+no checking,no credits/all paid,<100,>=7,car,own,unskilled resident,good
+>=200,all paid,>=1000,1<=X<4,real estate,rent,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+<0,delayed previously,<100,>=7,no known property,own,skilled,bad
+0<=X<200,existing paid,>=1000,<1,real estate,own,skilled,good
+<0,existing paid,<100,1<=X<4,car,own,skilled,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,car,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,no known property,rent,unskilled resident,good
+>=200,existing paid,<100,<1,life insurance,own,high qualif/self emp/mgmt,good
+0<=X<200,critical/other existing credit,<100,<1,life insurance,own,unskilled resident,bad
+no checking,critical/other existing credit,<100,1<=X<4,no known property,for free,skilled,good
+>=200,existing paid,<100,1<=X<4,real estate,own,skilled,bad
+>=200,existing paid,<100,1<=X<4,car,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,500<=X<1000,>=7,car,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,500<=X<1000,1<=X<4,car,own,skilled,good
+0<=X<200,delayed previously,<100,1<=X<4,real estate,own,unskilled resident,good
+<0,critical/other existing credit,100<=X<500,4<=X<7,car,rent,skilled,good
+<0,critical/other existing credit,<100,>=7,no known property,for free,unskilled resident,bad
+no checking,critical/other existing credit,<100,<1,car,own,high qualif/self emp/mgmt,good
+no checking,existing paid,500<=X<1000,>=7,car,own,skilled,good
+<0,existing paid,500<=X<1000,unemployed,life insurance,rent,unemp/unskilled non res,good
+no checking,critical/other existing credit,<100,1<=X<4,life insurance,own,unskilled resident,good
+no checking,existing paid,100<=X<500,1<=X<4,real estate,own,skilled,good
+0<=X<200,delayed previously,no known savings,<1,life insurance,own,unskilled resident,good
+0<=X<200,delayed previously,<100,>=7,car,own,high qualif/self emp/mgmt,good
+no checking,existing paid,<100,1<=X<4,car,own,skilled,good
+no checking,existing paid,no known savings,1<=X<4,life insurance,own,skilled,good
+0<=X<200,delayed previously,<100,>=7,no known property,for free,skilled,bad
+no checking,all paid,no known savings,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,existing paid,no known savings,unemployed,no known property,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+>=200,existing paid,<100,>=7,car,own,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,<1,no known property,rent,unskilled resident,bad
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,critical/other existing credit,no known savings,>=7,real estate,own,skilled,good
+0<=X<200,no credits/all paid,<100,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+0<=X<200,no credits/all paid,<100,1<=X<4,car,own,skilled,bad
+no checking,existing paid,<100,<1,life insurance,own,skilled,good
+no checking,existing paid,no known savings,>=7,life insurance,own,skilled,good
+no checking,existing paid,<100,<1,car,own,skilled,good
+0<=X<200,existing paid,>=1000,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,<100,1<=X<4,no known property,for free,skilled,bad
+no checking,existing paid,no known savings,1<=X<4,car,own,skilled,good
+no checking,existing paid,<100,1<=X<4,life insurance,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,life insurance,rent,unskilled resident,good
+<0,critical/other existing credit,<100,>=7,no known property,for free,high qualif/self emp/mgmt,good
+0<=X<200,critical/other existing credit,<100,4<=X<7,real estate,own,unskilled resident,good
+<0,existing paid,no known savings,>=7,no known property,own,high qualif/self emp/mgmt,bad
+<0,critical/other existing credit,<100,>=7,no known property,for free,high qualif/self emp/mgmt,good
+<0,existing paid,<100,<1,car,own,skilled,bad
+0<=X<200,delayed previously,<100,4<=X<7,life insurance,own,skilled,good
+no checking,no credits/all paid,no known savings,1<=X<4,life insurance,own,unskilled resident,good
+0<=X<200,existing paid,<100,<1,life insurance,own,skilled,good
+no checking,existing paid,no known savings,<1,car,own,skilled,bad
+no checking,existing paid,500<=X<1000,>=7,life insurance,own,skilled,good
+no checking,existing paid,100<=X<500,1<=X<4,life insurance,rent,unskilled resident,good
+<0,existing paid,<100,>=7,real estate,own,unskilled resident,good
+<0,existing paid,<100,>=7,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,<100,1<=X<4,real estate,own,high qualif/self emp/mgmt,good
+0<=X<200,critical/other existing credit,<100,<1,life insurance,own,skilled,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,no known property,for free,skilled,bad
+<0,existing paid,100<=X<500,4<=X<7,car,own,high qualif/self emp/mgmt,good
+<0,no credits/all paid,<100,4<=X<7,real estate,own,skilled,bad
+no checking,critical/other existing credit,<100,>=7,real estate,own,skilled,good
+<0,critical/other existing credit,<100,>=7,real estate,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,life insurance,own,unskilled resident,bad
+>=200,critical/other existing credit,no known savings,>=7,no known property,rent,skilled,good
+0<=X<200,existing paid,>=1000,>=7,real estate,own,skilled,good
+0<=X<200,no credits/all paid,<100,<1,no known property,rent,skilled,bad
+no checking,critical/other existing credit,no known savings,4<=X<7,car,own,skilled,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,car,own,skilled,good
+0<=X<200,critical/other existing credit,<100,>=7,real estate,own,skilled,good
+0<=X<200,delayed previously,no known savings,4<=X<7,life insurance,rent,high qualif/self emp/mgmt,good
+no checking,existing paid,100<=X<500,>=7,real estate,rent,unskilled resident,good
+0<=X<200,existing paid,<100,4<=X<7,car,rent,skilled,good
+no checking,delayed previously,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,critical/other existing credit,<100,4<=X<7,car,rent,skilled,good
+no checking,existing paid,no known savings,<1,car,rent,skilled,good
+0<=X<200,critical/other existing credit,<100,1<=X<4,car,own,high qualif/self emp/mgmt,bad
+no checking,all paid,<100,>=7,no known property,own,high qualif/self emp/mgmt,bad
+0<=X<200,existing paid,<100,4<=X<7,car,own,skilled,good
+<0,existing paid,no known savings,<1,life insurance,own,skilled,good
+0<=X<200,existing paid,500<=X<1000,>=7,real estate,own,skilled,good
+0<=X<200,delayed previously,100<=X<500,>=7,car,own,skilled,good
+>=200,existing paid,<100,<1,life insurance,rent,skilled,good
+0<=X<200,existing paid,<100,4<=X<7,real estate,rent,unskilled resident,good
+no checking,critical/other existing credit,<100,1<=X<4,real estate,own,skilled,bad
+<0,existing paid,500<=X<1000,>=7,real estate,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,real estate,own,skilled,good
+<0,existing paid,no known savings,4<=X<7,car,own,high qualif/self emp/mgmt,bad
+<0,critical/other existing credit,no known savings,<1,real estate,rent,skilled,good
+<0,critical/other existing credit,500<=X<1000,1<=X<4,car,own,skilled,bad
+0<=X<200,critical/other existing credit,500<=X<1000,4<=X<7,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,real estate,own,skilled,bad
+no checking,critical/other existing credit,<100,>=7,car,rent,high qualif/self emp/mgmt,good
+no checking,existing paid,<100,1<=X<4,real estate,rent,unskilled resident,good
+>=200,critical/other existing credit,<100,>=7,no known property,for free,skilled,good
+0<=X<200,existing paid,no known savings,<1,real estate,rent,skilled,bad
+<0,critical/other existing credit,<100,1<=X<4,life insurance,own,skilled,good
+<0,existing paid,<100,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,existing paid,<100,1<=X<4,car,own,skilled,bad
+0<=X<200,critical/other existing credit,<100,unemployed,car,own,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,1<=X<4,real estate,own,skilled,bad
+0<=X<200,existing paid,no known savings,4<=X<7,car,own,skilled,good
+<0,delayed previously,<100,1<=X<4,life insurance,own,skilled,bad
+no checking,existing paid,<100,<1,life insurance,own,unskilled resident,good
+no checking,existing paid,<100,1<=X<4,no known property,for free,skilled,good
+no checking,existing paid,100<=X<500,4<=X<7,real estate,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,real estate,own,skilled,good
+no checking,delayed previously,>=1000,1<=X<4,car,own,skilled,good
+0<=X<200,existing paid,500<=X<1000,1<=X<4,real estate,own,unskilled resident,bad
+0<=X<200,critical/other existing credit,no known savings,4<=X<7,real estate,own,skilled,good
+>=200,existing paid,<100,1<=X<4,car,rent,unskilled resident,good
+>=200,existing paid,>=1000,<1,real estate,own,unemp/unskilled non res,good
+0<=X<200,existing paid,<100,<1,no known property,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,car,own,skilled,bad
+no checking,critical/other existing credit,<100,<1,life insurance,own,skilled,good
+0<=X<200,all paid,100<=X<500,4<=X<7,car,own,skilled,good
+<0,critical/other existing credit,<100,>=7,no known property,own,skilled,good
+no checking,critical/other existing credit,100<=X<500,4<=X<7,car,own,skilled,good
+<0,critical/other existing credit,<100,1<=X<4,life insurance,own,skilled,good
+no checking,critical/other existing credit,>=1000,>=7,car,own,skilled,good
+no checking,existing paid,100<=X<500,>=7,no known property,for free,skilled,good
+no checking,existing paid,<100,1<=X<4,life insurance,own,skilled,good
+>=200,existing paid,<100,1<=X<4,car,own,skilled,good
+0<=X<200,critical/other existing credit,>=1000,>=7,no known property,rent,skilled,good
+0<=X<200,delayed previously,100<=X<500,4<=X<7,car,rent,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,car,rent,skilled,bad
+<0,critical/other existing credit,100<=X<500,>=7,real estate,own,skilled,good
+<0,all paid,<100,>=7,car,own,unskilled resident,good
+0<=X<200,existing paid,100<=X<500,4<=X<7,car,own,skilled,good
+no checking,critical/other existing credit,no known savings,1<=X<4,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,100<=X<500,>=7,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,<1,life insurance,own,skilled,good
+no checking,existing paid,500<=X<1000,4<=X<7,life insurance,own,skilled,good
+0<=X<200,existing paid,<100,unemployed,no known property,for free,high qualif/self emp/mgmt,good
+no checking,existing paid,500<=X<1000,>=7,life insurance,own,skilled,good
+no checking,existing paid,500<=X<1000,1<=X<4,car,own,skilled,good
+<0,existing paid,<100,unemployed,car,own,skilled,bad
+0<=X<200,existing paid,>=1000,<1,real estate,own,skilled,good
+no checking,existing paid,<100,4<=X<7,life insurance,rent,skilled,good
+0<=X<200,critical/other existing credit,<100,>=7,real estate,own,skilled,bad
+<0,no credits/all paid,<100,>=7,car,rent,skilled,bad
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,delayed previously,<100,unemployed,life insurance,own,high qualif/self emp/mgmt,bad
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+<0,delayed previously,<100,<1,life insurance,own,skilled,bad
+no checking,all paid,no known savings,unemployed,real estate,own,high qualif/self emp/mgmt,bad
+<0,existing paid,<100,1<=X<4,car,own,skilled,good
+<0,critical/other existing credit,500<=X<1000,>=7,car,own,skilled,good
+no checking,existing paid,<100,4<=X<7,car,rent,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,>=7,real estate,own,skilled,good
+no checking,delayed previously,<100,<1,car,own,skilled,bad
+0<=X<200,delayed previously,<100,1<=X<4,real estate,own,high qualif/self emp/mgmt,bad
+<0,all paid,no known savings,1<=X<4,life insurance,own,unskilled resident,bad
+no checking,critical/other existing credit,>=1000,1<=X<4,real estate,own,skilled,good
+0<=X<200,critical/other existing credit,<100,>=7,car,own,skilled,bad
+no checking,critical/other existing credit,<100,1<=X<4,life insurance,own,skilled,good
+0<=X<200,all paid,<100,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+0<=X<200,critical/other existing credit,<100,unemployed,car,for free,unemp/unskilled non res,good
+<0,existing paid,100<=X<500,4<=X<7,life insurance,own,skilled,bad
+0<=X<200,no credits/all paid,<100,1<=X<4,car,own,skilled,good
+no checking,existing paid,>=1000,1<=X<4,life insurance,own,high qualif/self emp/mgmt,bad
+0<=X<200,no credits/all paid,100<=X<500,4<=X<7,no known property,for free,unskilled resident,bad
+0<=X<200,existing paid,<100,1<=X<4,car,own,skilled,bad
+no checking,existing paid,<100,4<=X<7,real estate,rent,skilled,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,life insurance,rent,skilled,bad
+0<=X<200,critical/other existing credit,<100,>=7,car,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+0<=X<200,existing paid,100<=X<500,<1,car,rent,skilled,bad
+0<=X<200,existing paid,no known savings,>=7,no known property,for free,skilled,good
+0<=X<200,delayed previously,<100,>=7,no known property,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,500<=X<1000,>=7,car,own,skilled,good
+<0,existing paid,<100,1<=X<4,real estate,own,unskilled resident,good
+no checking,delayed previously,<100,4<=X<7,car,own,skilled,good
+<0,existing paid,<100,4<=X<7,life insurance,rent,skilled,bad
+no checking,critical/other existing credit,<100,>=7,real estate,own,unskilled resident,good
+<0,critical/other existing credit,<100,>=7,no known property,for free,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,<100,>=7,real estate,own,skilled,good
+0<=X<200,critical/other existing credit,<100,4<=X<7,life insurance,own,skilled,good
+<0,existing paid,<100,1<=X<4,car,own,unskilled resident,good
+no checking,existing paid,>=1000,4<=X<7,life insurance,own,skilled,good
+no checking,critical/other existing credit,no known savings,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,no known savings,>=7,real estate,own,unskilled resident,good
+<0,no credits/all paid,<100,unemployed,life insurance,own,skilled,bad
+>=200,delayed previously,<100,>=7,real estate,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,no known savings,>=7,car,own,skilled,good
+0<=X<200,critical/other existing credit,no known savings,4<=X<7,life insurance,own,unskilled resident,good
+<0,no credits/all paid,<100,4<=X<7,life insurance,own,skilled,good
+>=200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+<0,existing paid,<100,1<=X<4,real estate,rent,unskilled resident,good
+no checking,existing paid,<100,1<=X<4,car,own,skilled,good
+0<=X<200,existing paid,<100,<1,real estate,own,unskilled resident,good
+<0,existing paid,no known savings,1<=X<4,life insurance,rent,skilled,good
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+no checking,delayed previously,no known savings,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,<100,1<=X<4,car,own,skilled,good
+no checking,no credits/all paid,<100,1<=X<4,car,own,skilled,good
+0<=X<200,existing paid,>=1000,4<=X<7,no known property,own,skilled,bad
+<0,existing paid,<100,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+no checking,existing paid,<100,4<=X<7,car,own,skilled,bad
+<0,existing paid,<100,<1,no known property,for free,skilled,good
+>=200,existing paid,<100,1<=X<4,car,own,skilled,bad
+no checking,existing paid,500<=X<1000,>=7,no known property,for free,unskilled resident,good
+no checking,existing paid,100<=X<500,4<=X<7,no known property,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,<100,4<=X<7,real estate,own,unskilled resident,good
+<0,existing paid,<100,unemployed,car,own,high qualif/self emp/mgmt,bad
+0<=X<200,existing paid,no known savings,unemployed,life insurance,own,unemp/unskilled non res,bad
+0<=X<200,existing paid,100<=X<500,>=7,car,rent,unskilled resident,bad
+no checking,critical/other existing credit,<100,1<=X<4,life insurance,own,skilled,good
+<0,existing paid,<100,>=7,life insurance,own,skilled,good
+<0,existing paid,no known savings,>=7,car,own,skilled,bad
+no checking,existing paid,<100,4<=X<7,life insurance,own,skilled,good
+<0,no credits/all paid,<100,>=7,no known property,for free,skilled,bad
+no checking,critical/other existing credit,<100,1<=X<4,real estate,own,skilled,good
+no checking,all paid,500<=X<1000,1<=X<4,real estate,own,unskilled resident,good
+no checking,existing paid,<100,4<=X<7,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,>=7,real estate,own,skilled,good
+no checking,no credits/all paid,100<=X<500,1<=X<4,no known property,rent,skilled,good
+>=200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,<100,unemployed,real estate,rent,skilled,bad
+<0,critical/other existing credit,>=1000,4<=X<7,real estate,own,unskilled resident,good
+>=200,existing paid,<100,1<=X<4,car,own,unskilled resident,good
+0<=X<200,existing paid,<100,1<=X<4,no known property,own,skilled,bad
+no checking,delayed previously,100<=X<500,1<=X<4,life insurance,own,skilled,good
+0<=X<200,existing paid,no known savings,4<=X<7,car,own,skilled,good
+0<=X<200,delayed previously,no known savings,1<=X<4,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,<100,1<=X<4,real estate,own,unskilled resident,good
+<0,all paid,<100,1<=X<4,no known property,for free,skilled,bad
+no checking,existing paid,100<=X<500,<1,car,own,skilled,good
+no checking,critical/other existing credit,100<=X<500,unemployed,real estate,own,unskilled resident,good
+<0,existing paid,<100,1<=X<4,real estate,own,skilled,good
+<0,existing paid,<100,>=7,car,own,skilled,good
+<0,critical/other existing credit,<100,>=7,no known property,for free,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,<100,>=7,no known property,for free,unskilled resident,good
+no checking,critical/other existing credit,<100,>=7,real estate,own,unskilled resident,good
+0<=X<200,existing paid,<100,>=7,car,own,skilled,bad
+no checking,critical/other existing credit,no known savings,>=7,real estate,own,skilled,good
+no checking,existing paid,<100,<1,car,own,skilled,good
+<0,existing paid,<100,>=7,life insurance,own,high qualif/self emp/mgmt,bad
+no checking,existing paid,no known savings,>=7,car,own,skilled,good
+no checking,existing paid,no known savings,4<=X<7,life insurance,own,skilled,good
+no checking,critical/other existing credit,500<=X<1000,4<=X<7,car,rent,skilled,good
+0<=X<200,all paid,no known savings,unemployed,no known property,for free,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,<100,4<=X<7,real estate,own,skilled,bad
+<0,existing paid,<100,<1,no known property,own,unskilled resident,bad
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+<0,existing paid,no known savings,>=7,life insurance,own,unskilled resident,good
+no checking,existing paid,<100,<1,life insurance,own,skilled,bad
+no checking,existing paid,100<=X<500,1<=X<4,car,rent,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,>=1000,>=7,no known property,rent,skilled,good
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+>=200,all paid,no known savings,4<=X<7,car,own,unskilled resident,good
+no checking,critical/other existing credit,no known savings,>=7,life insurance,own,skilled,good
+0<=X<200,critical/other existing credit,100<=X<500,<1,car,own,skilled,good
+<0,existing paid,<100,<1,real estate,own,unskilled resident,good
+<0,existing paid,<100,4<=X<7,life insurance,own,skilled,good
+0<=X<200,delayed previously,100<=X<500,unemployed,no known property,for free,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+<0,delayed previously,<100,<1,real estate,own,skilled,bad
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,existing paid,<100,<1,car,rent,high qualif/self emp/mgmt,bad
+<0,critical/other existing credit,<100,>=7,no known property,for free,high qualif/self emp/mgmt,good
+>=200,critical/other existing credit,<100,>=7,no known property,for free,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,car,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,<100,<1,car,own,skilled,bad
+no checking,existing paid,no known savings,<1,car,rent,skilled,good
+no checking,existing paid,no known savings,>=7,life insurance,own,unskilled resident,good
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,critical/other existing credit,>=1000,4<=X<7,car,own,skilled,good
+no checking,existing paid,<100,unemployed,real estate,own,unemp/unskilled non res,good
+0<=X<200,no credits/all paid,<100,1<=X<4,car,own,skilled,bad
+>=200,critical/other existing credit,no known savings,4<=X<7,real estate,own,unskilled resident,bad
+<0,critical/other existing credit,<100,4<=X<7,life insurance,own,skilled,good
+no checking,critical/other existing credit,500<=X<1000,1<=X<4,no known property,for free,skilled,bad
+no checking,existing paid,>=1000,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,no known savings,4<=X<7,life insurance,rent,unskilled resident,good
+<0,existing paid,100<=X<500,<1,no known property,own,unskilled resident,bad
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,bad
+0<=X<200,existing paid,<100,1<=X<4,real estate,rent,unskilled resident,good
+0<=X<200,existing paid,no known savings,unemployed,no known property,for free,unemp/unskilled non res,good
+no checking,existing paid,100<=X<500,1<=X<4,car,own,skilled,good
+>=200,existing paid,<100,<1,car,own,skilled,good
+0<=X<200,existing paid,<100,4<=X<7,car,own,unskilled resident,bad
+>=200,existing paid,no known savings,<1,real estate,own,unskilled resident,good
+<0,all paid,<100,>=7,car,own,skilled,bad
+<0,existing paid,<100,1<=X<4,life insurance,own,unskilled resident,good
+0<=X<200,existing paid,no known savings,1<=X<4,life insurance,own,unskilled resident,good
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+<0,delayed previously,<100,>=7,life insurance,own,unskilled resident,good
+0<=X<200,critical/other existing credit,<100,unemployed,car,own,high qualif/self emp/mgmt,bad
+<0,existing paid,<100,<1,life insurance,own,skilled,bad
+<0,existing paid,<100,4<=X<7,no known property,for free,high qualif/self emp/mgmt,good
+<0,existing paid,>=1000,1<=X<4,car,own,skilled,good
+no checking,critical/other existing credit,<100,1<=X<4,real estate,own,skilled,good
+<0,critical/other existing credit,<100,4<=X<7,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,no known savings,>=7,life insurance,rent,skilled,good
+no checking,existing paid,>=1000,4<=X<7,car,own,skilled,good
+>=200,existing paid,<100,>=7,car,own,skilled,good
+0<=X<200,existing paid,<100,>=7,car,own,skilled,good
+<0,critical/other existing credit,<100,unemployed,no known property,for free,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,100<=X<500,1<=X<4,real estate,own,skilled,bad
+0<=X<200,existing paid,100<=X<500,<1,life insurance,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,100<=X<500,1<=X<4,car,rent,unskilled resident,bad
+<0,no credits/all paid,<100,>=7,no known property,rent,skilled,bad
+<0,critical/other existing credit,<100,1<=X<4,real estate,rent,high qualif/self emp/mgmt,bad
+0<=X<200,existing paid,<100,<1,life insurance,own,unskilled resident,good
+<0,existing paid,no known savings,1<=X<4,car,rent,skilled,bad
+<0,existing paid,<100,1<=X<4,life insurance,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,car,own,unskilled resident,good
+0<=X<200,critical/other existing credit,<100,<1,no known property,for free,skilled,good
+<0,existing paid,<100,4<=X<7,car,rent,unskilled resident,good
+0<=X<200,existing paid,500<=X<1000,<1,real estate,rent,skilled,good
+0<=X<200,existing paid,<100,>=7,real estate,own,high qualif/self emp/mgmt,good
+>=200,existing paid,<100,<1,life insurance,own,unskilled resident,good
+no checking,critical/other existing credit,<100,1<=X<4,car,own,unskilled resident,good
+0<=X<200,critical/other existing credit,<100,<1,real estate,own,skilled,good
+0<=X<200,existing paid,500<=X<1000,unemployed,no known property,rent,unemp/unskilled non res,good
+no checking,delayed previously,100<=X<500,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,critical/other existing credit,>=1000,>=7,no known property,for free,skilled,bad
+no checking,existing paid,<100,<1,real estate,rent,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,car,own,skilled,bad
+no checking,critical/other existing credit,no known savings,unemployed,no known property,own,high qualif/self emp/mgmt,good
+<0,no credits/all paid,<100,1<=X<4,life insurance,rent,skilled,bad
+no checking,existing paid,500<=X<1000,>=7,no known property,for free,skilled,good
+0<=X<200,existing paid,<100,<1,real estate,own,unskilled resident,bad
+no checking,critical/other existing credit,no known savings,>=7,real estate,own,skilled,good
+no checking,delayed previously,<100,1<=X<4,car,own,high qualif/self emp/mgmt,bad
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+<0,existing paid,<100,4<=X<7,real estate,rent,skilled,bad
+0<=X<200,existing paid,no known savings,1<=X<4,no known property,for free,skilled,good
+>=200,existing paid,no known savings,>=7,car,own,high qualif/self emp/mgmt,good
+>=200,delayed previously,<100,1<=X<4,car,own,skilled,good
+no checking,existing paid,<100,1<=X<4,life insurance,rent,skilled,good
+<0,existing paid,<100,unemployed,car,own,unemp/unskilled non res,bad
+no checking,existing paid,<100,4<=X<7,car,own,skilled,good
+no checking,critical/other existing credit,<100,4<=X<7,car,own,skilled,good
+<0,existing paid,<100,<1,car,rent,skilled,good
+<0,existing paid,<100,>=7,car,own,skilled,bad
+0<=X<200,existing paid,<100,4<=X<7,real estate,rent,skilled,good
+no checking,existing paid,no known savings,1<=X<4,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,>=7,car,own,skilled,good
+no checking,critical/other existing credit,<100,<1,real estate,rent,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,no known property,for free,high qualif/self emp/mgmt,good
+0<=X<200,all paid,100<=X<500,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+<0,all paid,<100,4<=X<7,car,rent,skilled,bad
+no checking,delayed previously,<100,unemployed,real estate,own,skilled,good
+no checking,delayed previously,no known savings,>=7,no known property,for free,skilled,good
+0<=X<200,existing paid,<100,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,100<=X<500,1<=X<4,car,own,unskilled resident,good
+<0,existing paid,no known savings,4<=X<7,car,own,skilled,good
+0<=X<200,existing paid,<100,unemployed,no known property,for free,high qualif/self emp/mgmt,bad
+no checking,existing paid,no known savings,4<=X<7,life insurance,rent,skilled,good
+>=200,existing paid,<100,<1,real estate,own,skilled,good
+no checking,delayed previously,100<=X<500,1<=X<4,life insurance,own,unskilled resident,good
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+no checking,existing paid,no known savings,<1,real estate,rent,skilled,good
+0<=X<200,critical/other existing credit,<100,unemployed,life insurance,own,high qualif/self emp/mgmt,good
+0<=X<200,critical/other existing credit,500<=X<1000,1<=X<4,car,own,skilled,good
+no checking,existing paid,<100,4<=X<7,car,own,skilled,good
+no checking,existing paid,<100,1<=X<4,life insurance,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,>=1000,<1,real estate,rent,unskilled resident,good
+<0,existing paid,<100,4<=X<7,no known property,for free,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,4<=X<7,car,own,skilled,good
+no checking,critical/other existing credit,<100,unemployed,car,own,high qualif/self emp/mgmt,good
+0<=X<200,delayed previously,100<=X<500,4<=X<7,no known property,rent,skilled,good
+<0,existing paid,<100,unemployed,no known property,for free,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,1<=X<4,life insurance,own,skilled,good
+0<=X<200,existing paid,<100,>=7,real estate,rent,skilled,bad
+no checking,critical/other existing credit,>=1000,1<=X<4,real estate,own,unskilled resident,good
+no checking,existing paid,<100,<1,real estate,own,skilled,good
+0<=X<200,critical/other existing credit,no known savings,1<=X<4,real estate,own,skilled,good
+no checking,delayed previously,<100,<1,car,own,skilled,bad
+no checking,delayed previously,<100,1<=X<4,car,own,unskilled resident,good
+0<=X<200,delayed previously,no known savings,>=7,car,own,skilled,good
+0<=X<200,existing paid,<100,<1,life insurance,own,skilled,bad
+no checking,critical/other existing credit,no known savings,4<=X<7,car,own,skilled,good
+<0,existing paid,<100,<1,real estate,own,skilled,good
+no checking,existing paid,500<=X<1000,>=7,car,own,high qualif/self emp/mgmt,good
+>=200,critical/other existing credit,500<=X<1000,4<=X<7,real estate,own,skilled,bad
+0<=X<200,existing paid,<100,>=7,car,own,skilled,good
+no checking,critical/other existing credit,<100,4<=X<7,car,own,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,<100,unemployed,car,own,high qualif/self emp/mgmt,bad
+no checking,existing paid,500<=X<1000,1<=X<4,no known property,rent,unskilled resident,good
+<0,existing paid,no known savings,1<=X<4,life insurance,own,skilled,bad
+no checking,critical/other existing credit,<100,>=7,life insurance,own,skilled,good
+<0,existing paid,<100,<1,real estate,own,unskilled resident,bad
+<0,delayed previously,no known savings,1<=X<4,car,rent,skilled,good
+no checking,existing paid,500<=X<1000,4<=X<7,car,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,no known savings,1<=X<4,life insurance,own,skilled,bad
+no checking,existing paid,>=1000,4<=X<7,car,rent,skilled,good
+0<=X<200,existing paid,no known savings,1<=X<4,car,own,skilled,good
+0<=X<200,critical/other existing credit,<100,4<=X<7,real estate,own,unskilled resident,good
+no checking,delayed previously,100<=X<500,4<=X<7,real estate,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,no known savings,>=7,life insurance,own,skilled,bad
+0<=X<200,existing paid,<100,1<=X<4,car,rent,skilled,good
+no checking,critical/other existing credit,<100,>=7,car,own,skilled,good
+no checking,critical/other existing credit,>=1000,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,<100,>=7,car,own,skilled,good
+<0,critical/other existing credit,<100,unemployed,no known property,for free,unemp/unskilled non res,bad
+no checking,existing paid,<100,4<=X<7,real estate,own,unskilled resident,good
+0<=X<200,existing paid,<100,1<=X<4,car,own,high qualif/self emp/mgmt,bad
+<0,critical/other existing credit,<100,unemployed,no known property,for free,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,<100,1<=X<4,real estate,own,skilled,good
+<0,existing paid,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,existing paid,no known savings,1<=X<4,real estate,own,skilled,bad
+no checking,existing paid,500<=X<1000,4<=X<7,real estate,rent,unskilled resident,good
+no checking,critical/other existing credit,>=1000,>=7,real estate,own,skilled,good
+<0,critical/other existing credit,<100,unemployed,car,own,unemp/unskilled non res,good
+>=200,all paid,<100,<1,real estate,own,unemp/unskilled non res,bad
+no checking,existing paid,<100,>=7,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,life insurance,own,skilled,good
+0<=X<200,delayed previously,<100,1<=X<4,car,own,skilled,good
+no checking,existing paid,<100,>=7,car,own,unskilled resident,bad
+0<=X<200,critical/other existing credit,<100,1<=X<4,car,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,no known savings,>=7,life insurance,rent,unskilled resident,good
+<0,existing paid,<100,<1,car,own,skilled,bad
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+>=200,existing paid,no known savings,>=7,real estate,own,high qualif/self emp/mgmt,good
+0<=X<200,delayed previously,>=1000,1<=X<4,life insurance,own,skilled,bad
+no checking,critical/other existing credit,no known savings,1<=X<4,car,own,high qualif/self emp/mgmt,good
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+no checking,no credits/all paid,<100,>=7,life insurance,own,skilled,good
+no checking,existing paid,<100,>=7,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,4<=X<7,life insurance,own,skilled,bad
+no checking,existing paid,<100,<1,no known property,own,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,1<=X<4,real estate,rent,skilled,good
+<0,existing paid,<100,>=7,no known property,for free,skilled,bad
+<0,existing paid,<100,<1,real estate,own,skilled,good
+no checking,existing paid,<100,<1,car,own,skilled,good
+<0,existing paid,<100,1<=X<4,life insurance,own,skilled,good
+<0,existing paid,<100,<1,real estate,own,skilled,good
+0<=X<200,existing paid,<100,<1,real estate,rent,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,no known savings,>=7,life insurance,own,skilled,good
+no checking,existing paid,<100,4<=X<7,car,own,skilled,good
+<0,existing paid,<100,1<=X<4,no known property,own,skilled,good
+<0,delayed previously,<100,<1,car,rent,unskilled resident,bad
+no checking,delayed previously,no known savings,>=7,car,own,skilled,good
+no checking,delayed previously,<100,1<=X<4,car,own,skilled,good
+no checking,delayed previously,<100,4<=X<7,car,own,unskilled resident,good
+0<=X<200,existing paid,100<=X<500,<1,car,rent,skilled,bad
+<0,existing paid,<100,<1,life insurance,own,skilled,bad
+<0,existing paid,<100,1<=X<4,car,own,unskilled resident,bad
+no checking,existing paid,no known savings,unemployed,life insurance,own,high qualif/self emp/mgmt,good
+0<=X<200,critical/other existing credit,<100,1<=X<4,car,own,skilled,bad
+<0,no credits/all paid,<100,<1,life insurance,rent,skilled,bad
+no checking,existing paid,500<=X<1000,1<=X<4,car,own,skilled,good
+>=200,existing paid,<100,4<=X<7,car,own,skilled,good
+0<=X<200,existing paid,100<=X<500,4<=X<7,real estate,own,unskilled resident,good
+<0,critical/other existing credit,<100,>=7,car,own,skilled,good
+0<=X<200,critical/other existing credit,<100,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,existing paid,<100,<1,life insurance,own,skilled,good
+<0,existing paid,>=1000,>=7,life insurance,rent,skilled,good
+no checking,delayed previously,>=1000,4<=X<7,life insurance,own,skilled,good
+no checking,critical/other existing credit,500<=X<1000,1<=X<4,real estate,own,skilled,good
+0<=X<200,delayed previously,<100,unemployed,life insurance,own,high qualif/self emp/mgmt,bad
+no checking,existing paid,<100,1<=X<4,car,own,skilled,good
+no checking,existing paid,<100,>=7,no known property,for free,skilled,good
+no checking,existing paid,100<=X<500,1<=X<4,real estate,rent,unskilled resident,good
+no checking,existing paid,<100,1<=X<4,life insurance,rent,skilled,good
+no checking,critical/other existing credit,<100,>=7,no known property,own,skilled,good
+0<=X<200,no credits/all paid,<100,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,100<=X<500,1<=X<4,life insurance,own,skilled,good
+0<=X<200,existing paid,no known savings,>=7,life insurance,own,skilled,good
+<0,critical/other existing credit,<100,1<=X<4,real estate,rent,unskilled resident,good
+<0,existing paid,no known savings,1<=X<4,car,own,skilled,bad
+0<=X<200,existing paid,100<=X<500,<1,no known property,rent,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,<100,4<=X<7,life insurance,own,skilled,good
+0<=X<200,existing paid,<100,>=7,real estate,own,unskilled resident,good
+>=200,critical/other existing credit,100<=X<500,>=7,car,own,skilled,good
+<0,existing paid,<100,<1,life insurance,own,skilled,bad
+<0,existing paid,<100,>=7,no known property,for free,skilled,good
+>=200,existing paid,100<=X<500,>=7,real estate,own,skilled,good
+0<=X<200,critical/other existing credit,100<=X<500,<1,no known property,own,skilled,bad
+<0,existing paid,<100,<1,life insurance,rent,skilled,bad
+no checking,existing paid,no known savings,1<=X<4,life insurance,own,unskilled resident,bad
+>=200,critical/other existing credit,500<=X<1000,1<=X<4,car,own,skilled,good
+0<=X<200,all paid,100<=X<500,unemployed,life insurance,own,high qualif/self emp/mgmt,bad
+no checking,existing paid,<100,1<=X<4,life insurance,own,skilled,good
+no checking,existing paid,100<=X<500,>=7,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,4<=X<7,real estate,own,skilled,bad
+no checking,existing paid,<100,1<=X<4,no known property,for free,high qualif/self emp/mgmt,good
+>=200,existing paid,<100,4<=X<7,life insurance,rent,skilled,good
+0<=X<200,delayed previously,<100,1<=X<4,real estate,rent,skilled,good
+no checking,existing paid,no known savings,<1,life insurance,own,skilled,good
+<0,critical/other existing credit,<100,4<=X<7,life insurance,own,skilled,good
+<0,critical/other existing credit,<100,<1,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,<100,<1,life insurance,rent,skilled,bad
+<0,existing paid,100<=X<500,>=7,life insurance,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,no known property,for free,skilled,good
+no checking,critical/other existing credit,<100,>=7,no known property,for free,skilled,good
+<0,existing paid,<100,1<=X<4,real estate,own,skilled,bad
+<0,no credits/all paid,<100,1<=X<4,no known property,for free,skilled,bad
+no checking,existing paid,100<=X<500,4<=X<7,car,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,existing paid,<100,<1,car,own,skilled,good
+no checking,critical/other existing credit,100<=X<500,1<=X<4,car,own,skilled,good
+no checking,critical/other existing credit,<100,4<=X<7,real estate,own,unskilled resident,good
+<0,existing paid,<100,1<=X<4,car,rent,skilled,bad
+<0,existing paid,<100,<1,real estate,own,unskilled resident,good
+0<=X<200,existing paid,<100,4<=X<7,car,own,skilled,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,car,rent,skilled,bad
+no checking,delayed previously,<100,1<=X<4,real estate,rent,skilled,good
+no checking,existing paid,100<=X<500,4<=X<7,life insurance,own,skilled,good
+no checking,existing paid,no known savings,<1,car,own,skilled,good
+>=200,critical/other existing credit,<100,<1,car,rent,skilled,bad
+<0,existing paid,no known savings,unemployed,life insurance,own,high qualif/self emp/mgmt,good
+0<=X<200,critical/other existing credit,<100,>=7,life insurance,own,skilled,good
+<0,existing paid,<100,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+>=200,existing paid,<100,<1,life insurance,own,unskilled resident,good
+0<=X<200,existing paid,<100,<1,real estate,rent,skilled,bad
+no checking,delayed previously,<100,>=7,no known property,for free,skilled,good
+<0,existing paid,no known savings,>=7,life insurance,own,skilled,bad
+>=200,existing paid,<100,1<=X<4,real estate,own,unskilled resident,bad
+no checking,critical/other existing credit,<100,>=7,real estate,own,unskilled resident,good
+<0,delayed previously,<100,unemployed,real estate,for free,skilled,bad
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+no checking,existing paid,<100,4<=X<7,car,own,skilled,good
+<0,all paid,<100,1<=X<4,real estate,own,unskilled resident,bad
+no checking,critical/other existing credit,no known savings,4<=X<7,no known property,for free,skilled,good
+no checking,critical/other existing credit,no known savings,4<=X<7,real estate,own,skilled,good
+no checking,all paid,500<=X<1000,>=7,life insurance,own,unskilled resident,good
+<0,existing paid,<100,4<=X<7,real estate,own,skilled,bad
+0<=X<200,critical/other existing credit,100<=X<500,<1,car,own,skilled,good
+0<=X<200,existing paid,<100,4<=X<7,life insurance,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,<100,<1,car,own,skilled,bad
+0<=X<200,no credits/all paid,100<=X<500,<1,car,own,skilled,bad
+no checking,no credits/all paid,no known savings,1<=X<4,life insurance,own,skilled,bad
+<0,all paid,<100,4<=X<7,car,own,skilled,bad
+0<=X<200,critical/other existing credit,<100,<1,real estate,own,unskilled resident,bad
+<0,existing paid,no known savings,>=7,no known property,for free,skilled,good
+<0,all paid,<100,4<=X<7,car,rent,unskilled resident,bad
+>=200,delayed previously,<100,<1,life insurance,own,skilled,good
+0<=X<200,existing paid,no known savings,1<=X<4,no known property,for free,skilled,bad
+0<=X<200,delayed previously,no known savings,1<=X<4,life insurance,own,high qualif/self emp/mgmt,good
+0<=X<200,delayed previously,100<=X<500,4<=X<7,life insurance,rent,skilled,good
+<0,existing paid,<100,4<=X<7,car,own,skilled,bad
+no checking,critical/other existing credit,>=1000,>=7,car,own,skilled,good
+0<=X<200,existing paid,no known savings,4<=X<7,car,own,skilled,good
+<0,existing paid,<100,1<=X<4,car,own,skilled,bad
+<0,existing paid,<100,<1,real estate,rent,unskilled resident,bad
+no checking,critical/other existing credit,<100,4<=X<7,car,own,skilled,good
+no checking,existing paid,no known savings,unemployed,life insurance,rent,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,life insurance,own,unskilled resident,good
+0<=X<200,existing paid,<100,>=7,car,own,unskilled resident,good
+no checking,critical/other existing credit,<100,4<=X<7,car,own,skilled,good
+0<=X<200,existing paid,<100,4<=X<7,real estate,own,skilled,good
+no checking,critical/other existing credit,no known savings,1<=X<4,car,own,skilled,good
+0<=X<200,critical/other existing credit,<100,<1,car,own,skilled,bad
+no checking,existing paid,<100,<1,car,own,unskilled resident,good
+0<=X<200,critical/other existing credit,<100,>=7,real estate,own,skilled,bad
+0<=X<200,critical/other existing credit,<100,<1,real estate,own,unskilled resident,good
+no checking,existing paid,<100,1<=X<4,real estate,rent,skilled,good
+0<=X<200,existing paid,<100,<1,no known property,rent,unskilled resident,bad
+no checking,existing paid,no known savings,>=7,no known property,for free,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,real estate,rent,skilled,bad
+<0,critical/other existing credit,<100,1<=X<4,real estate,rent,skilled,good
+<0,existing paid,<100,1<=X<4,life insurance,own,unskilled resident,good
+<0,existing paid,<100,1<=X<4,real estate,own,unskilled resident,bad
+<0,critical/other existing credit,<100,>=7,life insurance,own,skilled,bad
+<0,critical/other existing credit,<100,4<=X<7,real estate,own,unskilled resident,good
+0<=X<200,delayed previously,no known savings,1<=X<4,car,rent,skilled,good
+no checking,existing paid,>=1000,>=7,real estate,own,unskilled resident,good
+0<=X<200,existing paid,<100,1<=X<4,life insurance,rent,unskilled resident,bad
+<0,all paid,no known savings,>=7,car,own,high qualif/self emp/mgmt,bad
+0<=X<200,all paid,100<=X<500,<1,life insurance,own,unskilled resident,bad
+<0,existing paid,<100,4<=X<7,car,rent,skilled,bad
+0<=X<200,no credits/all paid,<100,1<=X<4,real estate,own,unskilled resident,bad
+no checking,critical/other existing credit,<100,4<=X<7,life insurance,own,skilled,bad
+no checking,delayed previously,<100,1<=X<4,no known property,for free,skilled,good
+0<=X<200,existing paid,<100,<1,real estate,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,life insurance,own,skilled,bad
+0<=X<200,all paid,<100,4<=X<7,no known property,for free,unskilled resident,bad
+no checking,existing paid,<100,1<=X<4,car,own,high qualif/self emp/mgmt,bad
+>=200,existing paid,<100,<1,life insurance,own,skilled,good
+<0,all paid,500<=X<1000,1<=X<4,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,1<=X<4,real estate,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,no known property,for free,skilled,bad
+no checking,existing paid,<100,<1,real estate,own,skilled,good
+no checking,existing paid,no known savings,>=7,no known property,for free,skilled,good
+<0,existing paid,100<=X<500,unemployed,life insurance,own,skilled,bad
+>=200,existing paid,100<=X<500,>=7,no known property,for free,unskilled resident,bad
+<0,existing paid,>=1000,<1,car,own,skilled,good
+<0,all paid,<100,1<=X<4,car,rent,skilled,good
+no checking,delayed previously,<100,4<=X<7,real estate,own,skilled,bad
+0<=X<200,no credits/all paid,no known savings,1<=X<4,car,own,high qualif/self emp/mgmt,good
+0<=X<200,delayed previously,no known savings,1<=X<4,no known property,for free,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,1<=X<4,real estate,rent,skilled,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,car,rent,skilled,bad
+no checking,existing paid,<100,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,critical/other existing credit,<100,4<=X<7,life insurance,own,skilled,good
+no checking,critical/other existing credit,<100,1<=X<4,life insurance,own,skilled,bad
+no checking,existing paid,no known savings,1<=X<4,real estate,own,skilled,bad
+<0,existing paid,<100,<1,car,rent,skilled,good
+<0,existing paid,<100,1<=X<4,no known property,for free,skilled,bad
+no checking,existing paid,no known savings,>=7,car,own,skilled,good
+>=200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,all paid,100<=X<500,4<=X<7,no known property,own,skilled,bad
+no checking,critical/other existing credit,500<=X<1000,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,no known savings,>=7,real estate,own,unskilled resident,good
+<0,existing paid,<100,1<=X<4,car,own,skilled,good
+<0,all paid,<100,1<=X<4,car,own,skilled,bad
+0<=X<200,existing paid,no known savings,<1,life insurance,own,skilled,good
+no checking,existing paid,<100,<1,car,rent,skilled,bad
+0<=X<200,existing paid,<100,<1,car,own,unskilled resident,bad
+no checking,existing paid,<100,>=7,life insurance,own,skilled,good
+no checking,existing paid,500<=X<1000,4<=X<7,car,own,skilled,good
+no checking,delayed previously,<100,4<=X<7,car,own,skilled,good
+no checking,existing paid,<100,<1,car,own,skilled,good
+<0,delayed previously,<100,4<=X<7,life insurance,own,skilled,bad
+<0,existing paid,<100,unemployed,real estate,own,unemp/unskilled non res,bad
+0<=X<200,existing paid,<100,>=7,car,own,unskilled resident,good
+no checking,existing paid,100<=X<500,1<=X<4,life insurance,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,<100,4<=X<7,car,own,skilled,good
+<0,critical/other existing credit,<100,4<=X<7,life insurance,own,high qualif/self emp/mgmt,good
+no checking,delayed previously,no known savings,<1,car,rent,skilled,bad
+<0,no credits/all paid,<100,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,500<=X<1000,1<=X<4,life insurance,own,skilled,bad
+>=200,existing paid,<100,4<=X<7,no known property,for free,skilled,bad
+<0,existing paid,<100,1<=X<4,car,rent,unskilled resident,bad
+<0,existing paid,<100,4<=X<7,no known property,for free,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,<100,1<=X<4,life insurance,own,unskilled resident,bad
+<0,existing paid,<100,>=7,real estate,own,skilled,bad
+0<=X<200,delayed previously,100<=X<500,>=7,car,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,<100,4<=X<7,car,own,skilled,good
+<0,existing paid,<100,unemployed,no known property,for free,skilled,good
+0<=X<200,existing paid,<100,>=7,car,own,unskilled resident,bad
+no checking,existing paid,no known savings,4<=X<7,car,own,skilled,good
+0<=X<200,no credits/all paid,<100,1<=X<4,car,own,skilled,good
+0<=X<200,critical/other existing credit,<100,>=7,no known property,own,skilled,good
+>=200,existing paid,<100,1<=X<4,real estate,rent,skilled,good
+<0,existing paid,no known savings,1<=X<4,car,own,skilled,bad
+no checking,existing paid,<100,>=7,real estate,own,skilled,good
+0<=X<200,delayed previously,<100,unemployed,life insurance,own,high qualif/self emp/mgmt,good
+>=200,critical/other existing credit,<100,1<=X<4,life insurance,own,unskilled resident,good
+no checking,critical/other existing credit,<100,unemployed,no known property,own,high qualif/self emp/mgmt,good
+0<=X<200,all paid,>=1000,1<=X<4,car,own,skilled,good
+no checking,all paid,<100,1<=X<4,real estate,own,skilled,good
+<0,critical/other existing credit,<100,>=7,life insurance,rent,skilled,bad
+>=200,critical/other existing credit,<100,>=7,life insurance,own,skilled,good
+no checking,critical/other existing credit,100<=X<500,1<=X<4,life insurance,own,unskilled resident,good
+no checking,existing paid,100<=X<500,4<=X<7,car,own,skilled,good
+no checking,existing paid,<100,>=7,life insurance,own,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,500<=X<1000,1<=X<4,car,own,skilled,good
+no checking,delayed previously,500<=X<1000,<1,real estate,own,unskilled resident,bad
+no checking,critical/other existing credit,<100,4<=X<7,car,rent,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,<100,>=7,car,own,skilled,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,car,own,skilled,bad
+<0,existing paid,<100,>=7,real estate,rent,unskilled resident,good
+no checking,existing paid,<100,<1,real estate,own,skilled,good
+no checking,existing paid,<100,<1,no known property,own,skilled,good
+no checking,existing paid,no known savings,1<=X<4,no known property,for free,skilled,good
+no checking,delayed previously,<100,1<=X<4,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,<1,no known property,for free,skilled,good
+0<=X<200,delayed previously,100<=X<500,4<=X<7,life insurance,own,unskilled resident,good
+no checking,existing paid,no known savings,1<=X<4,no known property,for free,skilled,good
+>=200,critical/other existing credit,no known savings,4<=X<7,life insurance,own,skilled,good
+0<=X<200,delayed previously,100<=X<500,>=7,no known property,for free,skilled,good
+no checking,existing paid,100<=X<500,>=7,car,own,skilled,good
+<0,existing paid,>=1000,1<=X<4,life insurance,own,skilled,good
+<0,critical/other existing credit,<100,1<=X<4,life insurance,own,skilled,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,existing paid,100<=X<500,<1,car,own,skilled,good
+<0,critical/other existing credit,no known savings,<1,real estate,own,unskilled resident,good
+no checking,existing paid,<100,4<=X<7,car,own,skilled,good
+no checking,existing paid,500<=X<1000,1<=X<4,life insurance,rent,skilled,good
+0<=X<200,existing paid,<100,4<=X<7,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,unemployed,life insurance,own,unemp/unskilled non res,good
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+>=200,existing paid,<100,>=7,car,rent,high qualif/self emp/mgmt,good
+no checking,existing paid,500<=X<1000,1<=X<4,car,rent,unskilled resident,bad
+<0,critical/other existing credit,<100,>=7,no known property,for free,skilled,bad
+>=200,existing paid,100<=X<500,>=7,no known property,for free,skilled,good
+0<=X<200,delayed previously,100<=X<500,>=7,life insurance,own,skilled,good
+0<=X<200,existing paid,<100,<1,life insurance,own,skilled,good
+no checking,existing paid,500<=X<1000,>=7,no known property,for free,skilled,good
+0<=X<200,existing paid,100<=X<500,4<=X<7,life insurance,own,skilled,bad
+0<=X<200,no credits/all paid,<100,<1,life insurance,rent,skilled,bad
+0<=X<200,existing paid,<100,>=7,real estate,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,500<=X<1000,>=7,life insurance,own,high qualif/self emp/mgmt,good
+<0,all paid,<100,>=7,no known property,for free,skilled,bad
+no checking,existing paid,no known savings,>=7,real estate,own,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,existing paid,<100,4<=X<7,no known property,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,no known savings,>=7,car,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,car,own,skilled,good
+no checking,existing paid,<100,1<=X<4,no known property,for free,high qualif/self emp/mgmt,good
+>=200,critical/other existing credit,no known savings,1<=X<4,car,own,skilled,good
+0<=X<200,no credits/all paid,100<=X<500,>=7,car,own,skilled,good
+>=200,no credits/all paid,<100,<1,car,own,high qualif/self emp/mgmt,bad
+0<=X<200,all paid,>=1000,<1,life insurance,rent,skilled,bad
+<0,existing paid,<100,1<=X<4,real estate,own,unskilled resident,bad
+0<=X<200,existing paid,500<=X<1000,1<=X<4,real estate,own,unskilled resident,good
+no checking,existing paid,<100,1<=X<4,real estate,rent,skilled,bad
+no checking,critical/other existing credit,>=1000,1<=X<4,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,500<=X<1000,1<=X<4,life insurance,own,unskilled resident,good
+<0,existing paid,<100,1<=X<4,car,rent,skilled,bad
+0<=X<200,all paid,<100,>=7,no known property,rent,skilled,bad
+>=200,critical/other existing credit,>=1000,1<=X<4,real estate,own,skilled,good
+0<=X<200,delayed previously,<100,<1,car,own,skilled,good
+<0,existing paid,<100,1<=X<4,real estate,rent,unskilled resident,bad
+0<=X<200,existing paid,<100,4<=X<7,real estate,own,unskilled resident,good
+no checking,existing paid,>=1000,1<=X<4,car,rent,skilled,good
+no checking,critical/other existing credit,<100,4<=X<7,real estate,own,skilled,good
+0<=X<200,all paid,no known savings,<1,no known property,own,unemp/unskilled non res,good
+0<=X<200,existing paid,<100,1<=X<4,car,rent,high qualif/self emp/mgmt,bad
+<0,existing paid,100<=X<500,1<=X<4,car,own,unskilled resident,good
+no checking,critical/other existing credit,<100,4<=X<7,no known property,own,high qualif/self emp/mgmt,good
+0<=X<200,no credits/all paid,100<=X<500,1<=X<4,car,rent,unskilled resident,bad
+<0,all paid,100<=X<500,4<=X<7,car,own,skilled,good
+0<=X<200,all paid,<100,1<=X<4,real estate,own,unskilled resident,good
+no checking,existing paid,no known savings,>=7,life insurance,own,skilled,good
+<0,all paid,500<=X<1000,1<=X<4,real estate,own,skilled,good
+<0,critical/other existing credit,no known savings,4<=X<7,life insurance,own,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,<1,life insurance,own,unskilled resident,good
+<0,existing paid,<100,unemployed,car,rent,skilled,good
+<0,existing paid,<100,<1,real estate,own,unskilled resident,bad
+no checking,existing paid,no known savings,1<=X<4,car,own,skilled,good
+no checking,existing paid,<100,4<=X<7,car,own,skilled,good
+<0,existing paid,<100,>=7,life insurance,own,skilled,good
+<0,existing paid,<100,<1,car,own,unskilled resident,bad
+0<=X<200,existing paid,100<=X<500,4<=X<7,real estate,rent,unskilled resident,good
+no checking,critical/other existing credit,<100,4<=X<7,car,own,skilled,good
+no checking,delayed previously,>=1000,>=7,no known property,for free,skilled,bad
+<0,existing paid,no known savings,4<=X<7,no known property,rent,skilled,bad
+>=200,critical/other existing credit,<100,1<=X<4,real estate,own,unemp/unskilled non res,good
+>=200,critical/other existing credit,no known savings,1<=X<4,no known property,for free,skilled,bad
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+<0,critical/other existing credit,<100,>=7,life insurance,own,skilled,bad
+no checking,critical/other existing credit,no known savings,>=7,car,own,skilled,good
+<0,critical/other existing credit,<100,1<=X<4,real estate,rent,skilled,bad
+<0,existing paid,<100,1<=X<4,life insurance,own,unskilled resident,good
+no checking,critical/other existing credit,no known savings,>=7,no known property,for free,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,100<=X<500,4<=X<7,life insurance,own,skilled,good
+0<=X<200,existing paid,<100,>=7,real estate,own,unskilled resident,good
+<0,existing paid,<100,<1,life insurance,own,unskilled resident,bad
+no checking,existing paid,no known savings,<1,real estate,rent,skilled,good
+0<=X<200,critical/other existing credit,<100,>=7,car,rent,skilled,good
+no checking,critical/other existing credit,<100,>=7,real estate,own,unskilled resident,good
+<0,existing paid,no known savings,>=7,real estate,rent,skilled,good
+<0,critical/other existing credit,<100,1<=X<4,no known property,own,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,<100,>=7,car,own,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,100<=X<500,>=7,life insurance,own,skilled,good
+>=200,critical/other existing credit,500<=X<1000,unemployed,no known property,for free,unemp/unskilled non res,good
+<0,existing paid,no known savings,1<=X<4,real estate,rent,skilled,bad
+no checking,critical/other existing credit,<100,4<=X<7,car,own,skilled,good
+<0,existing paid,<100,4<=X<7,real estate,own,skilled,good
+no checking,critical/other existing credit,>=1000,>=7,car,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,<100,unemployed,car,own,skilled,good
+0<=X<200,critical/other existing credit,<100,4<=X<7,real estate,own,skilled,bad
+no checking,critical/other existing credit,>=1000,>=7,real estate,own,skilled,good
+0<=X<200,no credits/all paid,<100,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,existing paid,100<=X<500,<1,life insurance,own,unskilled resident,bad
+0<=X<200,existing paid,no known savings,unemployed,real estate,own,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,>=1000,1<=X<4,life insurance,own,unskilled resident,good
+no checking,existing paid,500<=X<1000,>=7,car,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,car,own,skilled,good
+0<=X<200,delayed previously,<100,>=7,no known property,for free,skilled,bad
+<0,critical/other existing credit,<100,1<=X<4,no known property,own,skilled,bad
+0<=X<200,existing paid,<100,>=7,life insurance,own,skilled,bad
+no checking,existing paid,no known savings,>=7,car,own,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,no known savings,1<=X<4,life insurance,own,skilled,good
+>=200,existing paid,<100,>=7,no known property,for free,skilled,good
+no checking,existing paid,500<=X<1000,>=7,no known property,rent,skilled,good
+no checking,existing paid,100<=X<500,<1,life insurance,rent,skilled,good
+<0,existing paid,no known savings,>=7,life insurance,for free,skilled,bad
+no checking,critical/other existing credit,<100,<1,life insurance,rent,unskilled resident,good
+no checking,delayed previously,no known savings,>=7,car,own,skilled,good
+0<=X<200,existing paid,no known savings,<1,real estate,own,unemp/unskilled non res,good
+no checking,critical/other existing credit,<100,>=7,no known property,for free,skilled,good
+0<=X<200,critical/other existing credit,<100,>=7,real estate,rent,unskilled resident,good
+<0,critical/other existing credit,<100,>=7,life insurance,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,car,own,skilled,good
+0<=X<200,existing paid,no known savings,unemployed,real estate,rent,unemp/unskilled non res,good
+<0,existing paid,<100,4<=X<7,car,own,skilled,bad
+0<=X<200,existing paid,<100,<1,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,no known savings,>=7,real estate,own,skilled,good
+0<=X<200,all paid,<100,unemployed,no known property,for free,high qualif/self emp/mgmt,good
+0<=X<200,no credits/all paid,<100,<1,real estate,rent,unemp/unskilled non res,bad
+0<=X<200,existing paid,<100,<1,real estate,own,skilled,good
+0<=X<200,existing paid,<100,4<=X<7,real estate,own,unskilled resident,good
+<0,critical/other existing credit,<100,4<=X<7,car,own,skilled,bad
+<0,existing paid,<100,1<=X<4,car,own,skilled,bad
+<0,existing paid,<100,4<=X<7,no known property,for free,skilled,bad
+0<=X<200,delayed previously,<100,1<=X<4,life insurance,rent,skilled,good
+no checking,existing paid,500<=X<1000,1<=X<4,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,4<=X<7,car,rent,skilled,good
+<0,existing paid,<100,unemployed,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,real estate,own,skilled,bad
+no checking,existing paid,<100,1<=X<4,real estate,own,skilled,good
+>=200,existing paid,<100,1<=X<4,car,own,skilled,good
+<0,existing paid,<100,>=7,life insurance,own,skilled,bad
+<0,critical/other existing credit,<100,>=7,real estate,own,unskilled resident,good
+no checking,critical/other existing credit,<100,<1,car,own,high qualif/self emp/mgmt,good
+<0,critical/other existing credit,<100,>=7,car,own,skilled,good
+<0,critical/other existing credit,<100,>=7,real estate,rent,skilled,bad
+no checking,no credits/all paid,<100,1<=X<4,car,own,skilled,bad
+<0,existing paid,no known savings,>=7,no known property,for free,skilled,bad
+0<=X<200,delayed previously,no known savings,1<=X<4,no known property,for free,skilled,good
+no checking,delayed previously,500<=X<1000,1<=X<4,car,own,skilled,good
+<0,existing paid,<100,<1,car,rent,skilled,bad
+<0,no credits/all paid,<100,>=7,car,rent,skilled,bad
+0<=X<200,existing paid,no known savings,>=7,car,own,skilled,good
+>=200,existing paid,<100,<1,real estate,own,unskilled resident,bad
+<0,no credits/all paid,<100,1<=X<4,car,own,skilled,bad
+no checking,existing paid,no known savings,1<=X<4,car,own,skilled,good
+no checking,existing paid,<100,<1,real estate,rent,unskilled resident,good
+<0,critical/other existing credit,<100,>=7,life insurance,own,skilled,good
+no checking,critical/other existing credit,<100,>=7,real estate,own,skilled,good
+<0,existing paid,<100,4<=X<7,life insurance,own,skilled,bad
+no checking,delayed previously,<100,1<=X<4,real estate,own,unskilled resident,good
+no checking,existing paid,<100,<1,real estate,own,skilled,bad
+no checking,all paid,<100,4<=X<7,car,own,skilled,good
+no checking,existing paid,<100,>=7,life insurance,own,skilled,good
+0<=X<200,existing paid,no known savings,4<=X<7,car,own,skilled,good
+no checking,existing paid,no known savings,1<=X<4,car,rent,skilled,bad
+no checking,existing paid,<100,<1,real estate,own,skilled,good
+<0,existing paid,<100,4<=X<7,real estate,own,skilled,good
+<0,existing paid,<100,>=7,real estate,own,unskilled resident,bad
+<0,critical/other existing credit,<100,1<=X<4,life insurance,rent,skilled,bad
+no checking,critical/other existing credit,no known savings,4<=X<7,life insurance,own,skilled,good
+no checking,critical/other existing credit,<100,1<=X<4,no known property,for free,skilled,good
+<0,all paid,<100,4<=X<7,no known property,for free,unskilled resident,bad
+no checking,delayed previously,<100,>=7,car,own,skilled,good
+no checking,existing paid,100<=X<500,<1,real estate,own,skilled,good
+no checking,existing paid,no known savings,4<=X<7,life insurance,own,skilled,good
+no checking,critical/other existing credit,<100,1<=X<4,no known property,for free,skilled,good
+<0,existing paid,<100,1<=X<4,life insurance,own,skilled,bad
+no checking,existing paid,100<=X<500,1<=X<4,real estate,rent,skilled,good
+no checking,critical/other existing credit,>=1000,1<=X<4,real estate,own,skilled,good
+no checking,delayed previously,<100,1<=X<4,car,own,skilled,bad
+<0,existing paid,<100,<1,real estate,own,skilled,bad
+no checking,critical/other existing credit,>=1000,<1,real estate,own,unskilled resident,good
+no checking,existing paid,<100,1<=X<4,real estate,rent,unskilled resident,bad
+no checking,existing paid,500<=X<1000,1<=X<4,car,rent,skilled,good
+<0,existing paid,<100,<1,car,own,skilled,good
+no checking,critical/other existing credit,<100,>=7,life insurance,own,skilled,good
+no checking,existing paid,no known savings,>=7,life insurance,own,skilled,good
+<0,existing paid,<100,>=7,life insurance,rent,skilled,good
+no checking,delayed previously,500<=X<1000,4<=X<7,car,own,skilled,good
+>=200,critical/other existing credit,<100,>=7,real estate,own,skilled,good
+<0,critical/other existing credit,100<=X<500,4<=X<7,real estate,own,skilled,good
+no checking,existing paid,no known savings,<1,real estate,own,skilled,good
+<0,existing paid,<100,1<=X<4,life insurance,own,unskilled resident,good
+0<=X<200,critical/other existing credit,>=1000,1<=X<4,car,own,skilled,good
+<0,all paid,<100,<1,no known property,for free,high qualif/self emp/mgmt,good
+no checking,existing paid,<100,>=7,car,own,skilled,good
+<0,existing paid,<100,<1,no known property,for free,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,no known savings,4<=X<7,life insurance,own,skilled,good
+no checking,existing paid,<100,4<=X<7,car,own,high qualif/self emp/mgmt,good
+no checking,existing paid,no known savings,1<=X<4,no known property,for free,skilled,good
+0<=X<200,critical/other existing credit,no known savings,>=7,real estate,own,skilled,good
+no checking,critical/other existing credit,<100,unemployed,car,own,unemp/unskilled non res,good
+0<=X<200,existing paid,<100,4<=X<7,car,own,skilled,bad
+<0,existing paid,<100,<1,life insurance,own,skilled,bad
+0<=X<200,critical/other existing credit,no known savings,4<=X<7,no known property,own,skilled,good
+0<=X<200,existing paid,<100,1<=X<4,car,own,skilled,bad
+no checking,critical/other existing credit,<100,>=7,car,own,high qualif/self emp/mgmt,good
+no checking,all paid,no known savings,<1,real estate,rent,skilled,good
+<0,critical/other existing credit,<100,>=7,car,own,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,<100,>=7,car,own,skilled,good
+<0,critical/other existing credit,<100,1<=X<4,life insurance,own,unskilled resident,good
+0<=X<200,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+no checking,critical/other existing credit,no known savings,1<=X<4,life insurance,own,skilled,good
+no checking,delayed previously,no known savings,4<=X<7,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,<1,life insurance,rent,high qualif/self emp/mgmt,good
+no checking,critical/other existing credit,>=1000,4<=X<7,life insurance,own,skilled,good
+no checking,existing paid,no known savings,4<=X<7,real estate,rent,unskilled resident,good
+<0,existing paid,<100,1<=X<4,car,own,skilled,bad
+<0,critical/other existing credit,<100,>=7,life insurance,rent,skilled,bad
+no checking,critical/other existing credit,no known savings,<1,real estate,own,skilled,good
+no checking,critical/other existing credit,no known savings,>=7,no known property,for free,skilled,good
+no checking,existing paid,no known savings,1<=X<4,real estate,rent,skilled,good
+no checking,existing paid,<100,>=7,real estate,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,real estate,rent,high qualif/self emp/mgmt,good
+<0,existing paid,no known savings,4<=X<7,real estate,own,unskilled resident,good
+0<=X<200,existing paid,no known savings,1<=X<4,car,own,skilled,good
+no checking,delayed previously,<100,<1,life insurance,own,unskilled resident,good
+0<=X<200,existing paid,no known savings,1<=X<4,real estate,own,unskilled resident,good
+no checking,delayed previously,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,critical/other existing credit,<100,<1,car,own,unskilled resident,bad
+0<=X<200,existing paid,no known savings,>=7,car,own,skilled,good
+no checking,existing paid,>=1000,>=7,real estate,own,skilled,good
+<0,all paid,<100,1<=X<4,life insurance,rent,skilled,bad
+0<=X<200,no credits/all paid,<100,1<=X<4,life insurance,own,high qualif/self emp/mgmt,bad
+no checking,existing paid,100<=X<500,1<=X<4,real estate,own,skilled,good
+<0,existing paid,<100,>=7,no known property,own,high qualif/self emp/mgmt,bad
+<0,existing paid,100<=X<500,unemployed,life insurance,own,skilled,bad
+<0,existing paid,<100,>=7,life insurance,rent,high qualif/self emp/mgmt,bad
+no checking,critical/other existing credit,<100,1<=X<4,no known property,own,skilled,good
+no checking,delayed previously,500<=X<1000,4<=X<7,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,<1,life insurance,rent,skilled,bad
+0<=X<200,existing paid,<100,4<=X<7,life insurance,rent,skilled,good
+<0,all paid,<100,<1,life insurance,own,skilled,bad
+<0,all paid,<100,<1,car,own,skilled,bad
+<0,critical/other existing credit,<100,<1,life insurance,rent,skilled,good
+<0,existing paid,<100,4<=X<7,no known property,for free,skilled,bad
+no checking,existing paid,no known savings,>=7,car,own,skilled,good
+<0,delayed previously,<100,1<=X<4,real estate,own,unskilled resident,good
+<0,existing paid,<100,<1,life insurance,own,unskilled resident,good
+0<=X<200,existing paid,<100,<1,car,own,skilled,bad
+no checking,critical/other existing credit,<100,1<=X<4,real estate,own,skilled,good
+no checking,critical/other existing credit,500<=X<1000,>=7,life insurance,own,skilled,good
+<0,existing paid,<100,1<=X<4,car,own,skilled,good
+0<=X<200,delayed previously,100<=X<500,<1,no known property,own,high qualif/self emp/mgmt,bad
+>=200,existing paid,<100,1<=X<4,real estate,own,unskilled resident,bad
+0<=X<200,existing paid,<100,<1,car,rent,high qualif/self emp/mgmt,good
+0<=X<200,existing paid,<100,1<=X<4,no known property,for free,skilled,bad
+no checking,critical/other existing credit,no known savings,1<=X<4,life insurance,own,high qualif/self emp/mgmt,good
+no checking,existing paid,no known savings,<1,life insurance,own,high qualif/self emp/mgmt,good
+no checking,existing paid,<100,1<=X<4,real estate,own,unskilled resident,good
+no checking,existing paid,no known savings,4<=X<7,car,own,skilled,good
+no checking,critical/other existing credit,<100,4<=X<7,real estate,own,unskilled resident,good
+<0,existing paid,<100,<1,life insurance,rent,skilled,good
+0<=X<200,no credits/all paid,500<=X<1000,<1,car,own,skilled,good
+<0,all paid,500<=X<1000,<1,no known property,for free,skilled,bad
+no checking,existing paid,no known savings,unemployed,no known property,own,high qualif/self emp/mgmt,good
+no checking,existing paid,<100,<1,life insurance,own,unskilled resident,bad
+no checking,existing paid,100<=X<500,>=7,car,own,skilled,bad
+0<=X<200,critical/other existing credit,<100,unemployed,car,own,unemp/unskilled non res,good
+<0,delayed previously,<100,4<=X<7,car,own,skilled,bad
+0<=X<200,existing paid,500<=X<1000,<1,car,rent,skilled,bad
+no checking,existing paid,<100,unemployed,car,own,high qualif/self emp/mgmt,bad
+<0,existing paid,<100,1<=X<4,life insurance,own,skilled,good
+<0,critical/other existing credit,>=1000,>=7,life insurance,rent,high qualif/self emp/mgmt,good
+>=200,critical/other existing credit,no known savings,>=7,life insurance,own,unskilled resident,good
+0<=X<200,critical/other existing credit,<100,>=7,real estate,own,unskilled resident,good
+<0,existing paid,<100,1<=X<4,car,own,unskilled resident,bad
+0<=X<200,existing paid,100<=X<500,>=7,no known property,for free,skilled,good
+no checking,critical/other existing credit,<100,>=7,real estate,rent,skilled,good
+0<=X<200,delayed previously,<100,1<=X<4,life insurance,own,skilled,good
+no checking,existing paid,no known savings,1<=X<4,no known property,own,skilled,good
+no checking,existing paid,500<=X<1000,>=7,car,own,skilled,bad
+0<=X<200,existing paid,<100,<1,life insurance,own,unskilled resident,good
+0<=X<200,existing paid,no known savings,1<=X<4,car,own,skilled,good
+0<=X<200,critical/other existing credit,500<=X<1000,1<=X<4,life insurance,own,unskilled resident,bad
+no checking,existing paid,<100,>=7,car,rent,high qualif/self emp/mgmt,good
+no checking,existing paid,no known savings,4<=X<7,life insurance,rent,skilled,good
+<0,critical/other existing credit,<100,1<=X<4,real estate,own,unskilled resident,good
+0<=X<200,existing paid,100<=X<500,1<=X<4,real estate,own,skilled,good
+no checking,existing paid,<100,1<=X<4,life insurance,own,unskilled resident,good
+<0,all paid,<100,unemployed,no known property,rent,unemp/unskilled non res,bad
+<0,existing paid,<100,>=7,no known property,rent,skilled,bad
+no checking,critical/other existing credit,<100,1<=X<4,car,own,skilled,good
+>=200,existing paid,500<=X<1000,1<=X<4,car,own,unskilled resident,good
+0<=X<200,existing paid,<100,1<=X<4,real estate,own,skilled,good
+0<=X<200,delayed previously,no known savings,>=7,life insurance,own,skilled,good
+no checking,delayed previously,<100,>=7,car,own,unskilled resident,bad
+0<=X<200,all paid,100<=X<500,1<=X<4,life insurance,rent,skilled,bad
+0<=X<200,critical/other existing credit,<100,4<=X<7,life insurance,own,skilled,bad
+no checking,existing paid,<100,unemployed,car,rent,high qualif/self emp/mgmt,bad
+>=200,existing paid,100<=X<500,1<=X<4,car,own,high qualif/self emp/mgmt,good
+<0,existing paid,<100,1<=X<4,life insurance,own,skilled,bad
+no checking,critical/other existing credit,<100,4<=X<7,life insurance,own,unskilled resident,good
+<0,critical/other existing credit,<100,1<=X<4,life insurance,rent,skilled,good
+>=200,no credits/all paid,<100,<1,life insurance,own,skilled,good
+no checking,existing paid,100<=X<500,unemployed,real estate,own,skilled,good
+<0,existing paid,<100,unemployed,no known property,for free,high qualif/self emp/mgmt,good
+0<=X<200,critical/other existing credit,<100,>=7,life insurance,own,unskilled resident,good
+no checking,critical/other existing credit,no known savings,<1,life insurance,own,unskilled resident,good
+no checking,all paid,100<=X<500,>=7,car,own,unskilled resident,good
+<0,existing paid,no known savings,4<=X<7,car,rent,unskilled resident,good
+<0,existing paid,<100,unemployed,life insurance,own,high qualif/self emp/mgmt,good
+no checking,existing paid,no known savings,>=7,car,own,skilled,good
+no checking,existing paid,<100,4<=X<7,real estate,own,unskilled resident,good
+<0,existing paid,<100,1<=X<4,life insurance,own,high qualif/self emp/mgmt,good
+no checking,existing paid,<100,>=7,car,own,skilled,good
+<0,existing paid,<100,1<=X<4,no known property,for free,skilled,bad
+0<=X<200,critical/other existing credit,100<=X<500,unemployed,car,own,skilled,good

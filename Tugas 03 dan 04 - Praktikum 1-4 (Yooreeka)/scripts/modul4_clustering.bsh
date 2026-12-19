@@ -1,0 +1,35 @@
+// ============================================================================
+// PRAKTIKUM MODUL 4 (WEEK 9): Algoritma Clustering (K-Means, ROCK, DBSCAN)
+// ============================================================================
+
+import iweb2.ch4.data.*;
+import iweb2.ch4.model.*;
+import iweb2.ch4.clustering.partitional.*;
+import iweb2.ch4.clustering.rock.*;
+import iweb2.ch4.clustering.hierarchical.*;
+import iweb2.ch4.clustering.dbscan.*;
+import iweb2.ch4.similarity.*;
+
+// --- Bagian A: K-Means Algorithm ---
+print("=== BAGIAN A: K-MEANS CLUSTERING (k = 8) ===");
+SFDataset ds = SFData.createDataset();
+DataPoint[] dps = ds.getData();
+KMeansAlgorithm kMeans = new KMeansAlgorithm(8, dps);
+kMeans.cluster();
+kMeans.print();
+
+// --- Bagian B: Robust Clustering menggunakan Links (ROCK) ---
+print("=== BAGIAN B: ROCK CLUSTERING (k = 5, threshold = 0.2, level = 21) ===");
+MyDiggSpaceDataset ds2 = MyDiggSpaceData.createDataset(15);
+DataPoint[] dps2 = ds2.getData();
+ROCKAlgorithm rock = new ROCKAlgorithm(dps2, 5, 0.2);
+Dendrogram dnd = rock.cluster();
+dnd.print(21);
+
+// --- Bagian C: DBSCAN Clustering ---
+print("=== BAGIAN C: DBSCAN CLUSTERING (eps = 0.8, minPoints = 2) ===");
+MyDiggSpaceDataset ds3 = MyDiggSpaceData.createDataset(3);
+DataPoint[] dps3 = ds3.getData();
+CosineDistance cosD = new CosineDistance();
+DBSCANAlgorithm dbscan = new DBSCANAlgorithm(dps3, cosD, 0.8, 2, true);
+dbscan.cluster();
