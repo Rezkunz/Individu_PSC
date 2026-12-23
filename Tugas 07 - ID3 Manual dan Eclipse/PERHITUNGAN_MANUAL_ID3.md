@@ -187,9 +187,9 @@ $$\text{Entropy}(S) = 0.5239 + 0.4763 + 0.5305 = \mathbf{1.5306}$$
    - $\text{Gain}(S, \text{Credit History}) = 1.5306 - \left[\frac{4}{14}(0.8113) + \frac{5}{14}(1.5219) + \frac{5}{14}(1.3710)\right] = 1.5306 - 1.2650 = \mathbf{0.2657}$
 
 3. **`Collateral`**:
-   - `none` ($11$ data: $6\text{ high}, 2\text{ mod}, 3\text{ low}$) $\rightarrow \text{Entropy} = 1.4949$
+   - `none` ($11$ data: $6\text{ high}, 2\text{ mod}, 3\text{ low}$) $\rightarrow \text{Entropy} = 1.4354$
    - `adequate` ($3$ data: $0\text{ high}, 1\text{ mod}, 2\text{ low}$) $\rightarrow \text{Entropy} = 0.9183$
-   - $\text{Gain}(S, \text{Collateral}) = 1.5306 - \left[\frac{11}{14}(1.4949) + \frac{3}{14}(0.9183)\right] = 1.5306 - 1.3713 = \mathbf{0.1593}$ *(catatan: pada beberapa versi ejaan data dengan variasi baris, tetap jauh di bawah `Income`)*
+   - $\text{Gain}(S, \text{Collateral}) = 1.5306 - \left[\frac{11}{14}(1.4354) + \frac{3}{14}(0.9183)\right] = 1.5306 - 1.3246 = \mathbf{0.2060}$
 
 4. **`Debt`**:
    - `high` ($7$ data: $4\text{ high}, 1\text{ mod}, 2\text{ low}$) $\rightarrow \text{Entropy} = 1.3788$

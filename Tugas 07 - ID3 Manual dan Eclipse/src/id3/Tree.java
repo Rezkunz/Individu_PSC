@@ -1,9 +1,6 @@
 package id3;
 
-/**
- * Kelas pembungkus pohon keputusan non-biner ID3
- * mengikuti Slide Oracle Academy Section 4-4 (Slide 13).
- */
+// Pembungkus yang menyimpan akar pohon.
 public class Tree {
     private Node root;
 

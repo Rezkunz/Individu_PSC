@@ -8,11 +8,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Scanner;
 
-/**
- * Aplikasi utama Tugas 8: Neural Network Single Layer Perceptron.
- * Memuat dataset eksternal 1.000 baris (data/kelulusan_mahasiswa_1000.csv)
- * serta menguji gerbang logika linear (AND, OR) dan batas non-linear (XOR).
- */
+// Tugas 8: perceptron pada data kelulusan 1.000 baris dan gerbang AND, OR, XOR.
 public class SinglePerceptronApp {
 
     public static void main(String[] args) throws Exception {
@@ -20,7 +16,7 @@ public class SinglePerceptronApp {
         System.out.println("  TUGAS 8 - NEURAL NETWORK SINGLE PERCEPTRON (DATASET 1.000 BARIS)");
         System.out.println("==========================================================================");
 
-        // 1. Muat Dataset 1.000 Baris Kelulusan Mahasiswa
+        // Kolom CSV: fitur1, fitur2, label.
         String csvPath = "data/kelulusan_mahasiswa_1000.csv";
         List<double[]> featList = new ArrayList<>();
         List<Integer> labelList = new ArrayList<>();
@@ -52,7 +48,7 @@ public class SinglePerceptronApp {
         SinglePerceptron studentNet = new SinglePerceptron(2, 0.15, 30, new double[]{0.10, -0.10}, 0.05);
         studentNet.train(studentInputs, studentTargets, false);
 
-        // Evaluasi juga dengan Split 800 Train / 200 Test
+        // Latih di 800 baris pertama, uji di 200 sisanya.
         double[][] train800X = Arrays.copyOfRange(studentInputs, 0, 800);
         int[] train800Y = Arrays.copyOfRange(studentTargets, 0, 800);
         double[][] test200X = Arrays.copyOfRange(studentInputs, 800, 1000);
@@ -72,7 +68,7 @@ public class SinglePerceptronApp {
         System.out.printf("    Akurasi Uji Split (800/200)    : %.2f%%%n",
                 splitNet.evaluateAccuracy(test200X, test200Y));
 
-        // 2. Pengujian Referensi Gerbang Logika (AND, OR, XOR)
+        // XOR tidak bisa dipisahkan satu garis, jadi tidak akan konvergen.
         double[][] gateInputs = {{0, 0}, {0, 1}, {1, 0}, {1, 1}};
         Map<String, List<Integer>> histories = new LinkedHashMap<>();
         histories.put("1.000 Data (LR=0.15)", studentNet.getMisclassifiedHistory());

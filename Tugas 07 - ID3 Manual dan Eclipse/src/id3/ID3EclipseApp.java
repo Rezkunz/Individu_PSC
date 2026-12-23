@@ -4,11 +4,7 @@ import id3.ID3Builder.VerboseMode;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Driver utama Tugas 7 di Eclipse IDE:
- * 1. Verifikasi perhitungan manual ID3 pada Play Outdoor Sport (14 baris, Slide Oracle 4-3).
- * 2. Pengujian otomatis ID3 di Eclipse pada dataset skala besar UCI German Credit (1.000 baris).
- */
+// Tugas 7: cocokkan ID3 dengan hitungan manual (14 baris), lalu uji di 1.000 baris.
 public class ID3EclipseApp {
 
     public static void main(String[] args) throws Exception {
@@ -16,7 +12,7 @@ public class ID3EclipseApp {
         System.out.println("  TUGAS 7 - ALGORITMA ID3 (HITUNG MANUAL & OTOMATIS 1.000 BARIS DATA)");
         System.out.println("======================================================================");
 
-        // Bagian 1: Verifikasi Hitung Manual (14 baris Play Outdoor Sport)
+        // Data cuaca 14 baris, semua langkah hitung ditampilkan.
         System.out.println("\n######################################################################");
         System.out.println("  BAGIAN 1: VERIFIKASI HITUNG MANUAL (PLAY OUTDOOR SPORT - 14 BARIS)");
         System.out.println("######################################################################");
@@ -31,7 +27,7 @@ public class ID3EclipseApp {
                 sportTree, sportTable.get(0), sportTable.subList(1, sportTable.size()));
         System.out.printf("Akurasi Play Outdoor Sport: %.2f%% (14/14 cocok 100%% dengan hitung manual)%n", sportAcc);
 
-        // Bagian 2: Pengujian Otomatis Eclipse pada Dataset 1.000 Baris (UCI German Credit)
+        // German Credit 1.000 baris, hanya hitungan akar yang ditampilkan.
         System.out.println("\n######################################################################");
         System.out.println("  BAGIAN 2: PENGUJIAN OTOMATIS ECLIPSE (UCI GERMAN CREDIT - 1.000 BARIS)");
         System.out.println("######################################################################");
@@ -47,7 +43,7 @@ public class ID3EclipseApp {
         List<ArrayList<String>> allRows = credit1000.subList(1, credit1000.size());
         double trainAcc1000 = ID3Builder.evaluateAccuracy(creditTree, credit1000.get(0), allRows);
 
-        // Evaluasi Holdout 80% Train (800 baris) / 20% Test (200 baris)
+        // Latih 800 baris, uji 200 baris yang belum pernah dilihat.
         List<ArrayList<String>> train800Table = new ArrayList<>();
         train800Table.add(credit1000.get(0));
         train800Table.addAll(credit1000.subList(1, 801));

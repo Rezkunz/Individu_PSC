@@ -1,8 +1,6 @@
 package oracle.section3;
 
-/**
- * Implementasi kelas BTree mengikuti Slide Oracle Academy Lesson 3-3 (Slide 21-30).
- */
+// BTree sesuai slide Oracle Lesson 3-3.
 public class BTree {
     private Node root;
     private Node currentNode;
@@ -15,6 +13,7 @@ public class BTree {
         return search(root, data);
     }
 
+    // Cari di seluruh pohon karena bukan BST.
     private boolean search(Node node, int data) {
         if (node == null) {
             return false;

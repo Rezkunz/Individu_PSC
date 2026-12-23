@@ -10,13 +10,7 @@ import org.bsc.langgraph4j.CompiledGraph;
 import org.bsc.langgraph4j.StateGraph;
 import org.bsc.langgraph4j.action.EdgeAction;
 
-/**
- * Practical Example 2:
- * Supervisor Multi-Agent dengan Conditional Routing (EdgeAction).
- * Agen Supervisor mengklasifikasikan tiket masuk dan meneruskannya secara dinamis
- * ke agen spesialis yang tepat (TechnicalAgent, BillingAgent, atau SecurityAgent),
- * lalu hasilnya digabungkan oleh AggregatorAgent.
- */
+// Supervisor memilih satu dari tiga spesialis, hasilnya dirangkum synthesizer.
 public class SupervisorRoutingExample {
 
     public static void runDemo() throws Exception {
@@ -27,6 +21,7 @@ public class SupervisorRoutingExample {
         StateGraph<WorkflowState> workflow = new StateGraph<>(WorkflowState.SCHEMA, WorkflowState::new);
 
         // 1. Supervisor Agent: menganalisis intent & menentukan rute spesialis
+        // Rute dipilih dari kata kunci tiket. Jawaban spesialis berupa teks tetap.
         workflow.addNode("supervisor", node_async(state -> {
             String query = state.input().toLowerCase();
             String route;

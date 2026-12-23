@@ -1,0 +1,203 @@
+NARASI PRESENTASI
+Pengembangan Sistem Cerdas (BBK4EBB3) - Tugas Individu
+Reza Dwi Saputra - 102022300078 - BS1SI-47-REG-01
+File PPT: PSC_Tugas_Individu_Reza_LMS.pptx
+
+
+SLIDE 1 - Pembuka
+
+Assalamualaikum. Ini presentasi tugas individu mata kuliah Pengembangan
+Sistem Cerdas, disusun oleh Reza Dwi Saputra.
+
+
+SLIDE 2 - Daftar Tugas
+
+Tugas I ada enam, mulai dari binary tree sampai reinforcement learning.
+Lalu Tugas III praktikum 1 sampai 4, kuis Oracle, dan final exam. Di
+sebelahnya ada meme "Step by Step".
+
+
+SLIDE 3 - Binary Tree Fleksibel
+
+Tugas pertama adalah program binary tree dengan jumlah node bebas.
+Pohonnya bisa diisi per tingkat, mengikuti aturan BST, atau disusun manual.
+Setelah jadi, pohon ditampilkan lalu dikunjungi dengan empat cara:
+pre-order, in-order, post-order, dan level-order. Bedanya ada di urutan.
+
+Di kotak output ada contoh pohon dengan 6 node. Bentuk pohonnya digambar
+menyamping, angka 10 jadi akarnya. Tingginya 3 dan daunnya 40, 50, serta
+60. Di bawahnya terlihat urutan hasil keempat traversal.
+
+
+SLIDE 4 - Rekursi
+
+Tugas ini mempraktikkan kode dari slide Oracle section 3. Rekursi adalah
+fungsi yang memanggil dirinya sendiri sampai syarat berhenti terpenuhi.
+Contohnya power(2,3) dipecah jadi 2 x power(2,2), terus sampai pangkat 0.
+
+Di kotak output, power(2,3) menghasilkan 8, lalu ada faktorial dan deret
+Fibonacci. Saat angkanya dibuat sangat besar, muncul StackOverflowError
+karena panggilannya terlalu dalam. Bagian bawah menampilkan traversal dan
+diagram pohon dengan 7 node.
+
+
+SLIDE 5 - Single Perceptron
+
+Single perceptron hanya punya satu neuron. Input dikali bobot, ditambah
+bias, lalu keluarannya 0 atau 1. Kalau tebakannya salah, bobot diperbaiki.
+
+Grafik kiri menunjukkan jumlah tebakan salah di tiap epoch. Garis biru,
+yaitu 1.000 data kelulusan, turun dari 16 kesalahan jadi 0 di epoch kedua.
+Garis hijau (AND) dan oranye (OR) mencapai 0 di epoch keempat. Garis ungu
+(XOR) tetap di 4 kesalahan.
+
+Grafik kanan menunjukkan sebaran datanya. Titik hijau yang lulus, titik
+merah yang tidak lulus. Garis putus-putus adalah batas yang dipelajari
+perceptron, dan kedua warna terpisah sempurna. XOR tidak bisa begini
+karena tidak mungkin dipisahkan dengan satu garis lurus.
+
+
+SLIDE 6 - Fungsi Aktivasi
+
+Ini pengembangan dari contoh Neuron2 di kelas. Enam fungsi aktivasi diuji
+dengan empat learning rate pada 1.000 data. Di dalam kode learning rate
+dibagi 50, jadi 0,20 di grafik sebenarnya 0,004.
+
+Pada kedua grafik, sumbu bawah adalah epoch dan sumbu kiri adalah error.
+Makin rendah garisnya, makin baik. Grafik kiri membandingkan fungsi
+aktivasi. Step paling cepat jadi 0, ReLU paling rendah di antara yang lain,
+dan Linear berhenti paling tinggi.
+
+Grafik kanan memakai Tanh dengan empat learning rate. Garis biru (0,02)
+turun paling lambat, sedangkan garis ungu (0,40) turun paling cepat. Tabel
+di bawahnya berisi error akhir tiap kombinasi, dan akurasi terbaik semua
+fungsi aktivasi mencapai 100%.
+
+
+SLIDE 7 - Backpropagation
+
+Backpropagation bekerja dengan menghitung output dulu, lalu error dikirim
+balik untuk memperbaiki bobot tiap lapisan. Jaringannya 2 input, 6 hidden,
+dan 1 output, diuji pada pola XOR.
+
+Grafik kiri membandingkan learning rate. Garis merah (0,05) hampir datar
+dan oranye (0,10) baru mulai turun. Garis biru, hijau, dan ungu (0,20
+sampai 0,60) turun sampai dekat nol. Jadi makin besar learning rate, makin
+cepat belajarnya.
+
+Grafik kanan membandingkan lima fungsi aktivasi. Sigmoid paling lambat,
+sedangkan Tanh, ReLU, Leaky ReLU, dan ELU sudah rendah di sekitar epoch 15.
+Di tabel terlihat akurasi naik dari 69,3% pada learning rate 0,05 sampai
+100% pada 0,40.
+
+
+SLIDE 8 - Multilayer Perceptron (WEKA)
+
+Tugas ini menebak kredit good atau bad dari data German Credit, berisi
+1.000 nasabah dengan 20 indikator. Pengujiannya memakai 10-fold cross
+validation.
+
+Ada tiga grafik akurasi. Grafik biru menunjukkan learning rate: makin
+besar, akurasi turun dari 74,0% ke 70,2%. Grafik hijau untuk momentum
+stabil di sekitar 74%, lalu turun di 0,70. Grafik oranye untuk epoch
+memuncak di 100 epoch dengan 74,7%, setelah itu menurun.
+
+Di bawahnya terlihat kelas bad masih lemah, hanya 142 benar dari 300.
+Menebak semua good saja sebenarnya sudah 70%.
+
+
+SLIDE 9 - ID3 Manual dan Eclipse
+
+ID3 membuat pohon keputusan dengan memilih atribut yang information
+gain-nya paling besar sebagai akar, lalu diulang di tiap cabang.
+
+Di kotak output, data cuaca 14 baris menunjukkan Outlook punya gain
+terbesar, 0,2467, sehingga jadi akar. Hasil program sama dengan hitungan
+manual. Di data kredit 1.000 baris, akarnya CheckingStatus. Akurasi data
+latih 91,9%, tetapi data uji hanya 69,5%, artinya terjadi overfitting.
+
+
+SLIDE 10 - LangGraph4j Multiagen
+
+Di tugas ini beberapa agen saling mengoper pekerjaan memakai LangGraph4j.
+Tiga contohnya mengikuti artikel James Tang: alur lurus, alur bercabang,
+dan pemanggilan async. Lalu ditambah supervisor dan writer-critic.
+
+Di kotak output, pertanyaan cuaca dan hitungan diarahkan ke tool, sedangkan
+obrolan biasa langsung dijawab. Supervisor membagi tiket ke bagian
+technical, billing, dan security. Draf writer mendapat skor 68, direvisi,
+lalu naik jadi 92. Jawaban agennya masih simulasi.
+
+
+SLIDE 11 - Reinforcement Learning
+
+Agen belajar mencari jalan di grid 3x4 selama 25.000 episode. Reward-nya
++1 di goal, -1 di jebakan, dan -0,04 tiap melangkah.
+
+Peta kiri menunjukkan arah terbaik di tiap kotak. Kotak hijau adalah goal,
+merah jebakan, dan hitam penghalang. Panah adalah langkah yang dipilih
+agen, dan angka V* makin besar kalau kotaknya makin dekat ke goal.
+
+Peta kanan membagi tiap kotak jadi empat segitiga untuk nilai arah atas,
+bawah, kiri, dan kanan. Segitiga biru adalah nilai tertinggi, sedangkan
+-1,00 berwarna merah berarti arah itu langsung masuk jebakan. Dari semua
+9 kotak awal, agen berhasil sampai goal. Dari kiri bawah, lewat atas dan
+lewat kanan sama bagusnya.
+
+
+SLIDE 12 - Praktikum Modul 1 & 2
+
+Praktikum ini mendeteksi transaksi penipuan dengan neural network.
+Screenshot atas menunjukkan classifier dilatih, disimpan, lalu dipakai.
+Transaksi 1 dari Expedia Travel dinilai valid, sedangkan transaksi 305 dari
+Canadian Pharmacy dinilai fraud. Saat diuji pada 1.100 data, semuanya benar.
+
+Screenshot bawah adalah pengujian ulang setelah nama toko diganti "SOME
+DUDE". Hasilnya 1.096 benar. Empat transaksi valid salah dinilai, tetapi
+semua fraud tetap terdeteksi.
+
+
+SLIDE 13 - Praktikum Modul 3
+
+Praktikum ini menilai kelayakan kredit dengan decision tree. Di screenshot
+terlihat 64.375 dari 100.000 data uji ditebak benar, atau sekitar 64,4%.
+
+Tabel di bawahnya adalah confusion matrix dengan kelas EX, VG, GD, BD, dan
+DN. Angka di garis diagonal adalah tebakan yang benar, sedangkan angka
+lainnya adalah tebakan yang tertukar kelas.
+
+
+SLIDE 14 - Praktikum Modul 4
+
+Clustering berarti mengelompokkan data tanpa label. Screenshot kiri adalah
+K-Means yang mengelompokkan nama pengguna, satu kurung kurawal berarti satu
+kelompok. Hasilnya bisa berbeda tiap dijalankan karena titik awalnya acak.
+
+Screenshot tengah adalah ROCK, yang menyatukan judul berita yang sama,
+misalnya "Contract Free on AT&T". Screenshot kanan adalah DBSCAN, yang juga
+mengelompokkan judul berita dengan batas kemiripan 0,8 dan minimal 2 titik.
+
+
+SLIDE 15 - Kuis Oracle Academy
+
+Nilai kuis 1 dan 2 adalah 93,33%, sedangkan kuis 3 dan 4 adalah 100%.
+Keduanya di atas batas lulus 70%, sesuai screenshot.
+
+
+SLIDE 16 - Final Exam
+
+Nilai final exam AIML Oracle Academy adalah 92%, di atas batas lulus 60%,
+seperti terlihat di screenshot.
+
+
+SLIDE 17 - Kesimpulan
+
+Tugas-tugas ini mencakup struktur pohon, neural network, multi-agen, dan
+reinforcement learning. Tabelnya merangkum yang dipelajari dan hasil tiap
+kelompok. Catatan pentingnya, akurasi data latih yang tinggi belum tentu
+tinggi juga di data uji. Ditutup dengan meme "Cukup Mengerti".
+
+
+SLIDE 18 - Penutup
+
+Sekian presentasinya. Terima kasih, silakan kalau ada pertanyaan.

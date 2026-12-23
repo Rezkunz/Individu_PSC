@@ -7,13 +7,8 @@ import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.StandardCopyOption;
 
-/**
- * Runner otomatis menggunakan bsh.Interpreter untuk mengeksekusi dan memverifikasi
- * seluruh tahapan BeanShell pada:
- * - Praktikum Modul 2 (Week 7): Fraud Detection dengan Neural Network + Uji Noise "SOME DUDE"
- * - Praktikum Modul 3 (Week 9): Credit Worthiness Evaluation dengan Decision Tree
- * - Praktikum Modul 4 (Week 9): Clustering K-Means, ROCK, dan DBSCAN
- */
+// Menjalankan script BeanShell praktikum modul 2, 3, dan 4.
+// Argumen 2, 3, atau 4 untuk memilih satu modul; tanpa argumen semua dijalankan.
 public class PraktikumAllModulesRunner {
 
     public static void main(String[] args) throws Exception {
@@ -38,7 +33,7 @@ public class PraktikumAllModulesRunner {
         Interpreter bsh = new Interpreter();
         bsh.source("scripts/modul2_fraud_nn.bsh");
 
-        // Langkah 11: Eksperimen Memasukkan Noise ("BLACK DIAMOND COFFEE" -> "SOME DUDE")
+        // Uji noise: ganti nama toko di data uji, lalu evaluasi ulang.
         System.out.println("\n--- Langkah 11: Uji Generalisasi dengan Noise ('BLACK DIAMOND COFFEE' -> 'SOME DUDE') ---");
         File testFile = new File(IWeb2Config.getHome() + "/data/ch05/fraud/test-txns.txt");
         File backupFile = new File(IWeb2Config.getHome() + "/data/ch05/fraud/test-txns-original.txt");
@@ -55,8 +50,8 @@ public class PraktikumAllModulesRunner {
             bsh.eval("auditor = new FraudErrorEstimator(testDS, nnClone);");
             bsh.eval("auditor.run();");
         } finally {
-            // Kembalikan file test-txns.txt ke kondisi asli agar pengujian tetap bersih
-            Files.copy(backupFile.toPath(), testFile.toPath(), StandardCopyOption.REPLACE_EXISTING);
+            // File data uji dikembalikan ke isi asli, juga kalau evaluasinya gagal.
+            Files.write(testFile.toPath(), originalContent.getBytes(StandardCharsets.UTF_8));
         }
     }
 

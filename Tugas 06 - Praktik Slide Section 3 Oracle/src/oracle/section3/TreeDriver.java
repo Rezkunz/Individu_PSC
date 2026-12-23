@@ -1,9 +1,6 @@
 package oracle.section3;
 
-/**
- * Driver kedua mengikuti Slide Oracle Academy Lesson 3-3 (Slide 31-35):
- * Menguji seluruh method pada kelas BTree.
- */
+// Uji kelas BTree dengan pohon yang sama.
 public class TreeDriver {
     public static void main(String[] args) {
         System.out.println("Creating Tree");

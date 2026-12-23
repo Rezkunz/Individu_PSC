@@ -1,9 +1,6 @@
 package oracle.section3;
 
-/**
- * Driver pertama mengikuti Slide Oracle Academy Lesson 3-3 (Slide 13-15 & Slide 20):
- * Menguji kelas Node secara langsung dengan 7 simpul sesuai diagram slide.
- */
+// Uji kelas Node dengan pohon 7 simpul dari slide.
 public class NodeDriver {
     public static void main(String[] args) {
         Node root = new Node(1);

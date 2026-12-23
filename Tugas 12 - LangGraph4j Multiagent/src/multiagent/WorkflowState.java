@@ -7,10 +7,7 @@ import org.bsc.langgraph4j.state.AgentState;
 import org.bsc.langgraph4j.state.Channel;
 import org.bsc.langgraph4j.state.Channels;
 
-/**
- * Shared AgentState untuk pertukaran memori, log percakapan antar-agen,
- * hasil riset, draf tulisan, skor evaluasi, dan keputusan akhir pada LangGraph4j.
- */
+// State yang dibaca dan ditulis semua agen. logs dan researchNotes ditambah, lainnya ditimpa.
 public class WorkflowState extends AgentState {
 
     public static final Map<String, Channel<?>> SCHEMA = Map.of(

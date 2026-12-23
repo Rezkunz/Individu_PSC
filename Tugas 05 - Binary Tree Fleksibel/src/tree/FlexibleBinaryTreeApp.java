@@ -2,16 +2,8 @@ package tree;
 
 import java.util.Scanner;
 
-/**
- * Aplikasi utama Tugas 5: Binary Tree dengan jumlah node fleksibel,
- * eksekusi algoritma tree traversal, dan penampilan struktur pohon.
- *
- * Cara menjalankan:
- * - Tanpa argumen (di Eclipse / terminal): menjalankan contoh demonstrasi
- *   lalu masuk ke menu interaktif agar jumlah node N bisa diinput bebas.
- * - Argumen "--demo": menjalankan skenario uji otomatis dengan berbagai ukuran node (N=6, N=10, N=13)
- *   tanpa menunggu input keyboard.
- */
+// Tugas 5: demo binary tree lalu menu interaktif.
+// Argumen --demo hanya menjalankan demo tanpa input.
 public class FlexibleBinaryTreeApp {
 
     public static void main(String[] args) {
@@ -73,6 +65,9 @@ public class FlexibleBinaryTreeApp {
                 + FlexibleBinaryTree.formatSequence(tree.traversePostOrder()));
         System.out.println("  - Level-Order (Per Level / BFS)       : "
                 + FlexibleBinaryTree.formatSequence(tree.traverseLevelOrder()));
+
+        System.out.println("\n[4] Gambar Urutan Kunjungan Tiap Traversal:");
+        tree.printTraversalDiagrams();
     }
 
     private static void runInteractiveMenu() {
@@ -111,6 +106,7 @@ public class FlexibleBinaryTreeApp {
 
                 if ("O".equalsIgnoreCase(mode)) {
                     for (int i = 1; i <= n; i++) {
+                        // Nilai otomatis: acak semu untuk BST, 10, 20, 30, ... untuk level-order.
                         int val = isBST ? ((i * 37) % (n * 10) + 1) : (i * 10);
                         if (isBST) {
                             customTree.insertBST(val);

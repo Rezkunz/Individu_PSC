@@ -1,0 +1,464 @@
+NASKAH PRESENTASI - PENGEMBANGAN SISTEM CERDAS (SESUAI RPS)
+Reza Dwi Saputra - 102022300078
+==========================================================================
+
+URUTAN PRESENTASI (sesuai RPS dan deck *_RPS.pptx)
+  1. Pembuka
+  2. Kuis Oracle dan Final Exam
+  3. Tugas I (Individu), enam tugas:
+       3.1 Binary Tree          (folder Tugas 05)
+       3.2 Single Perceptron    (folder Tugas 08)
+       3.3 Multilayer Perceptron WEKA (folder Tugas 09)
+       3.4 ID3 manual           (folder Tugas 07)
+       3.5 LangGraph Multiagent (folder Tugas 12)
+       3.6 Reinforcement Learning (folder Tugas 13)
+  4. Tugas III (Individu): Praktikum Modul 1 sampai 4 (folder Tugas 03 dan 04)
+  5. Kesimpulan
+
+TIP SINGKAT: tiap tugas jelaskan dengan pola yang sama:
+  (a) soalnya apa -> (b) programnya ngapain -> (c) angka/indikator yang dipakai
+  -> (d) hasilnya -> (e) apa yang saya kembangkan dari contoh.
+Perkiraan waktu: 2 menit per tugas, praktikum 4 sampai 5 menit.
+
+
+==========================================================================
+1. PEMBUKA (30 detik)
+==========================================================================
+- Nama, mata kuliah, dan "Saya akan membahas tugas sesuai RPS: kuis,
+  enam tugas individu (Tugas I), dan praktikum 1 sampai 4".
+- Semua program ditulis dengan Java. Tiap folder punya run.bat untuk menjalankan.
+- Tiap tugas ada file hasil_output.txt (hasil jalan yang sudah disimpan).
+
+
+==========================================================================
+2. KUIS ORACLE DAN FINAL EXAM (30 detik, ini nilai ujian, bukan program)
+==========================================================================
+- Kuis Oracle Academy: nilai 93,33% dan 100%.
+- Final Exam AIML Oracle: 92%.
+- Cukup disebut hasilnya, tidak ada kode yang dijelaskan.
+
+
+==========================================================================
+3.1 TUGAS 05 - BINARY TREE (RPS: "Binary Tree Task")
+==========================================================================
+SOAL
+  Membuat binary tree di Java dengan jumlah node bebas (N dinamis), lalu
+  menjalankan traversal dan menampilkan bentuk pohonnya.
+
+YANG PERLU DIJELASKAN
+  1. Pohon biner = data bercabang, tiap node punya paling banyak anak kiri
+     dan anak kanan.
+  2. Tiga cara mengisi pohon:
+       - level-order: node baru ke tempat kosong pertama (atas ke bawah,
+         kiri ke kanan), pakai antrean (Queue)
+       - BST: lebih kecil ke kiri, lebih besar atau sama ke kanan
+       - manual: pengguna menentukan parent dan sisi kiri/kanan
+  3. Empat traversal:
+       Pre-order   : induk, kiri, kanan
+       In-order    : kiri, induk, kanan
+       Post-order  : kiri, kanan, induk
+       Level-order : per tingkat (pakai antrean, bukan rekursi)
+  4. Juga dihitung jumlah node, tinggi pohon, dan daun (node tanpa anak).
+  5. Ada dua gaya gambar pohon (horizontal dan atas-bawah) dan menu interaktif.
+
+INDIKATOR (angka)
+  Tidak ada learning rate atau epoch. Ini bukan proses belajar, hanya struktur data.
+
+HASIL (Demo 1, 6 node: 10,20,30,40,50,60)
+  Jumlah node 6, tinggi 3, daun [40, 50, 60]
+  Pre-order   : 10 20 40 50 30 60
+  In-order    : 40 20 50 10 60 30
+  Post-order  : 40 50 20 60 30 10
+  Level-order : 10 20 30 40 50 60
+  Demo 2: BST 11 node (50,30,75,20,40,65,85,15,35,70,95).
+
+PENGEMBANGAN DARI CONTOH
+  Contoh Oracle hanya pohon 7 node yang tertulis tetap. Sekarang: jumlah node
+  bebas, tiga cara mengisi pohon, ada traversal level-order, tinggi dan daun,
+  dua gaya diagram, dan menu interaktif.
+
+CARA MENJALANKAN
+  cd "Tugas 05 - Binary Tree Fleksibel"
+  .\run.bat          (demo + menu)      |   .\run.bat --demo   (demo saja)
+
+KEMUNGKINAN PERTANYAAN
+  - Beda in-order dan level-order? In-order pakai rekursi (kiri-induk-kanan),
+    level-order pakai antrean dan membaca per tingkat.
+  - Kenapa diagram atas-bawah dibatasi tinggi 5? Lebarnya berlipat tiap tingkat.
+
+
+==========================================================================
+3.2 TUGAS 08 - NEURAL NETWORK SINGLE PERCEPTRON
+==========================================================================
+SOAL
+  Membuat single layer perceptron dari nol di Java, dilatih dengan data
+  eksternal 1.000 baris (kelulusan mahasiswa), lalu dibuat grafik konvergensi.
+
+DATA
+  data/kelulusan_mahasiswa_1000.csv. Kolom: jam_belajar_norm, kehadiran_norm
+  (skala 0 sampai 1), dan lulus (1 = lulus). 500 lulus dan 500 tidak lulus.
+
+YANG PERLU DIJELASKAN
+  1. Cara hitung: net = bias + w1*x1 + w2*x2.
+  2. Fungsi aktivasi step: net >= 0 keluar 1, selain itu 0.
+  3. Cara belajar tiap data: error = target - keluaran. Kalau error tidak nol:
+       w = w + lr * error * x
+       bias = bias + lr * error
+     Kalau tebakan benar, bobot tidak diubah.
+  4. Satu epoch penuh tanpa kesalahan = konvergen, pelatihan berhenti.
+  5. Satu perceptron hanya bisa membuat satu garis lurus pemisah.
+
+INDIKATOR (angka)
+  Data kelulusan 1.000 baris:
+     Learning rate     0.15
+     Epoch maksimal    30
+     Bobot awal        (0.10, -0.10)
+     Bias awal         0.05
+  Uji split: dilatih di 800 baris pertama, diuji di 200 baris terakhir
+     (pengaturan sama).
+  Gerbang logika AND, OR, XOR:
+     Learning rate 0.2, epoch maksimal 15, bobot awal 0, bias 0.
+
+HASIL
+  - Data kelulusan: konvergen di epoch ke-2. Jumlah kesalahan per epoch
+    [16, 0]. Bobot akhir w1=0.3235, w2=0.2006, bias=-0.2500.
+    Akurasi 100% (penuh) dan 100% (uji split).
+  - AND: konvergen (epoch 4), akurasi 100%.
+  - OR : konvergen (epoch 4), akurasi 100%.
+  - XOR: TIDAK konvergen sampai epoch 15, akurasi 50%.
+
+KENAPA XOR GAGAL (poin penting)
+  Pada XOR tidak ada satu garis lurus yang memisahkan kelas 0 dan 1.
+  Karena itu perlu jaringan berlapis (Multilayer Perceptron, tugas berikutnya).
+
+PENGEMBANGAN DARI CONTOH
+  Dilatih dari file CSV 1.000 data (bukan data kecil di kode), ada uji split
+  800/200, dibandingkan dengan AND/OR/XOR, dan grafik error serta garis
+  pemisah dibuat otomatis (output/perceptron_summary.png).
+
+CARA MENJALANKAN
+  cd "Tugas 08 - Neural Network Single Perceptron"
+  .\run.bat
+
+KEMUNGKINAN PERTANYAAN
+  - Kenapa learning rate 0.15? Itu pengaturan yang saya pakai. Intinya
+    lr mengatur besar langkah perbaikan bobot. Terlalu kecil lambat,
+    terlalu besar bisa tidak stabil. Data ini mudah dipisah sehingga cepat
+    konvergen.
+  - Kenapa akurasi uji 100%? Datanya terpisah linear dengan baik.
+
+
+==========================================================================
+3.3 TUGAS 09 - NEURAL NETWORK MULTILAYER PERCEPTRON (WEKA)
+==========================================================================
+SOAL
+  Memakai WEKA untuk melatih MultilayerPerceptron pada dataset UCI German
+  Credit (1.000 nasabah, 20 indikator). Target: kredit good atau bad.
+
+DATA
+  data/credit_german_1000.arff. 700 good (70%) dan 300 bad (30%).
+
+YANG PERLU DIJELASKAN
+  1. WEKA = pustaka machine learning siap pakai. Saya tidak menulis
+     backpropagation sendiri di tugas ini.
+  2. Ranking indikator pakai InfoGain dan korelasi. Tiga teratas:
+     checking_status (0.0947), credit_history (0.0436), duration (0.0329).
+  3. Tiga eksperimen BERTAHAP: ubah satu parameter, yang lain tetap, lalu
+     nilai terbaik dibawa ke eksperimen berikutnya.
+  4. Penilaian pakai 10-fold cross validation: data dibagi 10 bagian,
+     bergantian 9 untuk latih dan 1 untuk uji. Seed tetap 42 supaya hasilnya
+     bisa diulang.
+
+INDIKATOR (angka)
+  Struktur jaringan: 1 lapisan tersembunyi, 8 neuron.
+  Eksperimen 1, learning rate : 0.02, 0.05, 0.10, 0.20, 0.40
+                                (momentum 0.20, epoch 200)
+  Eksperimen 2, momentum      : 0.00, 0.10, 0.20, 0.40, 0.70
+                                (memakai learning rate terbaik, epoch 200)
+  Eksperimen 3, epoch         : 50, 100, 200, 300, 500
+                                (memakai learning rate dan momentum terbaik)
+  SETELAN TERBAIK: learning rate 0.02, momentum 0.00, epoch 100.
+
+ARTI ISTILAH
+  Learning rate = besar langkah belajar.
+  Momentum      = dorongan arah update sebelumnya supaya belajar lebih stabil.
+  Epoch         = satu putaran penuh melewati seluruh data latih.
+
+HASIL (model terbaik)
+  Benar 747 dari 1.000 = 74,7%. RMSE 0.4139. ROC-AUC 0.7767.
+  Confusion matrix: good 605 benar dan 95 salah; bad 142 benar dan 158 salah.
+
+ARTI METRIK
+  Akurasi = persentase benar. RMSE = rata-rata error (kecil lebih baik).
+  ROC-AUC = kemampuan membedakan dua kelas (0,5 asal, 1 sempurna).
+
+CARA MEMBACA HASIL DENGAN JUJUR (sebutkan ini)
+  Menebak "semua good" saja sudah 70%. Jadi 74,7% hanya sedikit di atasnya,
+  dan model masih lemah mengenali kelas bad (hanya 142 dari 300 benar).
+
+PENGEMBANGAN DARI CONTOH
+  Ranking 20 indikator kredit; learning rate, momentum, dan epoch dicoba
+  bertahap; penilaian diperluas (Kappa, RMSE, F1, ROC-AUC, confusion matrix);
+  grafik PNG otomatis (output/weka_mlp_comparison.png).
+
+CARA MENJALANKAN
+  cd "Tugas 09 - Neural Network MLP WEKA"
+  .\run.bat
+
+KEMUNGKINAN PERTANYAAN
+  - Kenapa epoch 100 lebih baik dari 500? Epoch terlalu banyak bisa membuat
+    model terlalu menghafal data latih (overfitting).
+  - Kenapa pakai 10-fold? Supaya setiap nasabah pernah jadi data uji, hasilnya
+    lebih jujur daripada menguji di data yang sama dengan data latih.
+
+
+==========================================================================
+3.4 TUGAS 07 - ID3 MANUAL GENERATION
+==========================================================================
+SOAL
+  (1) Hitung manual pohon keputusan ID3 (entropy dan information gain),
+  contoh Play Outdoor Sport dari slide Oracle. (2) Implementasi otomatis di
+  Eclipse yang memverifikasi hitungan manual, lalu dipakai ke data kredit
+  1.000 baris.
+
+YANG PERLU DIJELASKAN
+  1. Entropy = ukuran ketidakpastian: -Sigma p*log2(p). Nol kalau semua satu kelas.
+  2. Information Gain = Entropy awal - Sigma (|Sv|/|S|) * Entropy(Sv).
+     Atribut dengan gain terbesar jadi pertanyaan (akar).
+  3. Hitungan manual data cuaca (14 baris, 9 Yes dan 5 No):
+       Entropy(S) = 0.9403
+       Gain: Outlook 0.2467 (terbesar), Humidity 0.1518, Wind 0.0481,
+             Temperature 0.0292
+       Maka akar = Outlook.
+       Overcast semuanya Yes -> daun Yes.
+       Sunny dipecah Humidity: High = No, Normal = Yes.
+       Rain dipecah Wind: Weak = Yes, Strong = No.
+  4. Program mengulang proses yang sama secara rekursif: kalau satu kelas
+     jadi daun; kalau atribut habis ambil kelas terbanyak; selain itu pilih
+     gain terbesar lalu pecah.
+  5. Hasil program sama dengan hitungan manual.
+
+INDIKATOR (angka)
+  Tidak ada learning rate atau epoch (dihitung langsung, tidak berulang
+  belajar). Indikatornya: entropy, information gain, jumlah aturan, akurasi.
+  Data kredit: 1.000 baris, atribut CheckingStatus, CreditHistory, Savings,
+  Employment, Property, Housing, Job; kelas good/bad.
+  Uji split: latih 800 baris pertama, uji 200 baris terakhir.
+
+HASIL
+  Cuaca: akar Outlook, sama dengan hitung manual.
+  Data kredit: akar CheckingStatus, 439 aturan,
+  akurasi latih 91,90%, akurasi uji 69,50%.
+
+ARTI HASIL (poin penting)
+  Akurasi latih 91,9% tapi uji hanya 69,5% = OVERFITTING. Pohon terlalu
+  hafal data latih (439 aturan terlalu banyak).
+
+PENGEMBANGAN DARI CONTOH
+  Dihitung manual dulu, program dicocokkan dengan hitungan manual, lalu dicoba
+  ke 1.000 data kredit dengan uji split 800/200 untuk melihat overfitting.
+
+CARA MENJALANKAN
+  cd "Tugas 07 - ID3 Manual dan Eclipse"
+  .\run.bat
+  (hitungan manual lengkap ada di PERHITUNGAN_MANUAL_ID3.md)
+
+
+==========================================================================
+3.5 TUGAS 12 - LANGGRAPH MULTIAGENT
+==========================================================================
+SOAL
+  Membuat sistem multi-agen berbasis graf di Java dengan LangGraph4j
+  (versi 1.8.27), mengikuti artikel "Building Multi-Agent Workflows with
+  LangGraph4j: Practical Examples".
+
+KONSEP YANG PERLU DIJELASKAN
+  Agen/node  = satu langkah kerja.
+  State      = kotak data bersama yang dibawa antar node.
+  Edge       = panah ke node berikutnya.
+  Conditional edge = panah yang tujuannya dipilih saat jalan, sesuai isi state.
+  PENTING: semua agen adalah SIMULASI. Tidak ada model AI/LLM yang dipanggil.
+
+TIGA CONTOH ARTIKEL
+  1. Alur lurus: greeter -> processor -> responder. Step count naik dari 0
+     menjadi 1. Hasil akhir "Final Step Count: 1".
+  2. Routing bersyarat: kata "weather" atau "calculate/math" diarahkan ke
+     tool_executor; lainnya langsung ke response_generator.
+  3. Async LLM: node menunggu 3 detik untuk meniru waktu tunggu LLM.
+  (Beberapa import dan satu kurung kurawal di artikel hilang, sudah saya lengkapi.)
+
+TIGA PENGEMBANGAN SAYA
+  1. Pipeline lurus (nama "Reza", topik "Stateful Multi-Agent Systems di JVM").
+  2. Supervisor: memilih rute tiket dari kata kunci:
+       tagihan/invoice/pembayaran -> billing
+       akses/token/keamanan       -> security
+       selain itu                 -> technical
+     lalu synthesizer merangkum. Diuji 3 tiket.
+  3. Siklus writer-critic: planner -> researcher -> writer <-> critic ->
+     publisher. Critic memberi skor 92 jika draf memuat "38%" dan
+     "Rekomendasi", selain itu 68. Kalau skor >= 85 atau sudah 3 draf maka
+     publish; kalau tidak kembali ke writer.
+
+INDIKATOR (angka)
+  Tidak ada learning rate atau epoch (tidak ada pelatihan).
+  Indikator: skor kritik (ambang lolos 85), batas maksimal 3 draf.
+
+HASIL
+  Draf 1 dapat skor 68, direvisi; draf 2 dapat skor 92, lalu dipublikasikan.
+  Tiket diarahkan ke TECHNICAL, BILLING, SECURITY. Struktur graf diekspor
+  otomatis sebagai diagram Mermaid.
+
+CARA MENJALANKAN
+  cd "Tugas 12 - LangGraph4j Multiagent"
+  .\run.bat      (contoh 3 terasa berhenti sekitar 3 detik, itu normal)
+
+KEMUNGKINAN PERTANYAAN
+  - Apakah memakai LLM sungguhan? Tidak, agennya simulasi aturan sederhana.
+    Yang dipelajari adalah cara membuat alur graf, state, dan percabangan.
+  - Apa bedanya siklus dengan alur lurus? Siklus punya conditional edge yang
+    bisa kembali ke node sebelumnya (writer) sampai syarat lolos.
+
+
+==========================================================================
+3.6 TUGAS 13 - REINFORCEMENT LEARNING (Q-LEARNING GRIDWORLD)
+==========================================================================
+SOAL
+  Mengembangkan contoh Q-Learning dari slide kuliah menjadi Gridworld 3x4.
+
+YANG PERLU DIJELASKAN
+  1. RL = belajar lewat percobaan dan hadiah (reward), tanpa diberi jawaban.
+  2. Q-Learning menyimpan tabel Q(s,a) = seberapa bagus aksi a di kotak s.
+     Rumus:  Q(s,a) = Q(s,a) + alpha * ( R + gamma * maxQ(s') - Q(s,a) )
+  3. Dunia grid 3 baris x 4 kolom:
+       Goal (0,3)      : reward +1,00, episode selesai
+       Jebakan (1,3)   : reward -1,00, episode selesai
+       Tembok (1,1)    : tidak bisa dilewati
+       9 kotak putih   : tiap langkah -0,04 (supaya tidak berputar-putar)
+     Aksi: ATAS, BAWAH, KIRI, KANAN. Menabrak tepi/tembok = tetap di tempat.
+  4. Selama latihan agen memilih aksi secara acak penuh. Itu tidak masalah
+     untuk Q-Learning karena ia belajar nilai terbaik dari pengalaman.
+     Setelah selesai, tabel Q dipakai untuk memilih aksi terbaik (policy).
+
+INDIKATOR (angka)
+  Learning rate (alpha)    0.1
+  Discount (gamma)         0.9
+  Jumlah episode           25.000 (di RL tidak ada "epoch", satuannya episode)
+  Batas langkah per episode 200
+  Reward: goal +1,00; jebakan -1,00; tiap langkah -0,04.
+
+HASIL
+  Semua 9 kotak awal berakhir di GOAL (+1). Contoh:
+    Start (2,0): ATAS, ATAS, KANAN, KANAN, KANAN, total reward +0,84
+    Start (2,1): KANAN, ATAS, ATAS, KANAN, total +0,88
+    Start (2,3): KIRI, ATAS, ATAS, KANAN, total +0,88
+  Start (2,3) tepat di bawah jebakan; agen belajar belok KIRI untuk menghindarinya.
+  Cek manual: Q*(S2,KANAN)=1.0; Q*(S1,KANAN)=-0.04+0.9*1.0=0.86;
+              Q*(S0,KANAN)=-0.04+0.9*0.86=0.734.
+
+PENGEMBANGAN DARI CONTOH
+  Slide: dunia 2x3, reward hanya goal +100, 1.000 episode, keluaran teks.
+  Tugas: dunia 3x4, ada jebakan/tembok/biaya langkah, 25.000 episode, keluaran
+  tabel Q dan V, peta ASCII, simulasi 9 titik awal, dan gambar PNG.
+
+CARA MENJALANKAN
+  cd "Tugas 13 - Reinforcement Learning Gridworld"
+  .\run.bat
+
+KEMUNGKINAN PERTANYAAN
+  - Apa arti gamma 0.9? Hadiah di masa depan masih dianggap penting (90%).
+  - Kenapa langkah diberi -0,04? Supaya agen memilih jalan terpendek, tidak
+    berputar-putar.
+
+
+==========================================================================
+4. PRAKTIKUM MODUL 1 SAMPAI 4 (Tugas III, folder Tugas 03 dan 04)
+==========================================================================
+Praktikum memakai proyek Yooreeka (buku "Algorithms of the Intelligent Web"
+/ iWeb2) yang disediakan mata kuliah. Yang saya kerjakan: menyiapkan proyek,
+menjalankan skrip lewat BeanShell, dan mengambil hasilnya. Soal modul ada
+di PDF folder PRAKTIKUM.
+
+MODUL 1 - Setup proyek (Minggu 7)
+  Menyiapkan proyek Yooreeka di Eclipse beserta library (lib/*.jar) dan data
+  (data/). Konfigurasi path IWeb2Config dibuat otomatis mendeteksi folder
+  proyek, jadi tidak wajib memindahkan file ke C:\iWeb2.
+  Hasil: proyek berjalan di Eclipse.
+
+MODUL 2 - Deteksi Fraud dengan Neural Network (Minggu 7)
+  Apa yang dilakukan: lewat BeanShell (iweb2.ch5.usecase.fraud.RunBeanShell)
+  melatih NNFraudClassifier, lalu mengecek transaksi ID 1 dan 305, evaluasi
+  dengan FraudErrorEstimator, lalu uji pengaruh data: nama toko
+  "BLACK DIAMOND COFFEE" diganti "SOME DUDE".
+  Indikator: pelatihan 10 iterasi (tidak ada learning rate yang saya atur di
+  skrip).
+  Hasil: 1.100 data uji benar semua (100%); setelah nama toko diganti
+  menjadi SOME DUDE, 1.096 benar.
+  Artinya: perubahan data masukan dapat memengaruhi keputusan jaringan.
+
+MODUL 3 - Kelayakan Kredit dengan Decision Tree (Minggu 9)
+  Apa yang dilakukan: lewat BeanShell (iweb2.ch6.usecase.credit.RunBeanShell)
+  melatih DTCreditClassifier dengan 11 atribut, mengevaluasi lewat matriks
+  konfusi 5x5 (kelas EX/VG/GD/BD/DN, CreditErrorEstimator), dan melihat
+  pohonnya dengan decisionTree.printTree().
+  Indikator: tidak ada learning rate atau epoch (decision tree).
+  Hasil: dari 100.000 data uji, 64.375 benar (sekitar 64,4%).
+  Artinya: 5 kelas membuat tebakan lebih sulit sehingga akurasi lebih rendah
+  daripada deteksi fraud.
+
+MODUL 4 - Clustering (Minggu 9)
+  Apa yang dilakukan: lewat BeanShell (iweb2.ch4.run.RunBeanShell) menjalankan
+  tiga algoritma pengelompokan.
+  Indikator (parameter, bukan learning rate/epoch):
+     K-Means : k = 8
+     ROCK    : k = 5, threshold = 0.2 (dendrogram level 21)
+     DBSCAN  : eps = 0.8, minPoints = 2 (jarak CosineDistance)
+  Hasil: tiga clustering berhasil dijalankan. Hasil K-Means dapat berbeda
+  tiap dijalankan karena titik awalnya acak.
+  Artinya: clustering tidak punya label benar, jadi yang dinilai adalah
+  bagaimana data dikelompokkan, bukan akurasi.
+
+CARA MENJALANKAN
+  Eclipse: klik kanan RunBeanShell.java pada package modul, lalu salin
+  perintah dari scripts/modul2_fraud_nn.bsh, modul3_credit_dt.bsh, atau
+  modul4_clustering.bsh ke prompt "bsh %".
+  Semua modul otomatis: .\run_all_praktikum.bat
+
+
+==========================================================================
+5. KESIMPULAN (30 detik)
+==========================================================================
+- Pohon dan ID3: struktur pohon, entropy, gain. ID3 latih 91,9% tapi uji
+  69,5% -> overfitting.
+- Neural network: single perceptron konvergen epoch 2 tapi gagal di XOR;
+  MLP WEKA 74,7% (hanya sedikit di atas menebak semua good 70%).
+- Agen dan RL: LangGraph4j skor 92/100 setelah revisi; RL 9 dari 9 titik
+  awal sampai Goal.
+- Praktikum: Fraud NN 100%, Decision Tree Kredit 64,4%, 3 clustering.
+- Oracle: kuis 93,33% dan 100%, final exam 92%.
+- Pesan utama: akurasi data latih yang tinggi belum tentu tinggi di data uji.
+
+
+==========================================================================
+RINGKASAN INDIKATOR (satu tabel untuk dihafal)
+==========================================================================
+Tugas                 Learning rate         Epoch / episode          Hasil utama
+--------------------  --------------------  -----------------------  -------------------
+05 Binary Tree        -                     -                        6 node, tinggi 3
+08 Single Perceptron  0.15 (data), 0.2 (gerbang)  maks 30 / maks 15  konvergen epoch 2; XOR gagal
+09 MLP WEKA           terbaik 0.02          terbaik 100 (coba 50-500) akurasi 74,7%
+   (momentum terbaik 0.00, 8 neuron tersembunyi, 10-fold CV)
+07 ID3                -                     -                        latih 91,9%, uji 69,5%
+12 LangGraph4j        -                     maks 3 draf              skor 68 lalu 92
+13 RL Q-Learning      alpha 0.1 (gamma 0.9) 25.000 episode           9/9 sampai Goal
+Praktikum 2 Fraud NN  tidak diatur          10 iterasi               100% (1.100 benar)
+Praktikum 3 DT        -                     -                        64,4%
+Praktikum 4 Cluster   -                     k=8 / k=5 / eps 0.8      3 clustering jalan
+
+CATATAN KEJUJURAN
+  - Angka di naskah diambil dari kode dan dari output/slide yang sudah ada.
+    Sebelum presentasi, kalau sempat, jalankan run.bat tiap tugas sekali dan
+    cocokkan dengan hasil_output.txt.
+  - Penjelasan praktikum berasal dari README dan hasil di slide. Kode library
+    Yooreeka sendiri tidak saya bedah baris per baris, jadi kalau ditanya
+    detail dalam library, jawab bahwa itu bagian dari proyek yang disediakan
+    mata kuliah.

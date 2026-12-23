@@ -2,7 +2,15 @@
 
 Implementasi sistem multi-agen berbasis graf (*stateful multi-agent workflows*) di Java menggunakan pustaka resmi **`org.bsc.langgraph4j:langgraph4j-core:1.8.27`**, mengacu pada artikel *Building Multi-Agent Workflows with LangGraph4j: Practical Examples* oleh James Tang.
 
-## Arsitektur yang Diimplementasikan
+## Contoh dari Artikel (`src/multiagent/artikel/`)
+
+1. `SimpleExample`: `START -> greeter -> processor -> responder -> END`
+2. `ConditionalRoutingGraphExample`: `intent_analyzer` memilih `tool_executor` atau langsung `response_generator`
+3. `AsyncLlmExample`: `START -> llm_node -> END` (panggilan LLM disimulasikan)
+
+Artikel menghilangkan beberapa `import` dan satu kurung kurawal; keduanya sudah dilengkapi.
+
+## Pengembangan Tambahan
 
 1. **Example 1 - Linear Multi-Agent Pipeline (`LinearPipelineExample.java`)**:
    - Alur: `START -> greeter -> processor -> responder -> END`

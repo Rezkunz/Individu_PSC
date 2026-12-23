@@ -12,12 +12,7 @@ import java.io.File;
 import java.io.IOException;
 import javax.imageio.ImageIO;
 
-/**
- * Generator visualisasi PNG Gridworld 3x4 menggunakan Java2D:
- * - Panel Kiri : Peta Optimal Policy pi*(s) di setiap grid beserta panah arah, nilai V*(s),
- *                Grid Hijau (Goal +1), Grid Merah (Jebakan -1), dan Grid Hitam (Penghalang).
- * - Panel Kanan: Rincian nilai Q*(s, a) keempat arah (Atas, Bawah, Kiri, Kanan) di setiap sel.
- */
+// Menggambar policy optimal (kiri) dan nilai Q tiap arah (kanan) ke PNG.
 public class GridworldPolicyVisualizer {
 
     public static void saveVisualization(QlearningGridworld rl, String outputPath) throws IOException {

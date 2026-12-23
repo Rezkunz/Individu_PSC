@@ -10,13 +10,7 @@ import org.bsc.langgraph4j.GraphRepresentation;
 import org.bsc.langgraph4j.NodeOutput;
 import org.bsc.langgraph4j.StateGraph;
 
-/**
- * Practical Example 3:
- * Cyclical Multi-Agent Collaboration (Planner -> Researcher -> Writer <-> Critic -> Publisher).
- * Menunjukkan keunggulan utama LangGraph4j dibanding rantai DAG biasa:
- * siklus umpan balik (loop) di mana CriticAgent mengevaluasi draf WriterAgent
- * dan mengirimnya kembali untuk direvisi apabila skor kualitas belum memenuhi ambang batas.
- */
+// Alur dengan siklus: planner -> researcher -> writer <-> critic -> publisher.
 public class CyclicResearchCriticExample {
 
     public static void runDemo() throws Exception {
@@ -72,6 +66,7 @@ public class CyclicResearchCriticExample {
 
         // 4. Critic / Reviewer Agent (mengevaluasi kualitas draf & memberi skor)
         graph.addNode("critic", node_async(state -> {
+            // Penilaian simulasi: skor 92 kalau draf memuat metrik dan rekomendasi, selain itu 68.
             String draft = state.draft();
             boolean hasMetrics = draft.contains("38%") && draft.contains("Rekomendasi");
             int score = hasMetrics ? 92 : 68;
@@ -98,6 +93,7 @@ public class CyclicResearchCriticExample {
         graph.addEdge("researcher", "writer");
         graph.addEdge("writer", "critic");
 
+        // Ulangi ke writer sampai skor >= 85 atau sudah 3 draf.
         graph.addConditionalEdges(
             "critic",
             edge_async(state -> (state.qualityScore() >= 85 || state.revisionCount() >= 3) ? "approve" : "revise"),

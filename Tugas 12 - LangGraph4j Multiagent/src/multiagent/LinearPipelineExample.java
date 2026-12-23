@@ -10,11 +10,7 @@ import org.bsc.langgraph4j.GraphRepresentation;
 import org.bsc.langgraph4j.StateGraph;
 import org.bsc.langgraph4j.action.NodeAction;
 
-/**
- * Practical Example 1 (Acuan artikel James Tang - LangGraph4j):
- * Linear Multi-Agent Pipeline (START -> greeter -> processor -> responder -> END)
- * menunjukkan penggunaan StateGraph, AgentState, Channels, dan NodeAction.
- */
+// Pipeline lurus: greeter -> processor -> responder, berbagi data lewat state.
 public class LinearPipelineExample {
 
     static class GreeterNodeAction implements NodeAction<WorkflowState> {

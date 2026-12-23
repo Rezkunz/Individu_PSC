@@ -15,11 +15,7 @@ import java.util.List;
 import java.util.Map;
 import javax.imageio.ImageIO;
 
-/**
- * Generator visualisasi PNG menggunakan Java2D:
- * Panel kiri  : Grafik jumlah error (misclassified samples) per epoch.
- * Panel kanan : Garis pemisah linear (Decision Boundary) pada dataset 2D.
- */
+// Menggambar grafik error per epoch dan garis pemisah data ke PNG.
 public class PerceptronChartPlotter {
 
     public static void saveSummaryChart(
@@ -185,7 +181,7 @@ public class PerceptronChartPlotter {
         g.drawRect(px, py, pw, ph);
         g.drawString("x1 (Skor Jam Belajar Ternormalisasi)", px + pw / 2 - 90, py + ph + 38);
 
-        // Gambar garis Decision Boundary: w1*x1 + w2*x2 + b = 0 -> x2 = -(w1*x1 + b) / w2
+        // Garis pemisah: w1*x1 + w2*x2 + b = 0.
         if (Math.abs(weights[1]) > 1e-9) {
             g.setClip(px, py, pw, ph);
             double x1Start = 0.0;

@@ -14,12 +14,7 @@ import java.io.IOException;
 import java.util.List;
 import javax.imageio.ImageIO;
 
-/**
- * Generator grafik perbandingan hyperparameter Multilayer Perceptron WEKA (Java2D PNG):
- * Panel 1: Variasi Learning Rate (-L)
- * Panel 2: Variasi Momentum (-M)
- * Panel 3: Variasi Epoch (-N)
- */
+// Grafik akurasi untuk variasi learning rate, momentum, dan epoch.
 public class WekaMlpChartPlotter {
 
     public static class ExperimentPoint {

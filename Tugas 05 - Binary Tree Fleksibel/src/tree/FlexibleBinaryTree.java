@@ -1,15 +1,13 @@
 package tree;
 
 import java.util.ArrayList;
+import java.util.IdentityHashMap;
 import java.util.LinkedList;
 import java.util.List;
+import java.util.Map;
 import java.util.Queue;
 
-/**
- * Struktur data Binary Tree dengan jumlah node fleksibel,
- * mendukung berbagai metode penyisipan, 4 algoritma traversal,
- * dan visualisasi struktur pohon di console.
- */
+// Binary tree dengan jumlah node bebas, 4 traversal, dan cetak diagram.
 public class FlexibleBinaryTree {
     private TreeNode root;
 
@@ -29,11 +27,7 @@ public class FlexibleBinaryTree {
         return root == null;
     }
 
-    /**
-     * Menyisipkan node secara Level-Order (Breadth-First) sehingga jumlah node
-     * berapa pun akan membentuk Complete Binary Tree yang rapi dari atas ke bawah,
-     * kiri ke kanan.
-     */
+    // Isi dari atas ke bawah, kiri ke kanan, sehingga pohonnya complete.
     public void insertLevelOrder(int value) {
         TreeNode newNode = new TreeNode(value);
         if (root == null) {
@@ -62,10 +56,7 @@ public class FlexibleBinaryTree {
         }
     }
 
-    /**
-     * Menyisipkan node mengikuti aturan Binary Search Tree (BST):
-     * nilai lebih kecil ke cabang kiri, nilai lebih besar/sama ke cabang kanan.
-     */
+    // Aturan BST: lebih kecil ke kiri, lebih besar atau sama ke kanan.
     public void insertBST(int value) {
         root = insertBSTRecursive(root, value);
     }
@@ -82,10 +73,7 @@ public class FlexibleBinaryTree {
         return current;
     }
 
-    /**
-     * Menyisipkan node secara manual pada parent tertentu (cabang kiri atau kanan).
-     * Mengembalikan true jika berhasil, false jika parent tidak ditemukan atau posisi terisi.
-     */
+    // Tambah anak di parent tertentu. false bila parent tidak ada atau sisi itu sudah terisi.
     public boolean insertCustomChild(int parentData, int childData, boolean placeLeft) {
         if (root == null) {
             return false;
@@ -170,13 +158,8 @@ public class FlexibleBinaryTree {
         collectLeaves(node.getRight(), leaves);
     }
 
-    // =========================================================================
-    // ALGORITMA TREE TRAVERSAL
-    // =========================================================================
 
-    /**
-     * 1. Pre-Order Traversal: Root -> Left -> Right
-     */
+    // Pre-order: induk, kiri, kanan.
     public List<Integer> traversePreOrder() {
         List<Integer> result = new ArrayList<>();
         preOrderRecursive(root, result);
@@ -192,9 +175,7 @@ public class FlexibleBinaryTree {
         preOrderRecursive(node.getRight(), result);
     }
 
-    /**
-     * 2. In-Order Traversal: Left -> Root -> Right
-     */
+    // In-order: kiri, induk, kanan.
     public List<Integer> traverseInOrder() {
         List<Integer> result = new ArrayList<>();
         inOrderRecursive(root, result);
@@ -210,9 +191,7 @@ public class FlexibleBinaryTree {
         inOrderRecursive(node.getRight(), result);
     }
 
-    /**
-     * 3. Post-Order Traversal: Left -> Right -> Root
-     */
+    // Post-order: kiri, kanan, induk.
     public List<Integer> traversePostOrder() {
         List<Integer> result = new ArrayList<>();
         postOrderRecursive(root, result);
@@ -228,9 +207,7 @@ public class FlexibleBinaryTree {
         result.add(node.getData());
     }
 
-    /**
-     * 4. Level-Order Traversal (Breadth-First): Kunjungan per level dari atas ke bawah.
-     */
+    // Level-order: per tingkat, memakai antrean.
     public List<Integer> traverseLevelOrder() {
         List<Integer> result = new ArrayList<>();
         if (root == null) {
@@ -251,14 +228,8 @@ public class FlexibleBinaryTree {
         return result;
     }
 
-    // =========================================================================
-    // VISUALISASI STRUKTUR POHON
-    // =========================================================================
 
-    /**
-     * Menampilkan struktur pohon secara horizontal (cabang kanan di atas, cabang kiri di bawah)
-     * lengkap dengan penanda [ROOT], [R], dan [L]. Cocok untuk jumlah node berapa pun.
-     */
+    // Diagram menyamping: cabang kanan tercetak di atas.
     public void printHorizontalDiagram() {
         if (root == null) {
             System.out.println("  (Pohon masih kosong)");
@@ -288,10 +259,7 @@ public class FlexibleBinaryTree {
         }
     }
 
-    /**
-     * Menampilkan struktur pohon secara vertikal (top-down pyramid) untuk tinggi <= 5,
-     * sehingga bentuk hierarki akar ke daun langsung terlihat jelas.
-     */
+    // Diagram dari atas ke bawah, hanya untuk tinggi <= 5 karena lebarnya berlipat tiap tingkat.
     public void printTopDownDiagram() {
         if (root == null) {
             System.out.println("  (Pohon masih kosong)");
@@ -346,6 +314,124 @@ public class FlexibleBinaryTree {
             }
             currentLevel = nextLevel;
         }
+    }
+
+    // Gambar pohon untuk tiap traversal. Angka dalam kurung = urutan node itu dikunjungi.
+    // Posisi horizontal node mengikuti urutan in-order, sehingga cabang selalu lurus dengan node.
+    public void printTraversalDiagrams() {
+        if (root == null) {
+            System.out.println("  (Pohon masih kosong)");
+            return;
+        }
+        String[] titles = {
+            "Pre-Order   (Root -> Left -> Right)",
+            "In-Order    (Left -> Root -> Right)",
+            "Post-Order  (Left -> Right -> Root)",
+            "Level-Order (Per Level / BFS)"
+        };
+        List<TreeNode> pre = new ArrayList<>();
+        List<TreeNode> in = new ArrayList<>();
+        List<TreeNode> post = new ArrayList<>();
+        collectOrders(root, pre, in, post);
+        List<List<TreeNode>> visits = new ArrayList<>();
+        visits.add(pre);
+        visits.add(in);
+        visits.add(post);
+        visits.add(collectLevelNodes());
+
+        Map<TreeNode, Integer> col = new IdentityHashMap<>();
+        for (int k = 0; k < in.size(); k++) {
+            col.put(in.get(k), k);
+        }
+        int cell = String.valueOf(in.size()).length() * 2 + 5;
+        for (TreeNode n : in) {
+            cell = Math.max(cell, String.valueOf(n.getData()).length() + String.valueOf(in.size()).length() + 4);
+        }
+        if (in.size() * cell > 120) {
+            System.out.println("  (Pohon terlalu lebar untuk digambar per traversal, lihat deretan angka di atas)");
+            return;
+        }
+
+        for (int i = 0; i < titles.length; i++) {
+            Map<TreeNode, Integer> order = new IdentityHashMap<>();
+            for (int k = 0; k < visits.get(i).size(); k++) {
+                order.put(visits.get(i).get(k), k + 1);
+            }
+            System.out.println("\n  " + (i + 1) + ". " + titles[i] + "   [nilai(urutan kunjungan)]");
+            int rows = (getHeight() - 1) * 3 + 1;
+            char[][] grid = new char[rows][in.size() * cell + cell];
+            for (char[] line : grid) {
+                java.util.Arrays.fill(line, ' ');
+            }
+            placeNumbered(root, 0, grid, order, col, cell);
+            for (char[] line : grid) {
+                System.out.println("  " + stripTrailingSpaces(new String(line)));
+            }
+        }
+    }
+
+    private void placeNumbered(TreeNode node, int level, char[][] grid,
+                               Map<TreeNode, Integer> order, Map<TreeNode, Integer> col, int cell) {
+        int row = level * 3;
+        String label = node.getData() + "(" + order.get(node) + ")";
+        int cx = col.get(node) * cell + cell / 2;
+        int start = cx - label.length() / 2;
+        for (int k = 0; k < label.length(); k++) {
+            grid[row][start + k] = label.charAt(k);
+        }
+        TreeNode[] kids = {node.getLeft(), node.getRight()};
+        int lo = cx;
+        int hi = cx;
+        for (TreeNode kid : kids) {
+            if (kid != null) {
+                int kx = col.get(kid) * cell + cell / 2;
+                lo = Math.min(lo, kx);
+                hi = Math.max(hi, kx);
+            }
+        }
+        if (lo == hi) {
+            return;
+        }
+        for (int x = lo; x <= hi; x++) {
+            grid[row + 1][x] = '-';
+        }
+        grid[row + 1][cx] = '+';
+        for (TreeNode kid : kids) {
+            if (kid != null) {
+                int kx = col.get(kid) * cell + cell / 2;
+                grid[row + 1][kx] = '+';
+                grid[row + 2][kx] = '|';
+                placeNumbered(kid, level + 1, grid, order, col, cell);
+            }
+        }
+    }
+
+    private void collectOrders(TreeNode node, List<TreeNode> pre, List<TreeNode> in, List<TreeNode> post) {
+        if (node == null) {
+            return;
+        }
+        pre.add(node);
+        collectOrders(node.getLeft(), pre, in, post);
+        in.add(node);
+        collectOrders(node.getRight(), pre, in, post);
+        post.add(node);
+    }
+
+    private List<TreeNode> collectLevelNodes() {
+        List<TreeNode> result = new ArrayList<>();
+        Queue<TreeNode> queue = new LinkedList<>();
+        queue.offer(root);
+        while (!queue.isEmpty()) {
+            TreeNode current = queue.poll();
+            result.add(current);
+            if (current.getLeft() != null) {
+                queue.offer(current.getLeft());
+            }
+            if (current.getRight() != null) {
+                queue.offer(current.getRight());
+            }
+        }
+        return result;
     }
 
     private String centerText(String text, int width) {

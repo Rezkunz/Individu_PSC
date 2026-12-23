@@ -1,0 +1,27 @@
+// Eksplorasi WEKA MLP lewat BeanShell, data German Credit (1.000 nasabah).
+
+import java.util.Random;
+import weka.core.Instances;
+import weka.core.converters.ConverterUtils.DataSource;
+import weka.classifiers.Evaluation;
+import weka.classifiers.functions.MultilayerPerceptron;
+
+source = new DataSource("data/credit_german_1000.arff");
+data = source.getDataSet();
+// Kolom terakhir adalah kelas (good/bad).
+data.setClassIndex(data.numAttributes() - 1);
+print("Loaded dataset: " + data.relationName() + " (" + data.numInstances() + " baris)");
+
+// Setelan terbaik dari percobaan learning rate, momentum, dan epoch.
+mlp = new MultilayerPerceptron();
+mlp.setHiddenLayers("8");
+mlp.setLearningRate(0.02);
+mlp.setMomentum(0.00);
+mlp.setTrainingTime(100);
+mlp.setSeed(42);
+
+eval = new Evaluation(data);
+// 10-fold cross validation: data dibagi 10, bergantian jadi data uji.
+eval.crossValidateModel(mlp, data, 10, new Random(42));
+print(eval.toSummaryString("\n=== Hasil 10-Fold CV WEKA MLP via BeanShell ===", false));
+print(eval.toMatrixString("=== Confusion Matrix ==="));

@@ -1,13 +1,6 @@
 package oracle.section3;
 
-/**
- * Implementasi latihan kode dari Slide Oracle Academy Lesson 3-2: Recursion.
- * Mencakup:
- * 1. Non-Recursive Power vs Recursive Power dengan jejak pemanggilan (Slide 8-12)
- * 2. Eksperimen batas memori StackOverflowError pada rekursi dalam (Slide 13-14)
- * 3. Task Factorial rekursif (Slide 15-16)
- * 4. Task Fibonacci Numbers rekursif (Slide 15 & Slide 17)
- */
+// Latihan rekursi slide Oracle Lesson 3-2: pangkat, faktorial, Fibonacci.
 public class RecursionPractice {
 
     // Slide 8: Non-recursive power
@@ -29,7 +22,7 @@ public class RecursionPractice {
         }
     }
 
-    // Recursive power tanpa print untuk pengujian StackOverflowError (Slide 13)
+    // Versi tanpa print, dipakai untuk memancing StackOverflowError.
     public static int powerSilent(int a, int n) {
         if (n == 0) {
             return 1;
@@ -46,7 +39,7 @@ public class RecursionPractice {
         return n * factorial(n - 1);
     }
 
-    // Slide 17: Fibonacci Solution sesuai kode di slide
+    // Fibonacci versi slide: deret mulai 1, 1.
     public static int Fibonacci(int x) {
         if (x < 2) {
             return 1;
@@ -55,7 +48,7 @@ public class RecursionPractice {
         }
     }
 
-    // Slide 15: Fibonacci dengan seed standar F0 = 0 dan F1 = 1
+    // Versi standar: deret mulai 0, 1.
     public static int fibonacciWithZeroSeed(int n) {
         if (n <= 0) {
             return 0;

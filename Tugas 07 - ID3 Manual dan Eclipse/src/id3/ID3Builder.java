@@ -10,10 +10,7 @@ import java.util.Map;
 import java.util.Scanner;
 import java.util.Set;
 
-/**
- * Implementasi algoritma ID3 otomatis di Eclipse (sesuai Slide Oracle 4-3 & 4-4)
- * mendukung dataset kecil (verifikasi hitung manual) maupun dataset besar (1.000 baris).
- */
+// Algoritma ID3: pilih atribut dengan information gain terbesar, ulangi di tiap cabang.
 public class ID3Builder {
 
     public enum VerboseMode {
@@ -28,6 +25,7 @@ public class ID3Builder {
         this.verboseMode = verboseMode;
     }
 
+    // Baris pertama CSV adalah nama kolom, kolom terakhir adalah kelas.
     public static List<ArrayList<String>> loadCSV(String filepath) throws FileNotFoundException {
         List<ArrayList<String>> data = new ArrayList<>();
         try (Scanner scan = new Scanner(new File(filepath), "UTF-8")) {
@@ -95,6 +93,7 @@ public class ID3Builder {
             candidateCols.add(i);
         }
 
+        // Kolom kelas tidak ikut jadi kandidat atribut.
         Tree tree = new Tree();
         Node root = buildRecursive(rows, headers, candidateCols, "ROOT", true);
         tree.setRoot(root);
@@ -115,6 +114,7 @@ public class ID3Builder {
         Map<String, Integer> classCounts = countOutcomes(rows, targetCol);
         String majority = getMajorityClass(classCounts);
 
+        // Semua baris satu kelas: jadikan daun.
         if (classCounts.size() == 1) {
             String pureClass = classCounts.keySet().iterator().next();
             if (verboseMode == VerboseMode.ALL_STEPS) {
@@ -126,6 +126,7 @@ public class ID3Builder {
             return leaf;
         }
 
+        // Atribut habis: pakai kelas terbanyak.
         if (availableCols.isEmpty()) {
             Node leaf = new Node(majority, NodeType.LEAFNODE);
             leaf.setFallbackClass(majority);
@@ -143,6 +144,7 @@ public class ID3Builder {
         int bestCol = -1;
         double bestGain = -1.0;
 
+        // Gain = entropy sebelum dibagi - rata-rata berbobot entropy sesudahnya.
         for (int col : availableCols) {
             String attrName = headers.get(col);
             Map<String, List<ArrayList<String>>> partitions = partitionByColumn(rows, col);
@@ -188,6 +190,7 @@ public class ID3Builder {
         attrNode.setFallbackClass(majority);
         Map<String, List<ArrayList<String>>> bestPartitions = partitionByColumn(rows, bestCol);
 
+        // Atribut yang sudah dipakai tidak dipakai lagi di cabang bawahnya.
         List<Integer> nextCols = new ArrayList<>(availableCols);
         nextCols.remove(Integer.valueOf(bestCol));
 
@@ -195,7 +198,7 @@ public class ID3Builder {
             String branchValue = entry.getKey();
             List<ArrayList<String>> subRows = entry.getValue();
 
-            Node valueBranchNode = new Node(chosenAttr + " = " + branchValue, NodeType.BRANCH);
+            Node valueBranchNode = new Node(branchValue, NodeType.BRANCH);
             valueBranchNode.setFallbackClass(majority);
             Node childDecision = buildRecursive(
                     subRows,
@@ -211,6 +214,7 @@ public class ID3Builder {
         return attrNode;
     }
 
+    // Entropy = -sum(p * log2 p). 0 berarti satu kelas saja.
     public static double calculateEntropy(Map<String, Integer> counts, int total) {
         if (total == 0) {
             return 0.0;
@@ -261,6 +265,7 @@ public class ID3Builder {
         return bestLabel;
     }
 
+    // Nilai yang tidak ada di pohon dijawab dengan kelas terbanyak di node itu.
     public static String predict(Tree tree, List<String> headers, List<String> instance) {
         Node current = tree.getRoot();
         while (current != null && current.getType() != NodeType.LEAFNODE) {
@@ -270,11 +275,10 @@ public class ID3Builder {
                 return current.getFallbackClass();
             }
             String val = instance.get(colIdx);
-            String expectedBranch = attrName + " = " + val;
 
             Node matchedBranch = null;
             for (Node branch : current.getChildren()) {
-                if (branch.getData().equals(expectedBranch)) {
+                if (branch.getData().equals(val)) {
                     matchedBranch = branch;
                     break;
                 }
@@ -287,6 +291,7 @@ public class ID3Builder {
         return current != null ? current.getData() : "UNKNOWN";
     }
 
+    // Tiap jalur dari akar ke daun menjadi satu aturan IF-THEN.
     public static List<String> extractRules(Tree tree, String targetName) {
         List<String> rules = new ArrayList<>();
         if (tree.getRoot() != null) {
@@ -301,9 +306,10 @@ public class ID3Builder {
             out.add("IF " + condStr + " THEN " + targetName + " = " + node.getData());
             return;
         }
+        String attrName = node.getData();
         for (Node branch : node.getChildren()) {
             List<String> nextCond = new ArrayList<>(conditions);
-            nextCond.add("(" + branch.getData() + ")");
+            nextCond.add("(" + attrName + " = " + branch.getData() + ")");
             for (Node child : branch.getChildren()) {
                 collectRules(child, nextCond, targetName, out);
             }

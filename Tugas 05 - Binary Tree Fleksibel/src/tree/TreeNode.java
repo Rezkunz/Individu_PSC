@@ -1,8 +1,6 @@
 package tree;
 
-/**
- * Representasi satu simpul (node) pada Binary Tree.
- */
+// Satu node: nilai serta anak kiri dan kanan.
 public class TreeNode {
     private int data;
     private TreeNode left;

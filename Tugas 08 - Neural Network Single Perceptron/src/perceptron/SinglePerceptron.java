@@ -4,15 +4,8 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-/**
- * Implementasi Single Layer Perceptron (Rosenblatt Perceptron) dari nol (from scratch).
- * Aturan pembelajaran:
- *   net = sum(w_i * x_i) + bias
- *   y   = 1 jika net >= 0, selain itu 0 (Step Activation Function)
- *   err = target - y
- *   w_i = w_i + learningRate * err * x_i
- *   b   = b   + learningRate * err
- */
+// Perceptron satu neuron dengan aktivasi step.
+// Bila salah: w = w + lr * error * x, b = b + lr * error.
 public class SinglePerceptron {
     private final double[] weights;
     private double bias;
@@ -41,6 +34,7 @@ public class SinglePerceptron {
         return sum;
     }
 
+    // activation step
     public int activate(double net) {
         return net >= 0.0 ? 1 : 0;
     }
@@ -71,6 +65,7 @@ public class SinglePerceptron {
                 int y = activate(net);
                 int error = target - y;
 
+                // Bobot hanya berubah kalau tebakan salah.
                 if (error != 0) {
                     totalErrors++;
                     for (int j = 0; j < weights.length; j++) {
@@ -86,6 +81,7 @@ public class SinglePerceptron {
             }
 
             misclassifiedHistory.add(totalErrors);
+            // Satu epoch tanpa kesalahan berarti konvergen.
             if (totalErrors == 0) {
                 converged = true;
                 break;

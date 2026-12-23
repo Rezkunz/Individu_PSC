@@ -1,0 +1,108 @@
+PANDUAN DEMO TUGAS (sesuai RPS)
+================================
+
+PERSIAPAN SEBELUM MAJU (5 menit)
+  1. Buka PowerShell. Cek Java:   java -version   dan   javac -version
+     (di laptop ini: Java 21, sudah ada).
+  2. Jalankan tiap tugas SEKALI di rumah supaya folder bin dan output terbentuk,
+     dan pastikan tidak error.
+  3. Siapkan cadangan kalau demo live macet: tiap folder punya hasil_output.txt
+     (hasil jalan tersimpan) dan beberapa punya gambar di folder output/.
+  4. Buka lebih dulu di tab/jendela terpisah supaya tidak mencari saat presentasi:
+       - PowerShell (sudah cd ke folder induk Individu_PSC)
+       - gambar output/perceptron_summary.png
+       - gambar output/weka_mlp_comparison.png
+       - gambar output/gridworld_optimal_policy.png
+
+CARA UMUM
+  Semua program dijalankan dari DALAM folder tugasnya (data dibaca dengan alamat
+  relatif):
+      cd "e:\Pengembangan-Sistem-Cerdas\TUGAS INDIVIDU\Individu_PSC\<nama folder>"
+      .\run.bat
+  Kalau lewat Eclipse: klik kanan class utama > Run As > Java Application.
+
+URUTAN DEMO, PERINTAH, DAN YANG DITUNJUK DI LAYAR
+--------------------------------------------------------------------------
+
+[1] TUGAS 05 - BINARY TREE   (sekitar 1 menit)
+    cd "Tugas 05 - Binary Tree Fleksibel"
+    .\run.bat --demo
+    Tunjukkan: jumlah node 6, tinggi 3, daun [40, 50, 60], empat traversal,
+    dan gambar pohon. (--demo = tanpa menu, supaya cepat.)
+    Kalau diminta bukti "jumlah node bebas": jalankan .\run.bat tanpa --demo,
+    pilih menu 1, isi N sesuka dosen, lalu menu 5 untuk melihat traversal.
+    Ketik 0 untuk keluar.
+
+[2] TUGAS 08 - SINGLE PERCEPTRON   (sekitar 1,5 menit)
+    cd "Tugas 08 - Neural Network Single Perceptron"
+    .\run.bat
+    Tunjukkan di output:
+      - data kelulusan konvergen di epoch ke-2, error per epoch [16, 0]
+      - AND dan OR konvergen, XOR TIDAK konvergen (akurasi 50%)
+    Lalu buka gambar output\perceptron_summary.png (grafik error dan garis pemisah).
+    Kata kunci: "XOR gagal karena tidak bisa dipisah satu garis lurus."
+
+[3] TUGAS 09 - MLP WEKA   (sekitar 2 menit, bisa lama)
+    cd "Tugas 09 - Neural Network MLP WEKA"
+    .\run.bat
+    PERHATIAN: program melakukan 15 kali 10-fold cross validation, jadi bisa
+    memakan waktu beberapa menit. Saran: jalankan dari awal sambil Anda mulai
+    menjelaskan slide lain, atau pakai hasil_output.txt dan gambar
+    output\weka_mlp_comparison.png sebagai cadangan.
+    Tunjukkan: tabel learning rate, momentum, epoch; setelan terbaik
+    (lr 0.02, momentum 0.00, epoch 100); akurasi 74,7%; confusion matrix.
+    Alternatif cepat: skrip BeanShell hanya melatih satu model terbaik:
+      java --add-opens java.base/java.lang=ALL-UNNAMED -cp "bin;lib\*" mlp.RunWekaBeanShell --script
+    (jalankan setelah run.bat pernah dijalankan sekali agar folder bin ada)
+
+[4] TUGAS 07 - ID3   (sekitar 1,5 menit)
+    cd "Tugas 07 - ID3 Manual dan Eclipse"
+    .\run.bat
+    Tunjukkan:
+      - langkah entropy dan gain data cuaca, akar Outlook (cocokkan dengan
+        PERHITUNGAN_MANUAL_ID3.md: gain Outlook 0.2467)
+      - data kredit: akar CheckingStatus, 439 aturan, latih 91,90%, uji 69,50%
+    Kata kunci: "ini overfitting."
+
+[5] TUGAS 12 - LANGGRAPH4J MULTIAGENT   (sekitar 1,5 menit)
+    cd "Tugas 12 - LangGraph4j Multiagent"
+    .\run.bat
+    Tunjukkan: routing weather/calculate ke tool_executor, tiket ke
+    TECHNICAL/BILLING/SECURITY, dan siklus writer-critic (skor 68, revisi,
+    skor 92, publish). Contoh async berhenti sekitar 3 detik, itu normal
+    (simulasi waktu tunggu LLM). Katakan: agennya simulasi, tidak ada LLM.
+
+[6] TUGAS 13 - REINFORCEMENT LEARNING   (sekitar 1,5 menit)
+    cd "Tugas 13 - Reinforcement Learning Gridworld"
+    .\run.bat
+    Tunjukkan: tabel Q dan peta policy, lalu simulasi 9 titik awal semuanya
+    sampai GOAL. Buka gambar output\gridworld_optimal_policy.png.
+    Parameter yang disebut: alpha 0.1, gamma 0.9, 25.000 episode.
+
+[7] PRAKTIKUM 1-4   (sekitar 2 menit)
+    cd "Tugas 03 dan 04 - Praktikum 1-4 (Yooreeka)"
+    .\run_all_praktikum.bat
+    Menjalankan Modul 2, 3, 4 sekaligus. Kalau waktu mepet, tunjukkan
+    hasil_output.txt di folder itu dan jelaskan per modul.
+    Modul 1 (setup) cukup dijelaskan: proyek terbuka di Eclipse dan jalan.
+    Versi interaktif ala modul: jalankan RunBeanShell.java dari Eclipse
+    sampai muncul prompt "bsh %", lalu salin perintah dari
+    scripts\modul2_fraud_nn.bsh, modul3_credit_dt.bsh, atau modul4_clustering.bsh.
+
+SARAN ATUR WAKTU
+  - Kalau waktu presentasi singkat: demo live hanya Tugas 05, 08, dan 13
+    (cepat dan visual). Sisanya tampilkan hasil_output.txt atau gambar.
+  - Jangan demo semuanya live tanpa cadangan. Tugas 09 (WEKA) dan praktikum
+    paling berisiko lama.
+
+JIKA ERROR SAAT DEMO
+  - "javac/java tidak dikenali": JDK belum ada di PATH. Jalankan lewat Eclipse.
+  - "Cannot find file data/...": program dijalankan dari folder yang salah.
+    cd ke dalam folder tugasnya dulu.
+  - Hasil K-Means (praktikum) bisa beda tiap dijalankan, itu normal (titik awal acak).
+  - Jangan panik: buka hasil_output.txt dan bilang "ini hasil jalan yang sudah
+    disimpan".
+
+CATATAN: panduan ini saya susun dari isi folder, kode, dan run.bat. Saya tidak
+menjalankan program-programnya di sini, jadi lamanya jalan (terutama Tugas 09 dan
+praktikum) belum diukur. Coba sekali sebelum maju.

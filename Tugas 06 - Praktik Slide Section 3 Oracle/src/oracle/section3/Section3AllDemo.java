@@ -1,9 +1,6 @@
 package oracle.section3;
 
-/**
- * Runner gabungan untuk menjalankan seluruh praktik kode Slide Section 3 Oracle
- * (3-1 Binary Trees, 3-2 Recursion, dan 3-3 Tree Traversal) sekaligus.
- */
+// Menjalankan semua praktik Section 3 sekaligus.
 public class Section3AllDemo {
     public static void main(String[] args) {
         System.out.println("======================================================================");

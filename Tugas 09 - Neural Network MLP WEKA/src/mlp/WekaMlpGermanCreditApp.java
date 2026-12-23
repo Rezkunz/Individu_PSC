@@ -14,10 +14,7 @@ import weka.classifiers.functions.MultilayerPerceptron;
 import weka.core.Instances;
 import weka.core.converters.ConverterUtils.DataSource;
 
-/**
- * Tugas 9: Neural Network Multilayer Perceptron menggunakan library WEKA 3.8.6
- * pada dataset perbankan UCI Statlog German Credit (1.000 baris nasabah, 20 indikator finansial).
- */
+// Tugas 9: MLP WEKA pada German Credit (1.000 nasabah, 20 indikator).
 public class WekaMlpGermanCreditApp {
 
     private static final String DATASET_PATH = "data/credit_german_1000.arff";
@@ -48,10 +45,13 @@ public class WekaMlpGermanCreditApp {
             data.setClassIndex(data.numAttributes() - 1);
         }
 
+        System.out.println("  Struktur jaringan : 1 hidden layer, 8 neuron");
+        System.out.println("  Fungsi aktivasi   : Sigmoid (bawaan WEKA MultilayerPerceptron)");
+
         printDatasetProfile(data);
         analyzeDeterminingIndicators(data);
 
-        // Eksperimen 1: Variasi Learning Rate (Momentum = 0.20, Epoch = 200, Hidden = "8")
+        // Ubah satu parameter saja per eksperimen, nilai terbaiknya dipakai di eksperimen berikutnya.
         System.out.println("\n======================================================================================");
         System.out.println("  EKSPERIMEN 1: VARIASI LEARNING RATE (Momentum = 0.20, Epoch = 200, Hidden = '8')");
         System.out.println("======================================================================================");
@@ -145,6 +145,7 @@ public class WekaMlpGermanCreditApp {
                 good, 100.0 * good / data.numInstances(), bad, 100.0 * bad / data.numInstances());
     }
 
+    // Urutkan indikator berdasarkan information gain terhadap kelas good/bad.
     private static void analyzeDeterminingIndicators(Instances data) throws Exception {
         Map<String, String> descriptions = new LinkedHashMap<>();
         descriptions.put("checking_status", "Saldo & status rekening giro aktif");
@@ -188,9 +189,12 @@ public class WekaMlpGermanCreditApp {
                 ranks.get(0).name, ranks.get(1).name, ranks.get(2).name, ranks.get(3).name);
     }
 
+    // Akurasi diukur dengan 10-fold cross validation. Seed tetap agar hasilnya bisa diulang.
     private static Evaluation runTenFoldCV(
             Instances data, String hiddenLayers, double lr, double momentum, int epochs) throws Exception {
 
+        // Fungsi aktivasi: Sigmoid, 1 / (1 + e^-net). Ini bawaan WEKA MultilayerPerceptron
+        // (kelas weka.classifiers.functions.neural.SigmoidUnit) dan tidak bisa dipilih lewat setter.
         MultilayerPerceptron mlp = new MultilayerPerceptron();
         mlp.setHiddenLayers(hiddenLayers);
         mlp.setLearningRate(lr);

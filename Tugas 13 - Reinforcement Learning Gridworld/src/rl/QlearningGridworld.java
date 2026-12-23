@@ -5,28 +5,9 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Random;
 
-/**
- * Tugas 13 - Pengembangan Contoh Kasus Q-Learning dari Slide Reinforcement Learning
- * pada Lingkungan Gridworld 3x4 sesuai Soal LMS:
- *
- * Tata Letak Grid 3 Baris x 4 Kolom:
- *   +------------+------------+------------+---------------+
- *   | S0  (0,0)  | S1  (0,1)  | S2  (0,2)  | S3  (0,3)     |
- *   | Putih      | Putih      | Putih      | HIJAU (GOAL)  |
- *   | R = -0.04  | R = -0.04  | R = -0.04  | R = +1.00     |
- *   +------------+------------+------------+---------------+
- *   | S4  (1,0)  | S5  (1,1)  | S6  (1,2)  | S7  (1,3)     |
- *   | Putih      | HITAM      | Putih      | MERAH (TRAP)  |
- *   | R = -0.04  | PENGHALANG | R = -0.04  | R = -1.00     |
- *   +------------+------------+------------+---------------+
- *   | S8  (2,0)  | S9  (2,1)  | S10 (2,2)  | S11 (2,3)     |
- *   | Putih      | Putih      | Putih      | Putih         |
- *   | R = -0.04  | R = -0.04  | R = -0.04  | R = -0.04     |
- *   +------------+------------+------------+---------------+
- *
- * Persamaan Update Q-Learning (sesuai Slide Perkuliahan):
- *   Q(s, a) = Q(s, a) + alpha * (R(s, a) + gamma * max_a' Q(s', a') - Q(s, a))
- */
+// Tugas 13: Q-learning di gridworld 3x4.
+// Goal (0,3) = +1, jebakan (1,3) = -1, tembok (1,1), tiap langkah -0,04.
+// Update: Q(s,a) += alpha * (R + gamma * max Q(s',a') - Q(s,a))
 public class QlearningGridworld {
 
     public static final int ROWS = 3;
@@ -94,10 +75,7 @@ public class QlearningGridworld {
         return gridType[r][c] == CELL_EMPTY;
     }
 
-    /**
-     * Menghitung state berikutnya secara deterministik (transition probability = 1 sesuai slide).
-     * Bila menabrak batas luar grid atau grid hitam (penghalang), agen tertahan di grid semula.
-     */
+    // Gerak deterministik. Menabrak tepi atau tembok membuat agen tetap di tempat.
     public int[] stepNextPos(int r, int c, int action) {
         int nr = r + DR[action];
         int nc = c + DC[action];
@@ -117,9 +95,7 @@ public class QlearningGridworld {
         return STEP_REWARD;
     }
 
-    /**
-     * Proses pelatihan Q-Learning mengembangkan method run() pada slide perkuliahan.
-     */
+    // Latih Q dengan episode dari posisi awal acak.
     public void run() {
         Random rand = new Random(42);
         List<int[]> startCells = getValidStartCells();
@@ -129,17 +105,20 @@ public class QlearningGridworld {
             int r = start[0];
             int c = start[1];
 
+            // Batas 200 langkah agar satu episode tidak berputar terus.
             int safetySteps = 0;
             while (!isTerminal(r, c) && safetySteps < 200) {
-                // Pemilihan aksi eksplorasi acak selama pelatihan (sesuai slide)
+                // Aksi selama latihan dipilih acak (eksplorasi penuh).
                 int action = rand.nextInt(4);
                 int[] next = stepNextPos(r, c, action);
                 int nr = next[0];
                 int nc = next[1];
 
                 double reward = rewardAt(nr, nc);
+                // Di state terminal tidak ada nilai masa depan.
                 double maxNextQ = isTerminal(nr, nc) ? 0.0 : maxQ(nr, nc);
-
+                
+                //eksplorasi goal
                 double currentQ = Q[r][c][action];
                 double updatedQ = currentQ + alpha * (reward + gamma * maxNextQ - currentQ);
                 Q[r][c][action] = updatedQ;
@@ -164,9 +143,7 @@ public class QlearningGridworld {
         return maxVal;
     }
 
-    /**
-     * Mengembalikan aksi optimal pi*(s) = argmax_a Q*(s, a) pada grid (r, c).
-     */
+    // Aksi dengan Q terbesar. Kalau seri, urutan ATAS, BAWAH, KIRI, KANAN.
     public int policy(int r, int c) {
         int bestAction = 0;
         double maxVal = Double.NEGATIVE_INFINITY;
@@ -259,9 +236,7 @@ public class QlearningGridworld {
         }
     }
 
-    /**
-     * Simulasi lintasan optimal ketika agen diterjunkan di SETIAP grid putih yang tersedia.
-     */
+    // Ikuti policy dari tiap kotak awal untuk memastikan semuanya sampai goal.
     public void simulateAllDropLocations() {
         System.out.println("\n[3] SIMULASI LINTASAN OPTIMAL DARI SETIAP GRID TEMPAT AGEN DITERJUNKAN:");
         for (int[] start : getValidStartCells()) {

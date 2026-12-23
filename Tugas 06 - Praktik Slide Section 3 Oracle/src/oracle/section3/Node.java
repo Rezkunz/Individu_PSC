@@ -1,10 +1,6 @@
 package oracle.section3;
 
-/**
- * Implementasi kelas Node mengikuti Slide Oracle Academy:
- * - Lesson 3-1: Binary Trees (properti data, left, right, getter & setter)
- * - Lesson 3-3: Tree Traversal (printPreorder, printPostorder, printInorder, dan print diagram)
- */
+// Node dan traversal sesuai slide Oracle Lesson 3-1 dan 3-3.
 public class Node {
     int data;
     Node left;
@@ -16,6 +12,7 @@ public class Node {
         right = null;
     }
 
+    // Anak hanya diisi kalau posisinya masih kosong.
     public void setLeft(Node node) {
         if (left == null) {
             left = node;
